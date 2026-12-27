@@ -39,6 +39,10 @@ class Parsing(unittest.TestCase):
         self.assertEqual((c["sn"], c["price"], c["listed_price"], c["rooms"], c["floor"], c["floors"], c["age"], c["registered"]),
                          ("WS1", 2400, 2600, 3, 3, 7, 40.5, 33.1))
         self.assertEqual((c["district"], c["road"], c["station"], c["meters"]), ("大同區", "測試路一段", "大橋頭", 480))
+    def test_card_without_address_takes_district_from_query(self):
+        bad = card("WS1").replace("台北市大同區測試路一段", "")
+        self.assertIsNone(u.parse_cards(bad)[0]["district"])
+        self.assertEqual(u.hb_list(FakeHttp({"103": [bad]}, {}), "103")[0][0]["district"], "大同區")
     def test_detail(self):
         f = u.parse_detail(DETAIL)
         self.assertEqual((f["主建物"], f["附屬建物"], f["法定用途"]), ("22.00坪", "3.50坪", "集合住宅"))

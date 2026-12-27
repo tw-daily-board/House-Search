@@ -157,10 +157,10 @@ def verdict(x, cfg=CFG):
 
 
 def merge_duplicates(items):
-    """同一間房常有多家加盟店刊登：同路段、樓層、主建物、附屬建物都相同就合併，留最低價。"""
+    """同一間房常有多家加盟店刊登：同路段、樓層、室內坪數（到 0.1 坪）相同就合併，留最低價。"""
     groups = {}
     for x in items:
-        groups.setdefault((x["district"], x["road"], x["floor"], x["floors"], x["main"], x["aux"]), []).append(x)
+        groups.setdefault((x["district"], x["road"], x["floor"], x["floors"], round(x["main"] + (x["aux"] or 0), 1)), []).append(x)
     out = []
     for g in groups.values():
         g.sort(key=lambda x: (x["price"], x["id"]))
@@ -189,7 +189,9 @@ def hb_list(http, zipc):
         got = parse_cards(first if n == 1 else http.get(f"{base}/{n}-page"))
         if not got and n < pages:
             raise SourceError(f"{zipc} 第 {n}/{pages} 頁是空的，列表不完整")
-        cards.update((c["sn"], c) for c in got)
+        for c in got:
+            c["district"] = c["district"] or CFG["districts"][zipc]      # 有的卡片沒寫地址，區別以查詢條件為準
+            cards[c["sn"]] = c
     # 網站寫的總筆數會比實際列出的多幾筆（2026-12-28 實測 74 對 69，換三種排序都一樣），差太多才算失敗
     if len(cards) < total * 0.85:
         raise SourceError(f"{zipc} 列表只讀到 {len(cards)}/{total} 筆")
@@ -208,7 +210,7 @@ def hb_detail(http, sn):
 
 
 def dash(s):
-    return None if not s or re.fullmatch(r"[-\s坪]*|\(?空白\)?", s) else s
+    return None if not s or re.fullmatch(r"[-\s坪]*|[(（]?空白[)）]?", s) else s
 
 
 def mentions_lift(s):
@@ -220,12 +222,15 @@ def hb_record(card, f):
     fee, feature = num(f.get("管理費")), f.get("_feature", "")
     community = re.sub(r"\s*\(含周邊區域\)", "", dash(f.get("社區")) or "")
     parking, extra = dash(f.get("車位")), dash(f.get("加蓋格局"))
-    notes = [f"含加蓋 {extra}" if extra else None, f"車位：{parking}，問清楚是否含在總價" if parking and parking != "無" else None]
+    road = card["road"] or "路段沒寫"
+    notes = [f"含加蓋 {extra.strip('/ ')}" if extra else None,
+             "沒寫廳數，衛浴和房間一樣多，可能隔成套房" if re.search(r"--廳", card["layout"] or "") and f"{card['rooms']}衛" in card["layout"] else None,
+             f"車位：{parking}，問清楚是否含在總價" if parking and parking != "無" else None]
     return {
         "id": "hb:" + card["sn"], "source": "hb", "url": f"{HB}/detail/?sn={card['sn']}",
-        "name": f"{community}，{card['road']}" if community else f"{card['road']}{card['type']}",
+        "name": f"{road}{card['type']}" if not community else community if road in community else f"{community}，{road}",
         "district": card["district"], "road": card["road"], "type": card["type"],
-        "layout": card["layout"], "rooms": card["rooms"],
+        "layout": re.sub(r"--[廳衛]", "", card["layout"] or "") or None, "rooms": card["rooms"],
         "main": num(f.get("主建物")), "aux": num(f.get("附屬建物")), "common": num(f.get("公共設施")),
         "registered": num(f.get("建坪")) or card["registered"],
         "price": card["price"], "listed_price": card["listed_price"],

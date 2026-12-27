@@ -105,7 +105,7 @@ function score(x) {
   const m = metres(x), a = area(x);
   return Math.round((m == null ? 0 : 40 * clamp((1200 - m) / 800)) + (a == null ? 0 : 30 * clamp((a - 20) / 15)) + 30 * clamp((3000 - x.price) / 1500));
 }
-const nonHome = u => u != null && !/住宅|住家|國民住宅/.test(u);
+const nonHome = u => u != null && !/住宅|住家/.test(u) && /商|辦公|事務|工業|店|零售|廠|其他/.test(u);
 const days = d => Math.floor((Date.now() - new Date(d + "T00:00:00+08:00")) / 864e5);
 const isNew = x => !x.baseline && x.status === "active" && days(x.first_seen) < D.rules.new_days;
 const cut = x => { const p = x.prices || []; return p.length > 1 && p.at(-1)[1] < p.at(-2)[1] ? p : null; };
@@ -136,7 +136,7 @@ function card(x) {
   li.append(t);
   const src = D.sources[x.source], notes = [x.note, x.fee ? `管理費約 ${fmt(x.fee)} 元` : null].filter(Boolean).join("；");
   const n = el("p", "note", (notes ? notes + "。" : "") + src.name + (src.ok === false ? "，舊資料" : ""));
-  for (const a of x.also || []) n.append("　", link(a.url, `同屋另一刊登 ${fmt(a.price)} 萬`));
+  for (const a of x.also || []) n.append(a === x.also[0] ? "。疑似同屋的其他刊登：" : "、", link(a.url, `${fmt(a.price)} 萬`));
   li.append(n);
   return li;
 }
