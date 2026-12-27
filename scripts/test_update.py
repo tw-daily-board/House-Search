@@ -14,14 +14,15 @@ DAY = dt.datetime(2026, 1, 10, 7, tzinfo=u.TPE)
 
 
 class FakeHttp:
-    def __init__(self, lists, details): self.lists, self.details, self.opened = lists, details, []
+    def __init__(self, lists, details): self.lists, self.details, self.opened, self.total = lists, details, [], None
     def get(self, url, missing_ok=False):
         if "/detail/" in url:
             sn = url.split("=")[-1]; self.opened.append(sn); return self.details.get(sn)
         z = next(z for z in u.CFG["districts"] if f"/{z}/" in url)
         got = self.lists.get(z, [card("WS900", price="9,999")])
         if isinstance(got, Exception): raise got
-        return f"<p>共找到 {len(got)} 筆</p>" + "".join(got)
+        n = u.re.search(r"/(\d+)-page$", url); n = int(n.group(1)) if n else 1
+        return f"<p>共找到 {self.total or len(got)} 筆</p>" + "".join(got[(n - 1) * 10:n * 10])
 
 
 def go(state, cache, lists, details=None, day=0):
@@ -95,6 +96,17 @@ class Daily(unittest.TestCase):
         self.assertEqual(len(s["listings"]), 12)
         t, failed, _ = go(s, cache, many[:3], day=1)
         self.assertEqual((len(failed), sum(x["status"] == "active" for x in t["listings"])), (1, 12))
+
+
+class Paging(unittest.TestCase):
+    def read(self, n, total):
+        h = FakeHttp({"103": [card(f"WS{i}") for i in range(n)]}, {}); h.total = total
+        return u.hb_list(h, "103")
+    def test_small_gap_ok_large_gap_and_hole_fail(self):
+        self.assertEqual(len(self.read(69, 74)[0]), 69)
+        with self.assertRaises(u.SourceError): self.read(20, 25 * 10)     # 中間頁是空的
+        with self.assertRaises(u.SourceError): self.read(11, 20)          # 只讀到 55%
+        with self.assertRaises(u.SourceError): self.read(10, 5000)        # 篩選失效
 
 
 class CommittedData(unittest.TestCase):

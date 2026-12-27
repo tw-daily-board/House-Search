@@ -15,6 +15,7 @@ TPE = dt.timezone(dt.timedelta(hours=8))
 UA = "house-search/1.0 (personal daily reader; low volume)"
 HB = "https://www.hbhousing.com.tw"
 DELAY = 2.0
+PAGE_SIZE = 10
 MAX_PAGES = 60           # 每區上限，超過就當成網站改版，直接失敗
 NON_HOME = re.compile(r"車位|店面|土地|廠房|辦公|套房")
 
@@ -173,19 +174,21 @@ def hb_list(http, zipc):
     # 住宅＋住商，建坪門檻先用主+附的下限粗篩（建坪一定不小於主+附），細節看內頁
     base = (f"{HB}/buyhouse/{urllib.parse.quote('台北市')}/{zipc}/0-{CFG['max_price']}-price/apartment-houseoffice-type"
             f"/area-{CFG['min_main_aux']}-up-area/{CFG['min_rooms']}_up_room-pattern")
-    cards, total = {}, None
-    for page in range(1, MAX_PAGES + 1):
-        p = http.get(base + (f"/{page}-page" if page > 1 else ""))
-        if total is None:
-            total = parse_total(p)
-            if not total:
-                raise SourceError(f"{zipc} 列表讀不到總筆數，網站可能改版")
-        got = parse_cards(p)
-        new = [c for c in got if c["sn"] not in cards]
-        cards.update((c["sn"], c) for c in new)
-        if not got or not new or len(cards) >= total:
-            break
-    if len(cards) < total * 0.95:
+    first = http.get(base)
+    total = parse_total(first)
+    if not total:
+        raise SourceError(f"{zipc} 列表讀不到總筆數，網站可能改版")
+    pages = math.ceil(total / PAGE_SIZE)
+    if pages > MAX_PAGES:
+        raise SourceError(f"{zipc} 有 {total} 筆，超過 {MAX_PAGES} 頁上限，篩選可能失效")
+    cards = {}
+    for n in range(1, pages + 1):
+        got = parse_cards(first if n == 1 else http.get(f"{base}/{n}-page"))
+        if not got and n < pages:
+            raise SourceError(f"{zipc} 第 {n}/{pages} 頁是空的，列表不完整")
+        cards.update((c["sn"], c) for c in got)
+    # 網站寫的總筆數會比實際列出的多幾筆（2026-12-28 實測 74 對 69，換三種排序都一樣），差太多才算失敗
+    if len(cards) < total * 0.85:
         raise SourceError(f"{zipc} 列表只讀到 {len(cards)}/{total} 筆")
     return list(cards.values()), total
 
@@ -235,9 +238,10 @@ def hb_record(card, f):
 
 def read_hb(http, cache, today):
     """回傳 (今天在架且符合的物件, 統計)。沒變價、14 天內開過的內頁直接用 cache。"""
-    cards, stats = [], {"listed": 0, "opened": 0, "rejected": {}}
+    cards, stats = [], {"site_total": 0, "listed": 0, "opened": 0, "rejected": {}}
     for z in CFG["districts"]:
         c, total = hb_list(http, z)
+        stats["site_total"] += total
         stats["listed"] += len(c)
         cards += c
     if not any(c["price"] and c["registered"] for c in cards):

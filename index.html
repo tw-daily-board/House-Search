@@ -7,7 +7,8 @@
 <title>找房清單</title>
 <style>
 :root{--bg:#f4f5f2;--card:#fff;--ink:#1d2420;--sub:#5d6862;--line:#d9ded9;--acc:#17624a;--acc-bg:#e2efe9;--bad:#b3261e;--bad-bg:#fbe9e7;--cut:#8a4b00;--cut-bg:#fdf0dc;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#121614;--card:#1c221f;--ink:#e8ece9;--sub:#a0aba5;--line:#333c37;--acc:#7fd0b0;--acc-bg:#1f3a30;--bad:#ff9a90;--bad-bg:#3d1c19;--cut:#f3bd72;--cut-bg:#3a2a12;color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121614;--card:#1c221f;--ink:#e8ece9;--sub:#a0aba5;--line:#333c37;--acc:#7fd0b0;--acc-bg:#1f3a30;--bad:#ff9a90;--bad-bg:#3d1c19;--cut:#f3bd72;--cut-bg:#3a2a12;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#121614;--card:#1c221f;--ink:#e8ece9;--sub:#a0aba5;--line:#333c37;--acc:#7fd0b0;--acc-bg:#1f3a30;--bad:#ff9a90;--bad-bg:#3d1c19;--cut:#f3bd72;--cut-bg:#3a2a12;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"PingFang TC","Noto Sans TC","WenQuanYi Zen Hei",sans-serif;-webkit-text-size-adjust:100%}
 main{max-width:760px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left))}
