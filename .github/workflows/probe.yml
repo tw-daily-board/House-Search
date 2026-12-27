@@ -2,12 +2,14 @@ name: probe-daily-source
 on:
   push:
     branches: [claude/probe-daily-source]
+    paths-ignore: ["data/**"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 probe/probe.py
+      - uses: actions/checkout@v5
+      - run: python3 probe/labels.py
+      - run: python3 scripts/update.py --check

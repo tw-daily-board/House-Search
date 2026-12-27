@@ -1,0 +1,335 @@
+#!/usr/bin/env python3
+"""每天更新 data/listings.json。只用標準函式庫。
+
+原則：讀取失敗要大聲。任何一個來源讀不完整，就保留舊資料、在 JSON 裡標成失敗，
+並以非 0 結束，讓 GitHub Actions 顯示紅燈。未知的值一律是 null，不當成符合。
+"""
+import argparse, datetime as dt, html, json, math, pathlib, re, sys, time
+import urllib.error, urllib.parse, urllib.request, urllib.robotparser
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+CFG = json.loads((ROOT / "config.json").read_text("utf-8"))
+DATA = ROOT / "data" / "listings.json"
+CACHE = ROOT / "data" / "cache.json"      # 開過的內頁，沒變價就不重開
+TPE = dt.timezone(dt.timedelta(hours=8))
+UA = "house-search/1.0 (personal daily reader; low volume)"
+HB = "https://www.hbhousing.com.tw"
+DELAY = 2.0
+MAX_PAGES = 40           # 每區上限，超過就當成網站改版，直接失敗
+NON_HOME = re.compile(r"車位|店面|土地|廠房|辦公|套房")
+
+
+class SourceError(Exception):
+    """這個來源今天的結果不能信。"""
+
+
+# ---------- 讀取 ----------
+class Http:
+    def __init__(self):
+        self.robots, self.count = {}, 0
+
+    def allowed(self, url):
+        host = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(url))
+        if host not in self.robots:
+            rp = urllib.robotparser.RobotFileParser()
+            rp.parse(self._raw(host + "/robots.txt").splitlines())
+            self.robots[host] = rp
+        return self.robots[host].can_fetch(UA, url)
+
+    def _raw(self, url):
+        time.sleep(DELAY)
+        self.count += 1
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return r.read().decode("utf-8", "replace")
+
+    def get(self, url, missing_ok=False):
+        if not self.allowed(url):
+            raise SourceError("robots.txt 不允許讀取")
+        for attempt in (1, 2):
+            try:
+                return self._raw(url)
+            except urllib.error.HTTPError as e:
+                if missing_ok and e.code in (404, 410):
+                    return None
+                # 403/429 是網站拒絕，不重試也不繞路
+                if e.code in (403, 429) or attempt == 2:
+                    raise SourceError(f"網站回應 HTTP {e.code}")
+            except OSError as e:
+                if attempt == 2:
+                    raise SourceError(f"連線失敗：{type(e).__name__}")
+            time.sleep(10)
+
+
+# ---------- 解析 ----------
+def text(fragment):
+    s = re.sub(r"<!--.*?-->|<svg.*?</svg>|<script.*?</script>|<style.*?</style>", " ", fragment, flags=re.S)
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s)).replace("\u200b", "")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def num(s):
+    m = re.search(r"\d[\d,]*(?:\.\d+)?", s or "")
+    return float(m.group().replace(",", "")) if m else None
+
+
+def whole(x):
+    return int(x) if x is not None and float(x).is_integer() else x
+
+
+def parse_total(page):
+    m = re.search(r"共找到\s*([\d,]+)\s*筆", text(page))
+    return int(m.group(1).replace(",", "")) if m else None
+
+
+def parse_floor(s):
+    m = re.search(r"(-?B?\d+)\s*(?:樓|F)?\s*/\s*(\d+)\s*(?:樓|F)", s or "")
+    if not m:
+        return None, None
+    f = m.group(1)
+    return (-int(f.strip("-B")) if f[0] in "-B" else int(f)), int(m.group(2))
+
+
+def parse_cards(page):
+    """列表頁的每張卡片。缺欄位留 None，由呼叫端決定要不要開內頁確認。"""
+    marks = list(re.finditer(r'<h\d[^>]*>\s*<a href="/detail/?\?sn=([A-Z]+\d+)"[^>]*>(.*?)</a>', page, re.S))
+    out = []
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(page)
+        frag = page[m.start():end]
+        t = text(frag)
+        spec = re.search(r"([^\s|]+)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*建坪\s*\|\s*([\d.,]+)坪", t)
+        struck = re.search(r"line-through[^>]*>\s*([\d,]+)\s*萬", frag)
+        now = re.search(r'text-error[^>]*>(.*?)萬', frag, re.S)
+        addr = re.search(r"台北市(\S+?區)(\S+)", t)
+        mrt = re.search(r"距離\s*捷運-(\S+)\s*約\s*([\d,]+)\s*公尺", t)
+        rooms = re.search(r"(\d+)房", spec.group(2)) if spec else None
+        floor, floors = parse_floor(spec.group(4)) if spec else (None, None)
+        out.append({
+            "sn": m.group(1), "title": text(m.group(2)),
+            "type": spec.group(1) if spec else None,
+            "rooms": int(rooms.group(1)) if rooms else None,
+            "layout": spec.group(2).replace("(室)", "") if spec else None,
+            "age": num(spec.group(3)) if spec else None,
+            "floor": floor, "floors": floors,
+            "registered": num(spec.group(5)) if spec else None,
+            "district": addr.group(1) if addr else None, "road": addr.group(2) if addr else None,
+            "price": whole(num(text(now.group(1)))) if now else None,
+            "listed_price": whole(num(struck.group(1))) if struck else None,
+            "station": mrt.group(1) if mrt else None,
+            "meters": int(mrt.group(2).replace(",", "")) if mrt else None,
+        })
+    return out
+
+
+def parse_detail(page):
+    labels = list(re.finditer(r'<span class="text-neutral-dark w-\d+"[^>]*>(.*?)</span>', page, re.S))
+    f = {}
+    for i, m in enumerate(labels):
+        end = labels[i + 1].start() if i + 1 < len(labels) else m.end() + 1500
+        frag = page[m.end():end]
+        close = frag.find("</div></div>")
+        f.setdefault(text(m.group(1)), text(frag[:close if close > 0 else None]))
+    return f
+
+
+# ---------- 規則 ----------
+def walk_minutes(station, meters, cfg=CFG):
+    """只認已通車的站；站名不認得就當未知。"""
+    if station not in cfg["open_stations"] or not meters:
+        return None
+    return math.ceil(meters / cfg["meters_per_min"])
+
+
+def verdict(x, cfg=CFG):
+    """回傳 (符合?, 不符合原因)。距離未知可以留下，但會標示；其他必要條件未知就不收。"""
+    main_aux = None if x["main"] is None else round(x["main"] + (x["aux"] or 0), 2)
+    if x["price"] is None or x["price"] > cfg["max_price"]: return False, "總價"
+    if x["rooms"] is None or x["rooms"] < cfg["min_rooms"]: return False, "房數"
+    if x["floor"] is None or not x["floors"]: return False, "樓層不明"
+    if cfg["exclude_top_floor"] and x["floor"] >= x["floors"]: return False, "頂樓"
+    if x["floor"] < 1: return False, "地下室"
+    if main_aux is None: return False, "坪數不明"
+    if main_aux < cfg["min_main_aux"]: return False, "坪數"
+    if x["walk_min"] is not None and x["walk_min"] > cfg["max_walk_min"]: return False, "捷運太遠"
+    return True, None
+
+
+def merge_duplicates(items):
+    """同一間房常有多家加盟店刊登：同路段、樓層、主建物、附屬建物都相同就合併，留最低價。"""
+    groups = {}
+    for x in items:
+        groups.setdefault((x["district"], x["road"], x["floor"], x["floors"], x["main"], x["aux"]), []).append(x)
+    out = []
+    for g in groups.values():
+        g.sort(key=lambda x: (x["price"], x["id"]))
+        g[0]["also"] = [{"id": y["id"], "url": y["url"], "price": y["price"]} for y in g[1:]]
+        out.append(g[0])
+    return out
+
+
+# ---------- 住商 ----------
+def hb_list(http, zipc):
+    base = f"{HB}/buyhouse/{urllib.parse.quote('台北市')}/{zipc}/0-{CFG['max_price']}-price"
+    cards, total = {}, None
+    for page in range(1, MAX_PAGES + 1):
+        p = http.get(base + (f"/{page}-page" if page > 1 else ""))
+        if total is None:
+            total = parse_total(p)
+            if not total:
+                raise SourceError(f"{zipc} 列表讀不到總筆數，網站可能改版")
+        got = parse_cards(p)
+        new = [c for c in got if c["sn"] not in cards]
+        cards.update((c["sn"], c) for c in new)
+        if not got or not new or len(cards) >= total:
+            break
+    if len(cards) < total * 0.95:
+        raise SourceError(f"{zipc} 列表只讀到 {len(cards)}/{total} 筆")
+    return list(cards.values()), total
+
+
+def hb_detail(http, sn):
+    url = f"{HB}/detail/?sn={sn}"
+    page = http.get(url, missing_ok=True)
+    if page is None:
+        return None
+    f = parse_detail(page)
+    return f if "主建物" in f else None
+
+
+def hb_record(card, f):
+    use = f.get("法定用途") or None
+    use = None if use in ("--", "-") else use
+    fee = f.get("管理費")
+    lift = re.search(r"\d", f.get("電梯", "")) or re.search(r"有", f.get("電梯", ""))
+    return {
+        "id": "hb:" + card["sn"], "source": "hb", "url": f"{HB}/detail/?sn={card['sn']}",
+        "district": card["district"], "road": card["road"], "type": card["type"],
+        "layout": card["layout"], "rooms": card["rooms"],
+        "main": num(f.get("主建物")), "aux": num(f.get("附屬建物")), "common": num(f.get("公共設施")),
+        "registered": num(f.get("建坪")) or card["registered"],
+        "price": card["price"], "listed_price": card["listed_price"],
+        "floor": card["floor"], "floors": card["floors"], "age": card["age"],
+        "elevator": True if lift else None, "use": use,
+        "station": card["station"], "meters": card["meters"],
+        "walk_min": walk_minutes(card["station"], card["meters"]),
+        "fee": whole(num(fee)) if fee and num(fee) else None,
+        "leasehold": True if "地上權" in card["title"] else None,
+        "parking_included": True if re.search(r"車位|含車|\+車|雙車|平車", card["title"]) else None,
+    }
+
+
+def read_hb(http, cache, today):
+    """回傳 (今天在架且符合的物件, 統計)。沒變價、14 天內開過的內頁直接用 cache。"""
+    cards, stats = [], {"listed": 0, "opened": 0, "rejected": {}}
+    for z in CFG["districts"]:
+        c, total = hb_list(http, z)
+        stats["listed"] += len(c)
+        cards += c
+    if not any(c["price"] and c["registered"] for c in cards):
+        raise SourceError("卡片解析不出價格和坪數，網站可能改版")
+    def reject(why): stats["rejected"][why] = stats["rejected"].get(why, 0) + 1
+    out, unreadable = [], 0
+    for c in cards:
+        if c["type"] is None or NON_HOME.search(c["type"]): reject("非住宅類型"); continue
+        if c["price"] is None or c["price"] > CFG["max_price"]: reject("總價"); continue
+        if c["rooms"] is None or c["rooms"] < CFG["min_rooms"]: reject("房數"); continue
+        if c["floor"] is None: reject("樓層不明"); continue
+        if c["floor"] >= c["floors"]: reject("頂樓"); continue
+        if (c["registered"] or 0) < CFG["min_main_aux"]: reject("坪數"); continue
+        if (walk_minutes(c["station"], c["meters"]) or 0) > CFG["max_walk_min"]: reject("捷運太遠"); continue
+        prev = cache.get("hb:" + c["sn"])
+        if prev and prev["price"] == c["price"] and prev["detail_at"] >= str(today - dt.timedelta(days=14)):
+            rec = {**prev, "listed_price": c["listed_price"]}
+        else:
+            f = hb_detail(http, c["sn"])
+            stats["opened"] += 1
+            if f is None:
+                unreadable += 1; reject("內頁讀不到"); continue
+            rec = {**hb_record(c, f), "detail_at": str(today)}
+        cache[rec["id"]] = dict(rec)
+        ok, why = verdict(rec)
+        if ok: out.append(rec)
+        else: reject(why)
+    if stats["opened"] >= 5 and unreadable > stats["opened"] * 0.2:
+        raise SourceError(f"{unreadable}/{stats['opened']} 個內頁讀不到主建物，網站可能改版")
+    stats["seen"] = {"hb:" + c["sn"] for c in cards}
+    for k in [k for k in cache if k.startswith("hb:") and k not in stats["seen"]]: del cache[k]
+    return merge_duplicates(out), stats
+
+
+READERS = {"hb": read_hb}
+
+
+# ---------- 合併每日結果 ----------
+def reconcile(old_items, fresh, seen, today, baseline):
+    """比對昨天和今天：標出新上架、變價、下架。"""
+    day, old, out = str(today), {x["id"]: x for x in old_items}, []
+    for x in fresh:
+        # 同一間房換成另一家刊登最便宜時，沿用原本的紀錄，不算新上架
+        ids = [x["id"]] + [a["id"] for a in x.get("also", [])]
+        p = next((old.pop(i) for i in ids if i in old), None)
+        x = {**x, "status": "active", "last_seen": day}
+        if p:
+            x["first_seen"], x["baseline"] = p["first_seen"], p.get("baseline", False)
+            hist = list(p.get("prices", []))
+            if hist and hist[-1][1] != x["price"]: hist.append([day, x["price"]])
+            x["prices"] = hist or [[day, x["price"]]]
+        else:
+            x["first_seen"], x["baseline"], x["prices"] = day, baseline, [[day, x["price"]]]
+        out.append(x)
+    merged = {a["id"] for x in fresh for a in x.get("also", [])}
+    for i, p in old.items():
+        if i in merged: continue                      # 併到同一間的另一筆了
+        if p["status"] != "gone":
+            # 還在網站上但不再符合條件，和真的從網站消失，要分開講
+            p = {**p, "status": "gone", "gone_on": day, "gone_why": "不再符合條件" if i in seen else "網站上找不到"}
+        if p["gone_on"] >= str(today - dt.timedelta(days=CFG["keep_delisted_days"])): out.append(p)
+    return out
+
+
+def run(http, state, cache, now, readers=READERS):
+    today, items, failed = now.date(), [], []
+    for key, sc in CFG["sources"].items():
+        if not sc["enabled"]: continue
+        s = state["sources"].get(key, {})
+        old = [x for x in state["listings"] if x["source"] == key]
+        s.update(name=sc["name"], last_try=now.isoformat(timespec="minutes"))
+        try:
+            fresh, stats = readers[key](http, cache, today)
+            active = sum(x["status"] == "active" for x in old)
+            if active >= 10 and len(fresh) < active * 0.5:
+                raise SourceError(f"符合的物件從 {active} 筆掉到 {len(fresh)} 筆，不合理，先不採用")
+            items += reconcile(old, fresh, stats.pop("seen"), today, baseline=not s.get("last_ok"))
+            s.update(ok=True, error=None, last_ok=s["last_try"], stats=stats)
+        except Exception as e:                        # 任何錯都不能默默蓋掉舊資料
+            s.update(ok=False, error=str(e) if isinstance(e, SourceError) else f"程式錯誤 {type(e).__name__}: {e}")
+            items += old
+            failed.append(f"{sc['name']}：{s['error']}")
+        state["sources"][key] = s
+    rules = {k: v for k, v in CFG.items() if k not in ("sources", "open_stations")}
+    state.update(listings=sorted(items, key=lambda x: x["id"]), rules=rules, updated=now.isoformat(timespec="minutes"))
+    return state, failed
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true", help="只讀不寫，印出統計")
+    a = ap.parse_args()
+    state = json.loads(DATA.read_text("utf-8")) if DATA.exists() else {"sources": {}, "listings": []}
+    cache = json.loads(CACHE.read_text("utf-8")) if CACHE.exists() else {}
+    http = Http()
+    state, failed = run(http, state, cache, dt.datetime.now(TPE))
+    for s in state["sources"].values():
+        print(s["name"], "成功" if s["ok"] else "失敗：" + s["error"], json.dumps(s.get("stats"), ensure_ascii=False))
+    print("請求數", http.count, "｜在架", sum(x["status"] == "active" for x in state["listings"]))
+    if not a.check:
+        DATA.parent.mkdir(exist_ok=True)
+        DATA.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", "utf-8")
+        CACHE.write_text(json.dumps(cache, ensure_ascii=False, sort_keys=True, indent=0) + "\n", "utf-8")
+    for f in failed: print(f"::error::{f}")
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()
