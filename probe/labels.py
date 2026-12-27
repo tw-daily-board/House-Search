@@ -1,10 +1,12 @@
-import sys; sys.path.insert(0, "scripts")
-import re, update as u
-h = u.Http(); cards, total = [], None
-p = h.get(u.HB + "/buyhouse/" + u.urllib.parse.quote("台北市") + "/104/0-3000-price/pattern/2-up-room")
-print("total with room filter", u.parse_total(p)); cards = u.parse_cards(p)
-print("cards", len(cards), "missing fields", {k: sum(c[k] is None for c in cards) for k in cards[0]} if cards else None)
-for c in cards[:4]:
-    page = h.get(u.HB + "/detail/?sn=" + c["sn"]); f = u.parse_detail(page)
-    print({k: re.sub(r"\d", "9", v)[:40] for k, v in f.items()}, "| 電梯 x", page.count("電梯"), "地上權 x", page.count("地上權"))
-    print("  used-for:", [u.text(page[m.start()-60:m.end()+60])[:80] for m in re.finditer("電梯", page)][:3])
+"""Read the list page's own URL builder from its public script files."""
+import re, sys; sys.path.insert(0, "scripts")
+import update as u
+u.DELAY = 0.5
+h = u.Http()
+l = h.get(u.HB + "/buyhouse/" + u.urllib.parse.quote("台北市") + "/103")
+for f in sorted(set(re.findall(r'(/_nuxt/[\w./-]+\.js)', l))):
+    t = h.get(u.HB + f)
+    hits = [m.start() for m in re.finditer(r'-type|-sort|-pattern|-area\b', t)]
+    if "buyhouse" in t and hits:
+        a, b = max(0, hits[0] - 2500), hits[-1] + 1500
+        print("\nFILE", f, len(t), len(hits)); print(t[a:min(b, a + 9000)])
