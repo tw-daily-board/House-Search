@@ -15,7 +15,7 @@ TPE = dt.timezone(dt.timedelta(hours=8))
 UA = "house-search/1.0 (personal daily reader; low volume)"
 HB = "https://www.hbhousing.com.tw"
 DELAY = 2.0
-MAX_PAGES = 40           # 每區上限，超過就當成網站改版，直接失敗
+MAX_PAGES = 60           # 每區上限，超過就當成網站改版，直接失敗
 NON_HOME = re.compile(r"車位|店面|土地|廠房|辦公|套房")
 
 
@@ -170,7 +170,9 @@ def merge_duplicates(items):
 
 # ---------- 住商 ----------
 def hb_list(http, zipc):
-    base = f"{HB}/buyhouse/{urllib.parse.quote('台北市')}/{zipc}/0-{CFG['max_price']}-price"
+    # 住宅＋住商，建坪門檻先用主+附的下限粗篩（建坪一定不小於主+附），細節看內頁
+    base = (f"{HB}/buyhouse/{urllib.parse.quote('台北市')}/{zipc}/0-{CFG['max_price']}-price/apartment-houseoffice-type"
+            f"/area-{CFG['min_main_aux']}-up-area/{CFG['min_rooms']}_up_room-pattern")
     cards, total = {}, None
     for page in range(1, MAX_PAGES + 1):
         p = http.get(base + (f"/{page}-page" if page > 1 else ""))
@@ -194,28 +196,40 @@ def hb_detail(http, sn):
     if page is None:
         return None
     f = parse_detail(page)
+    a, b = page.find('id="feature"'), page.find('id="life"')
+    f["_feature"] = text(page[a:b if b > a else a + 20000]) if a >= 0 else ""
     return f if "主建物" in f else None
 
 
+def dash(s):
+    return None if not s or re.fullmatch(r"[-\s坪]*", s) else s
+
+
+def mentions_lift(s):
+    """文案提到電梯，而且不是「無電梯」「可增設電梯」這類。"""
+    return "電梯" in s and not re.search(r"(無|沒|免|增設|加裝|增建|規劃|預留).{0,4}電梯", s)
+
+
 def hb_record(card, f):
-    use = f.get("法定用途") or None
-    use = None if use in ("--", "-") else use
-    fee = f.get("管理費")
-    lift = re.search(r"\d", f.get("電梯", "")) or re.search(r"有", f.get("電梯", ""))
+    fee, feature = num(f.get("管理費")), f.get("_feature", "")
+    community = re.sub(r"\s*\(含周邊區域\)", "", dash(f.get("社區")) or "")
+    parking, extra = dash(f.get("車位")), dash(f.get("加蓋格局"))
+    notes = [f"含加蓋 {extra}" if extra else None, f"車位：{parking}，問清楚是否含在總價" if parking and parking != "無" else None]
     return {
         "id": "hb:" + card["sn"], "source": "hb", "url": f"{HB}/detail/?sn={card['sn']}",
+        "name": f"{community}，{card['road']}" if community else f"{card['road']}{card['type']}",
         "district": card["district"], "road": card["road"], "type": card["type"],
         "layout": card["layout"], "rooms": card["rooms"],
         "main": num(f.get("主建物")), "aux": num(f.get("附屬建物")), "common": num(f.get("公共設施")),
         "registered": num(f.get("建坪")) or card["registered"],
         "price": card["price"], "listed_price": card["listed_price"],
         "floor": card["floor"], "floors": card["floors"], "age": card["age"],
-        "elevator": True if lift else None, "use": use,
+        "elevator": True if mentions_lift(card["title"] + feature) else None, "use": dash(f.get("法定用途")),
         "station": card["station"], "meters": card["meters"],
         "walk_min": walk_minutes(card["station"], card["meters"]),
-        "fee": whole(num(fee)) if fee and num(fee) else None,
-        "leasehold": True if "地上權" in card["title"] else None,
-        "parking_included": True if re.search(r"車位|含車|\+車|雙車|平車", card["title"]) else None,
+        "fee": whole(fee) if fee else None,
+        "leasehold": True if "地上權" in card["title"] + feature else None,
+        "note": "；".join(filter(None, notes)) or None,
     }
 
 
