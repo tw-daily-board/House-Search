@@ -1,0 +1,25 @@
+name: 每日更新物件
+on:
+  workflow_dispatch:
+  # 每天自動跑還沒開。決定時間後拿掉下面兩行的註解（cron 用 UTC，台北時間減 8 小時）。
+  # schedule:
+  #   - cron: "17 23 * * *"   # 台北 07:17
+permissions:
+  contents: write
+concurrency: daily-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m unittest discover -s scripts
+      - id: update
+        run: python3 scripts/update.py
+      - name: 存檔（失敗也存，網頁才會顯示紅字）
+        if: always() && steps.update.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || { git commit -m "更新物件資料 $(TZ=Asia/Taipei date +%F)"; git push; }
