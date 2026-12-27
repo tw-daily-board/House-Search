@@ -1,25 +1,25 @@
-"""One-off check: can a GitHub runner read these public pages at all?
-Prints status, size and page structure only, never listing contents."""
-import re, time, urllib.request, urllib.error, urllib.parse
-
-URLS = [
-    ("robots", "https://www.hbhousing.com.tw/robots.txt"),
-    ("list", "https://www.hbhousing.com.tw/buyhouse/" + urllib.parse.quote("台北市") + "/103"),
-    ("detail", "https://www.hbhousing.com.tw/detail/?sn=WS81462"),
-]
-for name, url in URLS:
-    req = urllib.request.Request(url, headers={"User-Agent": "house-search-probe/0.1 (personal, 3 requests)"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            body = r.read().decode("utf-8", "replace"); code = r.status; final = r.url
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", "replace"); code = e.code; final = e.url
-    except Exception as e:
-        print(name, "FAILED", type(e).__name__, e); continue
-    print("==", name, code, len(body), "bytes; redirected:", final != url)
-    print("  markers:", {k: body.count(k) for k in ("主建物", "附屬建物", "捷運", "detail/?sn=", "ld+json", "__NEXT_DATA__", "__NUXT__", "captcha", "Access Denied")})
-    if name != "robots":
-        classes = {}
-        for c in re.findall(r'class="([^"]+)"', body): classes[c] = classes.get(c, 0) + 1
-        print("  top classes:", sorted(classes.items(), key=lambda x: -x[1])[:40])
-    time.sleep(5)
+"""One-off structure check. Digits are masked so no listing values reach the log."""
+import re, time, urllib.request, urllib.parse
+UA = {"User-Agent": "house-search-probe/0.1 (personal, a few requests)"}
+B = "https://www.hbhousing.com.tw"
+def get(u):
+    time.sleep(3)
+    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return r.read().decode("utf-8", "replace")
+mask = lambda s: re.sub(r"\d", "9", s)
+d = get(B + "/detail/?sn=WS81462")
+i = d.find("主建物"); print("DETAIL near 主建物:\n", mask(d[i-1500:i+1500]))
+for k in ("附屬建物", "屋齡", "樓層", "法定用途", "管理費", "公尺", "總價"):
+    j = d.find(k); print("\n--", k, j, mask(d[max(0, j-200):j+260]) if j >= 0 else "")
+for m in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', d, re.S): print("\nLD", mask(m)[:900])
+l = get(B + "/buyhouse/" + urllib.parse.quote("台北市") + "/103")
+print("\nHREFS", sorted({mask(urllib.parse.unquote(h)) for h in re.findall(r'href="(/buyhouse[^"]*|[^"]*detail[^"]*)"', l)})[:40])
+k = l.find("分類"); p = l.find('下一頁'); print("\nPAGER", p, mask(l[p-1500:p+300]) if p > 0 else "")
+a = l.find("area-link"); c = l.find("萬"); print("\nCARD", mask(l[c-3500:c+1500]))
+js = sorted(set(re.findall(r'(/_nuxt/[\w./-]+\.js)', l))); print("\nJS", len(js))
+seen = set()
+for u in js[:25]:
+    try: t = get(B + u)
+    except Exception as e: print("js fail", u, e); continue
+    for s in re.findall(r'["`]([^"`]{0,40}-(?:keyword|tab|price|page|room|area|age|floor|zip|pin)[^"`]{0,20})["`]', t): seen.add(s)
+    for s in re.findall(r'.{60}-keyword.{200}', t): print("ROUTE", u, s)
+print("\nTOKENS", sorted(seen)[:80])
