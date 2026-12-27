@@ -168,7 +168,7 @@ function sources() {
     if (s.manual) li.textContent = `${s.name}：${s.last_ok.slice(0, 10).replaceAll("-", "/")} 查的一次性資料，不會自動更新`;
     else if (!s.ok) { li.className = "bad"; li.textContent = `${s.name}：${when(s.last_try)} 讀取失敗（${s.error}）。下面是 ${when(s.last_ok)} 的舊資料。`; }
     else if (age > 36) { li.className = "bad"; li.textContent = `${s.name}：已經 ${Math.floor(age / 24)} 天沒更新，最後一次是 ${when(s.last_ok)}。`; }
-    else li.textContent = `${s.name}：${when(s.last_ok)} 讀取成功`;
+    else li.textContent = `${s.name}：${when(s.last_ok)} 讀取成功${s.stats?.pending ? `，另有 ${s.stats.pending} 筆還沒核對坪數，未列出` : ""}`;
     $("#sources").append(li);
   }
 }

@@ -71,12 +71,13 @@ class Daily(unittest.TestCase):
         self.assertEqual(x["hb:WS1"]["prices"], [["2026-01-10", 2400], ["2026-01-11", 2200]])
         self.assertEqual((x["hb:WS2"]["status"], x["hb:WS2"]["gone_why"]), ("gone", "網站上找不到"))
         self.assertFalse(x["hb:WS4"]["baseline"])
-        self.assertEqual(sorted(h.opened), ["WS1", "WS4"])                         # 只開變價和新的
+        self.assertEqual(sorted(h.opened), ["WS4"])                                # 變價看列表就知道，只開新的
         s, _, h = go(s, cache, [card("WS1", floor=2, price="2,200"), card("WS4", floor=4)], day=2)
         self.assertEqual(h.opened, [])
     def test_same_home_merged_and_not_new_when_cheapest_flips(self):
         cache = {}
-        s, _, _ = go(EMPTY, cache, [card("WS1"), card("WS2", price="2,500")])
+        s, _, h = go(EMPTY, cache, [card("WS1"), card("WS2", price="2,500")])
+        self.assertEqual(len(h.opened), 1)                                          # 同一間房只開一次內頁
         self.assertEqual([a["id"] for a in by(s)["hb:WS1"]["also"]], ["hb:WS2"])
         s, _, _ = go(s, cache, [card("WS1"), card("WS2", price="2,300")], day=1)
         self.assertEqual(list(by(s)), ["hb:WS2"])
@@ -89,6 +90,17 @@ class Daily(unittest.TestCase):
             self.assertEqual(len(failed), 1)
             self.assertEqual((t["sources"]["hb"]["ok"], t["listings"][0]["status"]), (False, "active"))
             self.assertEqual(t["sources"]["hb"]["last_ok"], s["sources"]["hb"]["last_ok"])
+    def test_budget_leaves_pending_and_backlog_is_not_new(self):
+        many = [card(f"WS{i}", title=f"t{i}", floor=1 + i % 6).replace("測試路一段", f"測試{i}路") for i in range(12)]
+        cache, keep = {}, u.CFG["details_per_day"]
+        u.CFG["details_per_day"] = 8
+        try:
+            s, failed, h = go(EMPTY, cache, many)
+            self.assertEqual((failed, len(h.opened), s["sources"]["hb"]["stats"]["pending"]), ([], 8, 4))
+            s, _, h = go(s, cache, many, day=1)
+            self.assertEqual((len(h.opened), len(s["listings"])), (4, 12))
+            self.assertTrue(all(x["baseline"] and x["first_seen"] == "2026-01-10" for x in s["listings"]))
+        finally: u.CFG["details_per_day"] = keep
     def test_sudden_drop_is_rejected(self):
         cache = {}
         many = [card(f"WS{i}", title=f"t{i}", floor=1 + i % 6).replace("測試路一段", f"測試{i}路") for i in range(12)]

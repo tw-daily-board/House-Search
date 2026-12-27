@@ -8,6 +8,7 @@
   "meters_per_min": 80,
   "new_days": 3,
   "keep_delisted_days": 30,
+  "details_per_day": 60,
   "sources": {"hb": {"name": "住商不動產", "enabled": true}},
   "open_stations": [
     "台北車站", "中山", "雙連", "民權西路", "圓山", "劍潭", "台大醫院", "北門", "西門",

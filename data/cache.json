@@ -1,4 +1,5 @@
 {
+"details": {
 "hb:CS187115": {
 "age": 49.9,
 "aux": null,
@@ -721,7 +722,7 @@
 "station": null,
 "type": "公寓",
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS54202",
-"use": "空白",
+"use": null,
 "walk_min": null
 },
 "hb:WS55417": {
@@ -1562,7 +1563,7 @@
 "station": "中山",
 "type": "公寓",
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS69938",
-"use": "(空白)",
+"use": null,
 "walk_min": 8
 },
 "hb:WS70526": {
@@ -5219,4 +5220,6 @@
 "use": "住家用",
 "walk_min": 7
 }
+},
+"seen": {}
 }

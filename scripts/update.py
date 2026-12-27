@@ -10,11 +10,11 @@ import urllib.error, urllib.parse, urllib.request, urllib.robotparser
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text("utf-8"))
 DATA = ROOT / "data" / "listings.json"
-CACHE = ROOT / "data" / "cache.json"      # 開過的內頁，沒變價就不重開
+CACHE = ROOT / "data" / "cache.json"      # details：開過的內頁；seen：每筆刊登第一次出現的日期
 TPE = dt.timezone(dt.timedelta(hours=8))
 UA = "house-search/1.0 (personal daily reader; low volume)"
 HB = "https://www.hbhousing.com.tw"
-DELAY = 2.0
+DELAY = 4.0              # 2026-12-28 實測：間隔 2 秒連讀 224 次會被 HTTP 420 限流
 PAGE_SIZE = 10
 MAX_PAGES = 60           # 每區上限，超過就當成網站改版，直接失敗
 NON_HOME = re.compile(r"車位|店面|土地|廠房|辦公|套房")
@@ -53,8 +53,8 @@ class Http:
             except urllib.error.HTTPError as e:
                 if missing_ok and e.code in (404, 410):
                     return None
-                # 403/429 是網站拒絕，不重試也不繞路
-                if e.code in (403, 429) or attempt == 2:
+                # 403/420/429 是網站拒絕，不重試也不繞路
+                if e.code in (403, 420, 429) or attempt == 2:
                     raise SourceError(f"網站回應 HTTP {e.code}")
             except OSError as e:
                 if attempt == 2:
@@ -164,6 +164,9 @@ def merge_duplicates(items):
     out = []
     for g in groups.values():
         g.sort(key=lambda x: (x["price"], x["id"]))
+        # 任何一家刊登過就不算新：沿用最早看到的那筆
+        g[0]["first_seen"], g[0]["baseline"] = min((y["first_seen"], not y["baseline"]) for y in g)
+        g[0]["baseline"] = not g[0]["baseline"]
         g[0]["also"] = [{"id": y["id"], "url": y["url"], "price": y["price"]} for y in g[1:]]
         out.append(g[0])
     return out
@@ -205,7 +208,7 @@ def hb_detail(http, sn):
 
 
 def dash(s):
-    return None if not s or re.fullmatch(r"[-\s坪]*", s) else s
+    return None if not s or re.fullmatch(r"[-\s坪]*|\(?空白\)?", s) else s
 
 
 def mentions_lift(s):
@@ -236,9 +239,33 @@ def hb_record(card, f):
     }
 
 
+DETAIL_KEYS = ("name", "main", "aux", "common", "elevator", "use", "fee", "leasehold", "note", "detail_at")
+
+
+def same_home(c):
+    """同路段、樓層、建坪、屋齡都相同的刊登當成同一間房。"""
+    return c["district"], c["road"], c["floor"], c["floors"], c["registered"], c["age"]
+
+
+def precheck(c):
+    """只看列表卡片就能排除的先排除，少開內頁。"""
+    if c["type"] is None or NON_HOME.search(c["type"]): return "非住宅類型"
+    if c["price"] is None or c["price"] > CFG["max_price"]: return "總價"
+    if c["rooms"] is None or c["rooms"] < CFG["min_rooms"]: return "房數"
+    if c["floor"] is None: return "樓層不明"
+    if c["floor"] >= c["floors"]: return "頂樓"
+    if (c["registered"] or 0) < CFG["min_main_aux"]: return "坪數"
+    if (walk_minutes(c["station"], c["meters"]) or 0) > CFG["max_walk_min"]: return "捷運太遠"
+
+
 def read_hb(http, cache, today):
-    """回傳 (今天在架且符合的物件, 統計)。沒變價、14 天內開過的內頁直接用 cache。"""
-    cards, stats = [], {"site_total": 0, "listed": 0, "opened": 0, "rejected": {}}
+    """回傳 (今天在架且符合的物件, 統計)。
+
+    價格和樓層來自列表，每天都讀；內頁 14 天內開過就用 cache，同一間房的另一家刊登直接沿用內頁資料。
+    每天最多開 details_per_day 個內頁，沒輪到的記在 pending，網頁會寫出來。
+    """
+    details, seen, cards = cache.setdefault("details", {}), cache.setdefault("seen", {}), []
+    stats = {"site_total": 0, "listed": 0, "opened": 0, "pending": 0, "rejected": {}}
     for z in CFG["districts"]:
         c, total = hb_list(http, z)
         stats["site_total"] += total
@@ -246,33 +273,46 @@ def read_hb(http, cache, today):
         cards += c
     if not any(c["price"] and c["registered"] for c in cards):
         raise SourceError("卡片解析不出價格和坪數，網站可能改版")
+    first_ever, live = not any(k.startswith("hb:") for k in seen), {"hb:" + c["sn"] for c in cards}
+    for i in live: seen.setdefault(i, [str(today), first_ever])
+    for store in (seen, details):
+        for k in [k for k in store if k.startswith("hb:") and k not in live]: del store[k]
+
     def reject(why): stats["rejected"][why] = stats["rejected"].get(why, 0) + 1
-    out, unreadable = [], 0
+    fresh_after, out, unreadable, by_home = str(today - dt.timedelta(days=14)), [], 0, {}
+    todo = []
     for c in cards:
-        if c["type"] is None or NON_HOME.search(c["type"]): reject("非住宅類型"); continue
-        if c["price"] is None or c["price"] > CFG["max_price"]: reject("總價"); continue
-        if c["rooms"] is None or c["rooms"] < CFG["min_rooms"]: reject("房數"); continue
-        if c["floor"] is None: reject("樓層不明"); continue
-        if c["floor"] >= c["floors"]: reject("頂樓"); continue
-        if (c["registered"] or 0) < CFG["min_main_aux"]: reject("坪數"); continue
-        if (walk_minutes(c["station"], c["meters"]) or 0) > CFG["max_walk_min"]: reject("捷運太遠"); continue
-        prev = cache.get("hb:" + c["sn"])
-        if prev and prev["price"] == c["price"] and prev["detail_at"] >= str(today - dt.timedelta(days=14)):
-            rec = {**prev, "listed_price": c["listed_price"]}
+        why = precheck(c)
+        if why: reject(why); continue
+        prev = details.get("hb:" + c["sn"])
+        if prev and prev["detail_at"] >= fresh_after: by_home.setdefault(same_home(c), prev)
+        todo.append(c)
+    todo.sort(key=lambda c: (seen["hb:" + c["sn"]][0], c["price"]), reverse=True)      # 新刊登優先開
+    for c in todo:
+        i = "hb:" + c["sn"]
+        prev = details.get(i)
+        if prev and prev["detail_at"] < fresh_after: prev = None
+        twin = by_home.get(same_home(c))
+        if prev or twin:
+            rec = {**hb_record(c, {}), **{k: (prev or twin)[k] for k in DETAIL_KEYS}}
+        elif stats["opened"] >= CFG["details_per_day"]:
+            stats["pending"] += 1
+            continue
         else:
             f = hb_detail(http, c["sn"])
             stats["opened"] += 1
             if f is None:
                 unreadable += 1; reject("內頁讀不到"); continue
             rec = {**hb_record(c, f), "detail_at": str(today)}
-        cache[rec["id"]] = dict(rec)
+            by_home[same_home(c)] = rec
+        details[i] = dict(rec)
+        rec["first_seen"], rec["baseline"] = seen[i]
         ok, why = verdict(rec)
         if ok: out.append(rec)
         else: reject(why)
     if stats["opened"] >= 5 and unreadable > stats["opened"] * 0.2:
         raise SourceError(f"{unreadable}/{stats['opened']} 個內頁讀不到主建物，網站可能改版")
-    stats["seen"] = {"hb:" + c["sn"] for c in cards}
-    for k in [k for k in cache if k.startswith("hb:") and k not in stats["seen"]]: del cache[k]
+    stats["seen"] = live
     return merge_duplicates(out), stats
 
 
@@ -280,7 +320,7 @@ READERS = {"hb": read_hb}
 
 
 # ---------- 合併每日結果 ----------
-def reconcile(old_items, fresh, seen, today, baseline):
+def reconcile(old_items, fresh, seen, today):
     """比對昨天和今天：標出新上架、變價、下架。"""
     day, old, out = str(today), {x["id"]: x for x in old_items}, []
     for x in fresh:
@@ -294,7 +334,7 @@ def reconcile(old_items, fresh, seen, today, baseline):
             if hist and hist[-1][1] != x["price"]: hist.append([day, x["price"]])
             x["prices"] = hist or [[day, x["price"]]]
         else:
-            x["first_seen"], x["baseline"], x["prices"] = day, baseline, [[day, x["price"]]]
+            x["prices"] = [[day, x["price"]]]
         out.append(x)
     merged = {a["id"] for x in fresh for a in x.get("also", [])}
     for i, p in old.items():
@@ -318,7 +358,7 @@ def run(http, state, cache, now, readers=READERS):
             active = sum(x["status"] == "active" for x in old)
             if active >= 10 and len(fresh) < active * 0.5:
                 raise SourceError(f"符合的物件從 {active} 筆掉到 {len(fresh)} 筆，不合理，先不採用")
-            items += reconcile(old, fresh, stats.pop("seen"), today, baseline=not s.get("last_ok"))
+            items += reconcile(old, fresh, stats.pop("seen"), today)
             s.update(ok=True, error=None, last_ok=s["last_try"], stats=stats)
         except Exception as e:                        # 任何錯都不能默默蓋掉舊資料
             s.update(ok=False, error=str(e) if isinstance(e, SourceError) else f"程式錯誤 {type(e).__name__}: {e}")
