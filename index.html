@@ -47,6 +47,7 @@ details ul{margin:0;padding-left:1.2em}
 .tag.new{background:var(--acc-bg);border-color:transparent;color:var(--acc);font-weight:600}
 .tag.cut{background:var(--cut-bg);border-color:transparent;color:var(--cut);font-weight:600}
 .tag.warn{background:var(--bad-bg);border-color:transparent;color:var(--bad)}
+.note a{color:var(--acc)}
 .note{margin:8px 0 0;font-size:14px;color:var(--sub)}
 #more,.reset{font:inherit;font-size:15px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
 #more{width:100%;margin-top:12px}
@@ -66,7 +67,7 @@ details ul{margin:0;padding-left:1.2em}
     <label class="opt"><input type="radio" name="sort" value="price"><span>價格低到高</span></label>
   </div></fieldset>
   <fieldset><legend>區域</legend><div class="row" id="districts"></div></fieldset>
-  <details><summary>價格、坪數、屋齡和其他條件</summary><div>
+  <details><summary>價格、坪數、屋齡和其他條件<span id="active"></span></summary><div>
     <div class="range"><span>總價（萬）</span><input name="p0" type="number" inputmode="numeric" placeholder="不限" aria-label="總價下限"><span>到</span><input name="p1" type="number" inputmode="numeric" placeholder="不限" aria-label="總價上限"></div>
     <div class="range"><span>室內坪數</span><input name="a0" type="number" inputmode="decimal" placeholder="不限" aria-label="坪數下限"><span>到</span><input name="a1" type="number" inputmode="decimal" placeholder="不限" aria-label="坪數上限"></div>
     <div class="range"><span>屋齡（年）</span><input name="y0" type="number" inputmode="numeric" placeholder="不限" aria-label="屋齡下限"><span>到</span><input name="y1" type="number" inputmode="numeric" placeholder="不限" aria-label="屋齡上限"></div>
@@ -75,7 +76,7 @@ details ul{margin:0;padding-left:1.2em}
       <label class="opt"><input type="checkbox" name="home"><span>排除登記非住宅</span></label>
       <label class="opt"><input type="checkbox" name="far" checked><span>包含捷運距離未知</span></label>
       <label class="opt"><input type="checkbox" name="gone"><span>包含已下架</span></label>
-      <button type="button" class="reset" id="reset">清除條件</button>
+      <button type="button" class="reset" id="clear">清除條件</button>
     </div>
   </div></details>
   <details><summary>「最符合」怎麼算</summary><div>
@@ -132,6 +133,8 @@ function card(x) {
   if (nonHome(x.use)) tag("warn", `登記${x.use}`); else tag("", x.use ? `登記${x.use}` : "登記用途未確認");
   tag("", x.elevator ? "寫明有電梯" : /華廈|大樓/.test(x.type) ? `電梯沒寫，${x.type}通常有` : "電梯沒寫");
   if (x.parking_included) tag("", "總價含車位");
+  // 6 樓以上卻沒有公設：老大樓可能真的沒登記，也可能是刊登把公設算進室內，要看謄本
+  if (x.registered && x.floors >= 6 && area(x) >= x.registered - 0.05) tag("", "權狀沒列公設，坪數要再確認");
   tag("", `符合度 ${score(x)}`);
   li.append(t);
   const src = D.sources[x.source], notes = [x.note, x.fee ? `管理費約 ${fmt(x.fee)} 元` : null].filter(Boolean).join("；");
@@ -147,6 +150,9 @@ function apply() {
   const out = D.listings.filter(x => ds.includes(x.district) && within(x.price, n("p0"), n("p1")) && within(area(x), n("a0"), n("a1"))
     && within(x.age, n("y0"), n("y1")) && (!v.get("lift") || x.elevator || /華廈|大樓/.test(x.type)) && (!v.get("home") || !nonHome(x.use))
     && (v.get("far") || x.walk_min != null) && (v.get("gone") || x.status === "active"));
+  // 條件會記在這台裝置上；收合時也要看得出有在篩
+  const on = ["p0", "p1", "a0", "a1", "y0", "y1"].filter(k => n(k) != null).length + ["lift", "home", "gone"].filter(k => v.get(k)).length + (v.get("far") ? 0 : 1);
+  $("#active").textContent = on ? `（已設 ${on} 項）` : "";
   const s = v.get("sort"), by = {
     fit: (a, b) => score(b) - score(a) || a.price - b.price,
     price: (a, b) => a.price - b.price,
@@ -190,13 +196,13 @@ function restore() {
     const r = D.rules;
     $("#rules-line").textContent = `出售，${fmt(r.max_price)} 萬內，${r.min_rooms} 房以上，室內 ${r.min_main_aux} 坪以上，不含頂樓，捷運步行 ${r.max_walk_min} 分鐘內`;
     for (const d of Object.values(r.districts)) {
-      const l = el("label", "opt"), i = el("input"); i.type = "checkbox"; i.name = "d"; i.value = d; i.checked = true;
+      const l = el("label", "opt"), i = el("input"); i.type = "checkbox"; i.name = "d"; i.value = d; i.defaultChecked = true;
       l.append(i, el("span", "", d)); $("#districts").append(l);
     }
     sources(); restore(); apply();
     f.addEventListener("input", () => { shown = 40; apply(); });
     $("#more").onclick = () => { shown += 40; apply(); };
-    $("#reset").onclick = () => { f.reset(); shown = 40; apply(); };
+    $("#clear").onclick = () => { f.reset(); shown = 40; apply(); };
   } catch (e) {
     $("#fatal").hidden = false; $("#fatal").textContent = `資料讀不到，這頁現在不能用（${e.message}）。`;
   }
