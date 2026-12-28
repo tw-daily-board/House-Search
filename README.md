@@ -6,7 +6,7 @@
 - `data/listings.json`：物件資料。`data/cache.json` 是開過的內頁（14 天內不重開）和每筆刊登第一次出現的日期。
 - `config.json`：找房條件、來源開關、已通車捷運站名單。
 - `scripts/update.py`：每天讀取並比對。只用 Python 標準函式庫。
-- `.github/workflows/daily.yml`：更新流程。**目前只能手動執行，每天自動跑還沒開。**
+- `.github/workflows/daily.yml`：每天台北時間 07:17 左右讀取、存檔並發布網頁，也可以手動執行。需要在 Settings → Pages 把 Source 設成 GitHub Actions。
 
 ## 收錄條件
 

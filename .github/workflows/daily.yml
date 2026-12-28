@@ -1,25 +1,56 @@
-name: 每日更新物件
+name: 每日更新並發布
 on:
+  schedule:
+    - cron: "17 23 * * *"   # UTC，等於台北每天 07:17；GitHub 忙的時候會延後
   workflow_dispatch:
-  # 每天自動跑還沒開。決定時間後拿掉下面兩行的註解（cron 用 UTC，台北時間減 8 小時）。
-  # schedule:
-  #   - cron: "17 23 * * *"   # 台北 07:17
+  push:
+    branches: [main]
+    paths: [index.html]     # 改網頁時只重新發布，不重讀資料
 permissions:
-  contents: write
+  contents: read
 concurrency: daily-update
 jobs:
   update:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v5
       - run: python3 -m unittest discover -s scripts
       - id: update
         run: python3 scripts/update.py
       - name: 存檔（失敗也存，網頁才會顯示紅字）
-        if: always() && steps.update.outcome != 'skipped'
+        if: always() && (steps.update.outcome == 'success' || steps.update.outcome == 'failure')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || { git commit -m "更新物件資料 $(TZ=Asia/Taipei date +%F)"; git push; }
+
+  # GITHUB_TOKEN 推的 commit 不會觸發 Pages 的分支建置，所以由這裡直接發布。
+  # 更新失敗也要發布，紅字才會出現在網頁上。
+  publish:
+    needs: update
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main             # 要拿到上一步剛存的資料
+      - run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp data/listings.json _site/data/
+      - uses: actions/upload-pages-artifact@v4
+      - id: deploy
+        uses: actions/deploy-pages@v4
