@@ -2,10 +2,10 @@
  "sources": {
   "hb": {
    "name": "住商不動產",
-   "last_try": "2026-12-28T08:22+08:00",
+   "last_try": "2026-12-28T08:29+08:00",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-28T08:22+08:00",
+   "last_ok": "2026-12-28T08:29+08:00",
    "stats": {
     "site_total": 400,
     "listed": 379,
@@ -4861,5 +4861,5 @@
   "keep_delisted_days": 30,
   "details_per_day": 60
  },
- "updated": "2026-12-28T08:22+08:00"
+ "updated": "2026-12-28T08:29+08:00"
 }
