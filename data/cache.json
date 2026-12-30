@@ -2639,6 +2639,35 @@
 "use": null,
 "walk_min": 8
 },
+"hb:WS70232": {
+"age": 41.6,
+"aux": null,
+"common": 8.51,
+"detail_at": "2026-12-28",
+"district": "中山區",
+"elevator": true,
+"fee": 2400,
+"floor": 4,
+"floors": 12,
+"id": "hb:WS70232",
+"layout": "3房1廳1衛",
+"leasehold": null,
+"listed_price": 1980,
+"main": 17.81,
+"meters": 472,
+"name": "幸運大厦，林森北路",
+"note": null,
+"price": 1800,
+"registered": 26.32,
+"road": "林森北路",
+"rooms": 3,
+"source": "hb",
+"station": "中山國小",
+"type": "大樓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=WS70232",
+"use": "商業用",
+"walk_min": 6
+},
 "hb:WS70526": {
 "age": 30.4,
 "aux": 0.64,
@@ -3480,35 +3509,6 @@
 "use": "集合住宅",
 "walk_min": 7
 },
-"hb:WS77206": {
-"age": 19.3,
-"aux": 2.6,
-"common": 10.89,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": 2050,
-"floor": 6,
-"floors": 11,
-"id": "hb:WS77206",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 13.09,
-"meters": 452,
-"name": "天水錄，天水路",
-"note": "車位：私有, 塔式車位，問清楚是否含在總價",
-"price": 2650,
-"registered": 26.57,
-"road": "天水路",
-"rooms": 2,
-"source": "hb",
-"station": "北門",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS77206",
-"use": "住家用",
-"walk_min": 6
-},
 "hb:WS77271": {
 "age": 47.2,
 "aux": 3.34,
@@ -3913,35 +3913,6 @@
 "type": "大樓",
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS78640",
 "use": null,
-"walk_min": 7
-},
-"hb:WS78672": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2346,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS78672",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": 1980,
-"main": 20.58,
-"meters": 545,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS78672",
-"use": "集合住宅",
 "walk_min": 7
 },
 "hb:WS78719": {
@@ -5046,35 +5017,6 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:WS84770": {
-"age": 42.8,
-"aux": 4.45,
-"common": 1.65,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 600,
-"floor": 5,
-"floors": 7,
-"id": "hb:WS84770",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 27.36,
-"meters": 556,
-"name": "松江福邸，民權東路二段",
-"note": null,
-"price": 2980,
-"registered": 33.46,
-"road": "民權東路二段",
-"rooms": 3,
-"source": "hb",
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS84770",
-"use": "住家用",
-"walk_min": 7
-},
 "hb:WS85629": {
 "age": 47.3,
 "aux": null,
@@ -5490,7 +5432,7 @@
 "elevator": null,
 "fee": null,
 "floor": 4,
-"floors": 51,
+"floors": 5,
 "id": "hb:WS87556",
 "layout": "2房2廳1衛",
 "leasehold": null,
@@ -7365,6 +7307,35 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS93772",
 "use": "商業用",
 "walk_min": 5
+},
+"hb:WS93974": {
+"age": 11.2,
+"aux": 2.77,
+"common": 10.77,
+"detail_at": "2026-12-28",
+"district": "中山區",
+"elevator": null,
+"fee": 4800,
+"floor": 3,
+"floors": 14,
+"id": "hb:WS93974",
+"layout": "3房1廳1衛",
+"leasehold": null,
+"listed_price": null,
+"main": 15.74,
+"meters": 782,
+"name": "TAKUMI/中山藝術紀，建國北路三段",
+"note": null,
+"price": 2988,
+"registered": 29.28,
+"road": "建國北路三段",
+"rooms": 3,
+"source": "hb",
+"station": "行天宮",
+"type": "大樓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=WS93974",
+"use": "住家用",
+"walk_min": 10
 },
 "hb:YS183493": {
 "age": 56.9,
@@ -9396,6 +9367,10 @@ true
 "2026-12-28",
 true
 ],
+"hb:WS70232": [
+"2026-12-29",
+false
+],
 "hb:WS70326": [
 "2026-12-28",
 true
@@ -9552,10 +9527,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS77206": [
-"2026-12-28",
-true
-],
 "hb:WS77271": [
 "2026-12-28",
 true
@@ -9617,10 +9588,6 @@ true
 true
 ],
 "hb:WS78640": [
-"2026-12-28",
-true
-],
-"hb:WS78672": [
 "2026-12-28",
 true
 ],
@@ -9833,10 +9800,6 @@ true
 true
 ],
 "hb:WS84529": [
-"2026-12-28",
-true
-],
-"hb:WS84770": [
 "2026-12-28",
 true
 ],
@@ -10232,6 +10195,10 @@ true
 "2026-12-28",
 true
 ],
+"hb:WS93974": [
+"2026-12-29",
+false
+],
 "hb:YS183493": [
 "2026-12-28",
 true
@@ -10443,6 +10410,10 @@ true
 "hb:ZS194954": [
 "2026-12-28",
 true
+],
+"hb:ZS195033": [
+"2026-12-29",
+false
 ],
 "hb:ZS199351": [
 "2026-12-28",
