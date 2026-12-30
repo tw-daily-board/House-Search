@@ -2,14 +2,14 @@
  "sources": {
   "hb": {
    "name": "住商不動產",
-   "last_try": "2026-12-30T08:43+08:00",
+   "last_try": "2026-12-30T09:06+08:00",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T08:43+08:00",
+   "last_ok": "2026-12-30T09:06+08:00",
    "stats": {
-    "site_total": 381,
-    "listed": 378,
-    "opened": 0,
+    "site_total": 382,
+    "listed": 379,
+    "opened": 1,
     "pending": 0,
     "rejected": {
      "頂樓": 61,
@@ -50,6 +50,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -94,6 +95,7 @@
    "fee": 750,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -125,8 +127,7 @@
      "2026-12-28",
      2580
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:QS54540",
@@ -155,6 +156,7 @@
    "fee": 400,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -199,6 +201,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -243,6 +246,7 @@
    "fee": null,
    "leasehold": null,
    "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -258,8 +262,7 @@
      "2026-12-28",
      2688
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS45031",
@@ -288,6 +291,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -314,8 +318,7 @@
      "2026-12-28",
      2750
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS47237",
@@ -344,6 +347,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -359,8 +363,7 @@
      "2026-12-28",
      2880
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS47873",
@@ -389,6 +392,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -404,8 +408,7 @@
      "2026-12-28",
      2580
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS54174",
@@ -434,6 +437,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -449,8 +453,7 @@
      "2026-12-28",
      2335
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS54178",
@@ -479,6 +482,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -494,8 +498,7 @@
      "2026-12-28",
      2255
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS58798",
@@ -524,6 +527,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -555,8 +559,7 @@
      "2026-12-28",
      2658
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS60117",
@@ -585,6 +588,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -600,8 +604,7 @@
      "2026-12-28",
      2800
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS63406",
@@ -630,6 +633,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -645,8 +649,7 @@
      "2026-12-28",
      2860
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS65765",
@@ -675,6 +678,7 @@
    "fee": 3071,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -719,6 +723,7 @@
    "fee": null,
    "leasehold": null,
    "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -734,8 +739,7 @@
      "2026-12-28",
      2600
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS66595",
@@ -764,6 +768,7 @@
    "fee": null,
    "leasehold": null,
    "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -779,8 +784,7 @@
      "2026-12-28",
      2600
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS68465",
@@ -809,6 +813,7 @@
    "fee": 500,
    "leasehold": null,
    "note": "車位：其他, 坡道平面，問清楚是否含在總價",
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -835,8 +840,7 @@
      "2026-12-28",
      2988
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS68613",
@@ -865,6 +869,7 @@
    "fee": 1575,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -886,8 +891,7 @@
      "2026-12-28",
      2988
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS68740",
@@ -916,6 +920,7 @@
    "fee": null,
    "leasehold": null,
    "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1021,6 +1026,7 @@
    "fee": 1000,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1047,8 +1053,7 @@
      "2026-12-28",
      3000
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS69316",
@@ -1077,6 +1082,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1123,8 +1129,7 @@
      "2026-12-28",
      1438
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS69576",
@@ -1153,6 +1158,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1197,6 +1203,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1212,8 +1219,7 @@
      "2026-12-28",
      2888
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS74029",
@@ -1242,6 +1248,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1257,8 +1264,7 @@
      "2026-12-28",
      2588
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS77368",
@@ -1287,6 +1293,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1302,8 +1309,7 @@
      "2026-12-28",
      2488
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS77714",
@@ -1332,6 +1338,7 @@
    "fee": 500,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1347,8 +1354,7 @@
      "2026-12-28",
      2280
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS77729",
@@ -1377,6 +1383,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1421,6 +1428,7 @@
    "fee": null,
    "leasehold": true,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1436,8 +1444,7 @@
      "2026-12-28",
      558
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS80207",
@@ -1466,6 +1473,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "偏",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1481,8 +1489,7 @@
      "2026-12-28",
      2180
     ]
-   ],
-   "spot": "偏"
+   ]
   },
   {
    "id": "hb:WS80654",
@@ -1511,6 +1518,7 @@
    "fee": 2600,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1526,8 +1534,7 @@
      "2026-12-28",
      2998
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS82450",
@@ -1556,6 +1563,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1571,8 +1579,7 @@
      "2026-12-28",
      2999
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS83263",
@@ -1601,6 +1608,7 @@
    "fee": 600,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1632,8 +1640,7 @@
      "2026-12-28",
      2980
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS84472",
@@ -1662,6 +1669,7 @@
    "fee": 400,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1706,6 +1714,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1750,6 +1759,7 @@
    "fee": null,
    "leasehold": null,
    "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1765,8 +1775,7 @@
      "2026-12-28",
      2180
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS86962",
@@ -1795,6 +1804,7 @@
    "fee": 2000,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1839,6 +1849,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1854,8 +1865,7 @@
      "2026-12-28",
      2880
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS87556",
@@ -1884,6 +1894,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1899,8 +1910,7 @@
      "2026-12-28",
      2050
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS88142",
@@ -1929,6 +1939,7 @@
    "fee": null,
    "leasehold": null,
    "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -1944,8 +1955,7 @@
      "2026-12-28",
      2100
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS88942",
@@ -1974,6 +1984,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2064,6 +2075,7 @@
    "fee": 600,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2079,8 +2091,7 @@
      "2026-12-28",
      2880
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS89899",
@@ -2109,6 +2120,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2153,6 +2165,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2197,6 +2210,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2247,6 +2261,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2262,8 +2277,7 @@
      "2026-12-28",
      2288
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:WS90812",
@@ -2292,6 +2306,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2307,8 +2322,7 @@
      "2026-12-28",
      2168
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS90948",
@@ -2337,6 +2351,7 @@
    "fee": 400,
    "leasehold": null,
    "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2352,8 +2367,7 @@
      "2026-12-28",
      2100
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS91096",
@@ -2382,6 +2396,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2432,6 +2447,7 @@
    "fee": 209,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2476,6 +2492,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2546,6 +2563,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2561,8 +2579,7 @@
      "2026-12-28",
      2200
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS91999",
@@ -2591,6 +2608,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2641,6 +2659,7 @@
    "fee": 500,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2656,8 +2675,7 @@
      "2026-12-28",
      2580
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:WS92678",
@@ -2686,6 +2704,7 @@
    "fee": 800,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2736,6 +2755,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2780,6 +2800,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2795,8 +2816,7 @@
      "2026-12-28",
      2338
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:YS188169",
@@ -2825,6 +2845,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2840,8 +2861,7 @@
      "2026-12-28",
      2750
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:YS203415",
@@ -2870,6 +2890,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "混",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2885,8 +2906,7 @@
      "2026-12-28",
      2888
     ]
-   ],
-   "spot": "混"
+   ]
   },
   {
    "id": "hb:YS204087",
@@ -2961,6 +2981,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -2976,8 +2997,7 @@
      "2026-12-28",
      1988
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:YS205396",
@@ -3006,6 +3026,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -3050,6 +3071,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -3065,8 +3087,7 @@
      "2026-12-28",
      2750
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:YS207469",
@@ -3095,6 +3116,7 @@
    "fee": null,
    "leasehold": null,
    "note": "含加蓋 1廳",
+   "spot": "住",
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -3110,8 +3132,7 @@
      "2026-12-28",
      2650
     ]
-   ],
-   "spot": "住"
+   ]
   },
   {
    "id": "hb:ZS177094",
@@ -3140,6 +3161,7 @@
    "fee": 250,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -3184,6 +3206,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -3228,6 +3251,7 @@
    "fee": null,
    "leasehold": null,
    "note": null,
+   "spot": null,
    "detail_at": "2026-12-28",
    "first_seen": "2026-12-28",
    "baseline": true,
@@ -3270,7 +3294,7 @@
    "updated": "2026-12-30"
   }
  },
- "updated": "2026-12-30T08:43+08:00",
+ "updated": "2026-12-30T09:06+08:00",
  "excluded": [
   {
    "id": "hb:OS226032",
@@ -3358,6 +3382,14 @@
    "name": "林森北路公寓",
    "district": "中山區",
    "price": 1688,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS70196",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS70196",
+   "name": "春暉新世界，林森北路",
+   "district": "中山區",
+   "price": 2988,
    "why": "排除路段"
   },
   {
@@ -3566,7 +3598,7 @@
    "name": "甘州街公寓",
    "district": "大同區",
    "price": 2388,
-   "why": "非住宅區（同路段 4 層樓的門牌 13 個都不是）"
+   "why": "非住宅區（同路段 4 層樓的門牌 14 個都不是）"
   },
   {
    "id": "hb:WS89813",
