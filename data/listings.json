@@ -24,429 +24,6 @@
  },
  "listings": [
   {
-   "id": "hb:OS226032",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS226032",
-   "name": "春暉新世界，林森北路",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "大樓",
-   "layout": "3房1廳1衛",
-   "rooms": 3,
-   "main": 20.26,
-   "aux": null,
-   "common": 7.07,
-   "registered": 27.33,
-   "price": 1638,
-   "listed_price": 1776,
-   "floor": 5,
-   "floors": 13,
-   "age": 42.3,
-   "elevator": null,
-   "use": "商業用",
-   "station": "中山國小",
-   "meters": 331,
-   "walk_min": 5,
-   "fee": 2186,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS72729",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS72729",
-     "price": 1638
-    },
-    {
-     "id": "hb:ZS187554",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS187554",
-     "price": 1638
-    }
-   ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1638
-    ]
-   ]
-  },
-  {
-   "id": "hb:OS226117",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS226117",
-   "name": "春暉新世界，林森北路",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "大樓",
-   "layout": "2房1廳1衛",
-   "rooms": 2,
-   "main": 25.43,
-   "aux": null,
-   "common": 8.85,
-   "registered": 34.27,
-   "price": 1988,
-   "listed_price": 2228,
-   "floor": 5,
-   "floors": 13,
-   "age": 42.3,
-   "elevator": null,
-   "use": "商業用",
-   "station": "中山國小",
-   "meters": 331,
-   "walk_min": 5,
-   "fee": 2742,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS72733",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS72733",
-     "price": 1988
-    },
-    {
-     "id": "hb:ZS187553",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS187553",
-     "price": 1988
-    },
-    {
-     "id": "hb:ZS190182",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS190182",
-     "price": 1988
-    }
-   ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1988
-    ]
-   ]
-  },
-  {
-   "id": "hb:OS228211",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS228211",
-   "name": "康寧華廈，林森北路",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "華廈",
-   "layout": "3房2廳1衛",
-   "rooms": 3,
-   "main": 20.58,
-   "aux": null,
-   "common": 2.88,
-   "registered": 23.46,
-   "price": 1880,
-   "listed_price": 1980,
-   "floor": 5,
-   "floors": 12,
-   "age": 49.9,
-   "elevator": null,
-   "use": null,
-   "station": "雙連",
-   "meters": 545,
-   "walk_min": 7,
-   "fee": 2346,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:OS232171",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=OS232171",
-     "price": 1880
-    },
-    {
-     "id": "hb:QS49885",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=QS49885",
-     "price": 1880
-    },
-    {
-     "id": "hb:QS52058",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=QS52058",
-     "price": 1880
-    },
-    {
-     "id": "hb:QS52593",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=QS52593",
-     "price": 1880
-    },
-    {
-     "id": "hb:QS53420",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=QS53420",
-     "price": 1880
-    },
-    {
-     "id": "hb:TS147076",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=TS147076",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78463",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78463",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78564",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78564",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78568",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78568",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78622",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78622",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78640",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78640",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78719",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78719",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78748",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78748",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78771",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78771",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78811",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78811",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78823",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78823",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78830",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78830",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS78924",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78924",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS79533",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS79533",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS79964",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS79964",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS82710",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS82710",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS87791",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS87791",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS89041",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS89041",
-     "price": 1880
-    },
-    {
-     "id": "hb:WS91317",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS91317",
-     "price": 1880
-    },
-    {
-     "id": "hb:YS202721",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=YS202721",
-     "price": 1880
-    },
-    {
-     "id": "hb:ZS203823",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS203823",
-     "price": 1880
-    },
-    {
-     "id": "hb:CS187115",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=CS187115",
-     "price": 1980
-    },
-    {
-     "id": "hb:CS187825",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=CS187825",
-     "price": 1980
-    },
-    {
-     "id": "hb:QS49404",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=QS49404",
-     "price": 1980
-    },
-    {
-     "id": "hb:QS51407",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=QS51407",
-     "price": 1980
-    },
-    {
-     "id": "hb:WS78848",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS78848",
-     "price": 1980
-    }
-   ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1880
-    ]
-   ]
-  },
-  {
-   "id": "hb:OS231451",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS231451",
-   "name": "春暉新世界，路段沒寫",
-   "district": "中山區",
-   "road": null,
-   "type": "大樓",
-   "layout": "3房1廳1衛",
-   "rooms": 3,
-   "main": 20.26,
-   "aux": 7.07,
-   "common": null,
-   "registered": 27.33,
-   "price": 1638,
-   "listed_price": null,
-   "floor": 5,
-   "floors": 13,
-   "age": 42.3,
-   "elevator": null,
-   "use": "商業用",
-   "station": "中山國小",
-   "meters": 731,
-   "walk_min": 10,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1638
-    ]
-   ]
-  },
-  {
-   "id": "hb:OS231453",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS231453",
-   "name": "春暉新世界，路段沒寫",
-   "district": "中山區",
-   "road": null,
-   "type": "大樓",
-   "layout": "3房1廳1衛",
-   "rooms": 3,
-   "main": 25.43,
-   "aux": null,
-   "common": 8.85,
-   "registered": 34.28,
-   "price": 1988,
-   "listed_price": null,
-   "floor": 5,
-   "floors": 13,
-   "age": 42.3,
-   "elevator": null,
-   "use": "商業用",
-   "station": "中山國小",
-   "meters": 731,
-   "walk_min": 10,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1988
-    ]
-   ]
-  },
-  {
-   "id": "hb:OS239493",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS239493",
-   "name": "統一大廈(林森北路622號)",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "大樓",
-   "layout": "2房2廳",
-   "rooms": 2,
-   "main": 28.81,
-   "aux": 0.86,
-   "common": null,
-   "registered": 29.67,
-   "price": 2040,
-   "listed_price": null,
-   "floor": 4,
-   "floors": 7,
-   "age": 52.3,
-   "elevator": true,
-   "use": "住家用",
-   "station": "中山國小",
-   "meters": 517,
-   "walk_min": 7,
-   "fee": 9600,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2040
-    ]
-   ]
-  },
-  {
    "id": "hb:QS44309",
    "source": "hb",
    "url": "https://www.hbhousing.com.tw/detail/?sn=QS44309",
@@ -484,7 +61,11 @@
      "2026-12-28",
      2990
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 10 個都在住宅區"
+   }
   },
   {
    "id": "hb:QS50959",
@@ -540,7 +121,11 @@
      "2026-12-28",
      2580
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
+   }
   },
   {
    "id": "hb:QS54540",
@@ -580,7 +165,11 @@
      "2026-12-28",
      1888
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 8 個都在住宅區"
+   }
   },
   {
    "id": "hb:QS54863",
@@ -620,7 +209,11 @@
      "2026-12-28",
      1880
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   }
   },
   {
    "id": "hb:TS141098",
@@ -660,167 +253,11 @@
      "2026-12-28",
      2688
     ]
-   ]
-  },
-  {
-   "id": "hb:WS15379",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS15379",
-   "name": "甘州街公寓",
-   "district": "大同區",
-   "road": "甘州街",
-   "type": "公寓",
-   "layout": "3房1廳3衛",
-   "rooms": 3,
-   "main": 24.63,
-   "aux": null,
-   "common": null,
-   "registered": 24.63,
-   "price": 2388,
-   "listed_price": null,
-   "floor": 1,
-   "floors": 4,
-   "age": 53.7,
-   "elevator": null,
-   "use": null,
-   "station": null,
-   "meters": null,
-   "walk_min": null,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2388
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS33760",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS33760",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "公寓",
-   "layout": "4房4衛",
-   "rooms": 4,
-   "main": 21.54,
-   "aux": 4.16,
-   "common": null,
-   "registered": 25.7,
-   "price": 1968,
-   "listed_price": null,
-   "floor": 3,
-   "floors": 4,
-   "age": 56.0,
-   "elevator": null,
-   "use": "住家用",
-   "station": "松江南京",
-   "meters": 611,
-   "walk_min": 8,
-   "fee": null,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1968
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS42074",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS42074",
-   "name": "大華金華大廈，南京東路五段",
-   "district": "松山區",
-   "road": "南京東路五段",
-   "type": "大樓",
-   "layout": "5房5衛",
-   "rooms": 5,
-   "main": 25.77,
-   "aux": 0.71,
-   "common": 7.77,
-   "registered": 34.26,
-   "price": 2980,
-   "listed_price": 3280,
-   "floor": 5,
-   "floors": 12,
-   "age": 44.6,
-   "elevator": null,
-   "use": "商業用",
-   "station": "南京三民",
-   "meters": 357,
-   "walk_min": 5,
-   "fee": 2720,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2980
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS43264",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS43264",
-   "name": "春暉新世界，林森北路",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "大樓",
-   "layout": "3房3衛",
-   "rooms": 3,
-   "main": 19.6,
-   "aux": 1.87,
-   "common": 4.12,
-   "registered": 25.6,
-   "price": 1680,
-   "listed_price": 1980,
-   "floor": 4,
-   "floors": 13,
-   "age": 42.3,
-   "elevator": true,
-   "use": "商場.餐廳.辦公室.遊藝場",
-   "station": null,
-   "meters": null,
-   "walk_min": null,
-   "fee": null,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1680
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
+   }
   },
   {
    "id": "hb:WS45031",
@@ -871,7 +308,11 @@
      "2026-12-28",
      2750
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 6 個，66% 在住宅區"
+   }
   },
   {
    "id": "hb:WS47237",
@@ -911,7 +352,11 @@
      "2026-12-28",
      2880
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
+   }
   },
   {
    "id": "hb:WS47873",
@@ -951,87 +396,11 @@
      "2026-12-28",
      2580
     ]
-   ]
-  },
-  {
-   "id": "hb:WS49959",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS49959",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "公寓",
-   "layout": "4房4衛",
-   "rooms": 4,
-   "main": 21.84,
-   "aux": null,
-   "common": null,
-   "registered": 21.84,
-   "price": 1980,
-   "listed_price": null,
-   "floor": 2,
-   "floors": 4,
-   "age": 48.3,
-   "elevator": null,
-   "use": null,
-   "station": "中山",
-   "meters": 645,
-   "walk_min": 9,
-   "fee": null,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1980
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS52383",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS52383",
-   "name": "金統一大樓，德惠街",
-   "district": "中山區",
-   "road": "德惠街",
-   "type": "大樓",
-   "layout": "2房1廳1衛",
-   "rooms": 2,
-   "main": 21.5,
-   "aux": 1.63,
-   "common": 4.58,
-   "registered": 27.71,
-   "price": 2180,
-   "listed_price": 2480,
-   "floor": 4,
-   "floors": 11,
-   "age": 44.8,
-   "elevator": null,
-   "use": "辦公室",
-   "station": "中山國小",
-   "meters": 440,
-   "walk_min": 6,
-   "fee": 1550,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2180
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 115 個，73% 在住宅區"
+   }
   },
   {
    "id": "hb:WS54174",
@@ -1071,7 +440,11 @@
      "2026-12-28",
      2335
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+   }
   },
   {
    "id": "hb:WS54178",
@@ -1111,47 +484,11 @@
      "2026-12-28",
      2255
     ]
-   ]
-  },
-  {
-   "id": "hb:WS54202",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS54202",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "公寓",
-   "layout": "4房4衛",
-   "rooms": 4,
-   "main": 21.54,
-   "aux": null,
-   "common": null,
-   "registered": 21.54,
-   "price": 1750,
-   "listed_price": 1950,
-   "floor": 3,
-   "floors": 4,
-   "age": 61.1,
-   "elevator": null,
-   "use": null,
-   "station": null,
-   "meters": null,
-   "walk_min": null,
-   "fee": null,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1750
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+   }
   },
   {
    "id": "hb:WS58798",
@@ -1207,7 +544,11 @@
      "2026-12-28",
      2658
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+   }
   },
   {
    "id": "hb:WS60117",
@@ -1247,47 +588,11 @@
      "2026-12-28",
      2800
     ]
-   ]
-  },
-  {
-   "id": "hb:WS62617",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS62617",
-   "name": "景隆大樓，民生西路",
-   "district": "大同區",
-   "road": "民生西路",
-   "type": "大樓",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 27.2,
-   "aux": 6.35,
-   "common": null,
-   "registered": 33.55,
-   "price": 2380,
-   "listed_price": 2550,
-   "floor": 4,
-   "floors": 11,
-   "age": 49.5,
-   "elevator": true,
-   "use": "住家用",
-   "station": "北門",
-   "meters": 866,
-   "walk_min": 11,
-   "fee": 2660,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2380
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
+   }
   },
   {
    "id": "hb:WS63406",
@@ -1327,7 +632,11 @@
      "2026-12-28",
      2860
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 63 個，88% 在住宅區"
+   }
   },
   {
    "id": "hb:WS65765",
@@ -1367,7 +676,11 @@
      "2026-12-28",
      2650
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 56 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS66566",
@@ -1407,7 +720,11 @@
      "2026-12-28",
      2600
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
+   }
   },
   {
    "id": "hb:WS66595",
@@ -1447,7 +764,11 @@
      "2026-12-28",
      2600
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
+   }
   },
   {
    "id": "hb:WS68465",
@@ -1498,7 +819,11 @@
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 13 層樓的門牌 4 個，50% 在住宅區"
+   }
   },
   {
    "id": "hb:WS68613",
@@ -1544,7 +869,11 @@
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 8 個，75% 在住宅區"
+   }
   },
   {
    "id": "hb:WS68740",
@@ -1645,7 +974,11 @@
      "2026-12-28",
      1600
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 43 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS68779",
@@ -1696,7 +1029,11 @@
      "2026-12-28",
      3000
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 8 層樓的門牌 10 個，80% 在住宅區"
+   }
   },
   {
    "id": "hb:WS69316",
@@ -1767,7 +1104,11 @@
      "2026-12-28",
      1438
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
+   }
   },
   {
    "id": "hb:WS69576",
@@ -1807,87 +1148,11 @@
      "2026-12-28",
      2480
     ]
-   ]
-  },
-  {
-   "id": "hb:WS69938",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS69938",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "公寓",
-   "layout": "2房2廳2衛",
-   "rooms": 2,
-   "main": 21.79,
-   "aux": 1.6,
-   "common": null,
-   "registered": 23.38,
-   "price": 1688,
-   "listed_price": 1758,
-   "floor": 2,
-   "floors": 3,
-   "age": 62.3,
-   "elevator": null,
-   "use": null,
-   "station": "中山",
-   "meters": 620,
-   "walk_min": 8,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1688
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS70797",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS70797",
-   "name": "錦州街透天",
-   "district": "中山區",
-   "road": "錦州街",
-   "type": "透天",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 25.94,
-   "aux": null,
-   "common": null,
-   "registered": 25.94,
-   "price": 2980,
-   "listed_price": 3450,
-   "floor": 1,
-   "floors": 2,
-   "age": 62.1,
-   "elevator": null,
-   "use": "住家用",
-   "station": "行天宮",
-   "meters": 382,
-   "walk_min": 5,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2980
-    ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 4 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS71397",
@@ -1933,47 +1198,11 @@
      "2026-12-28",
      2688
     ]
-   ]
-  },
-  {
-   "id": "hb:WS72917",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS72917",
-   "name": "康寧華廈，林森北路",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "大樓",
-   "layout": "5房5衛",
-   "rooms": 5,
-   "main": 28.3,
-   "aux": 2.61,
-   "common": 4.9,
-   "registered": 35.82,
-   "price": 2500,
-   "listed_price": null,
-   "floor": 4,
-   "floors": 12,
-   "age": 49.9,
-   "elevator": null,
-   "use": "集合住宅",
-   "station": "雙連",
-   "meters": 545,
-   "walk_min": 7,
-   "fee": 3582,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2500
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
+   }
   },
   {
    "id": "hb:WS73206",
@@ -2013,7 +1242,11 @@
      "2026-12-28",
      1768
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
+   }
   },
   {
    "id": "hb:WS73329",
@@ -2053,47 +1286,11 @@
      "2026-12-28",
      2888
     ]
-   ]
-  },
-  {
-   "id": "hb:WS73963",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS73963",
-   "name": "芝麻大廈，復興北路",
-   "district": "松山區",
-   "road": "復興北路",
-   "type": "大樓",
-   "layout": "4房1廳1衛",
-   "rooms": 4,
-   "main": 23.82,
-   "aux": 3.52,
-   "common": 6.08,
-   "registered": 33.42,
-   "price": 2988,
-   "listed_price": 3088,
-   "floor": 13,
-   "floors": 15,
-   "age": 48.3,
-   "elevator": null,
-   "use": "詳見謄本或使照",
-   "station": "南京復興",
-   "meters": 427,
-   "walk_min": 6,
-   "fee": 2712,
-   "leasehold": null,
-   "note": "車位：排隊，問清楚是否含在總價",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2988
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 157 個，74% 在住宅區"
+   }
   },
   {
    "id": "hb:WS74029",
@@ -2133,7 +1330,11 @@
      "2026-12-28",
      2588
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 47 個，97% 在住宅區"
+   }
   },
   {
    "id": "hb:WS77368",
@@ -2173,7 +1374,11 @@
      "2026-12-28",
      2488
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 14 個，64% 在住宅區"
+   }
   },
   {
    "id": "hb:WS77714",
@@ -2213,7 +1418,11 @@
      "2026-12-28",
      2280
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
+   }
   },
   {
    "id": "hb:WS77729",
@@ -2253,7 +1462,11 @@
      "2026-12-28",
      2835
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 8 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS78205",
@@ -2293,133 +1506,11 @@
      "2026-12-28",
      558
     ]
-   ]
-  },
-  {
-   "id": "hb:WS78746",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS78746",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "公寓",
-   "layout": "3房2廳1.5衛",
-   "rooms": 3,
-   "main": 26.3,
-   "aux": 1.94,
-   "common": null,
-   "registered": 28.24,
-   "price": 1850,
-   "listed_price": 2118,
-   "floor": 3,
-   "floors": 5,
-   "age": 50.3,
-   "elevator": null,
-   "use": "住家用",
-   "station": "中山國小",
-   "meters": 452,
-   "walk_min": 6,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1850
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS79379",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS79379",
-   "name": "國賓藝術，中山北路二段",
-   "district": "中山區",
-   "road": "中山北路二段",
-   "type": "大樓",
-   "layout": "3房3衛",
-   "rooms": 3,
-   "main": 22.58,
-   "aux": null,
-   "common": 14.65,
-   "registered": 37.22,
-   "price": 2968,
-   "listed_price": 3188,
-   "floor": 2,
-   "floors": 16,
-   "age": 27.3,
-   "elevator": null,
-   "use": "住家用",
-   "station": "雙連",
-   "meters": 432,
-   "walk_min": 6,
-   "fee": null,
-   "leasehold": null,
-   "note": "車位：私有, 坡機，問清楚是否含在總價；沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2968
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS80202",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS80202",
-   "name": "芝麻大廈，長安東路二段",
-   "district": "松山區",
-   "road": "長安東路二段",
-   "type": "大樓",
-   "layout": "2房1廳2衛",
-   "rooms": 2,
-   "main": 20.02,
-   "aux": 2.35,
-   "common": 5.03,
-   "registered": 27.39,
-   "price": 2680,
-   "listed_price": 2780,
-   "floor": 9,
-   "floors": 15,
-   "age": 48.3,
-   "elevator": null,
-   "use": "集合住宅",
-   "station": null,
-   "meters": null,
-   "walk_min": null,
-   "fee": 1507,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS93320",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS93320",
-     "price": 2680
-    }
    ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2680
-    ]
-   ]
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 104 個，0% 在住宅區"
+   }
   },
   {
    "id": "hb:WS80207",
@@ -2459,7 +1550,11 @@
      "2026-12-28",
      2180
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
+   }
   },
   {
    "id": "hb:WS80654",
@@ -2499,93 +1594,11 @@
      "2026-12-28",
      2998
     ]
-   ]
-  },
-  {
-   "id": "hb:WS82223",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS82223",
-   "name": "金銀南京大樓，基隆路一段",
-   "district": "松山區",
-   "road": "基隆路一段",
-   "type": "大樓",
-   "layout": "4房2廳2衛",
-   "rooms": 4,
-   "main": 23.64,
-   "aux": 4.3,
-   "common": 3.93,
-   "registered": 31.86,
-   "price": 2866,
-   "listed_price": null,
-   "floor": 2,
-   "floors": 12,
-   "age": 46.3,
-   "elevator": true,
-   "use": "商業用",
-   "station": "南京三民",
-   "meters": 587,
-   "walk_min": 8,
-   "fee": 1550,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2866
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS82276",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS82276",
-   "name": "金六條，林森北路",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "華廈",
-   "layout": "4房1廳4衛",
-   "rooms": 4,
-   "main": 24.09,
-   "aux": 3.41,
-   "common": 4.99,
-   "registered": 32.48,
-   "price": 2288,
-   "listed_price": 2388,
-   "floor": 2,
-   "floors": 7,
-   "age": 41.2,
-   "elevator": null,
-   "use": "集合住宅",
-   "station": "中山",
-   "meters": 678,
-   "walk_min": 9,
-   "fee": 2500,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS75217",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS75217",
-     "price": 2599
-    }
    ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2288
-    ]
-   ]
+   "area": {
+    "status": "unsure",
+    "why": "同路段 12 層樓的門牌 16 個，12% 在住宅區"
+   }
   },
   {
    "id": "hb:WS82450",
@@ -2625,47 +1638,11 @@
      "2026-12-28",
      2999
     ]
-   ]
-  },
-  {
-   "id": "hb:WS82784",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS82784",
-   "name": "安西街華廈",
-   "district": "大同區",
-   "road": "安西街",
-   "type": "華廈",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 22.57,
-   "aux": 3.85,
-   "common": 7.23,
-   "registered": 33.65,
-   "price": 2525,
-   "listed_price": null,
-   "floor": 4,
-   "floors": 5,
-   "age": 36.8,
-   "elevator": true,
-   "use": "一般事務所",
-   "station": "大橋頭",
-   "meters": 286,
-   "walk_min": 4,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2525
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
+   }
   },
   {
    "id": "hb:WS83263",
@@ -2721,58 +1698,11 @@
      "2026-12-28",
      2980
     ]
-   ]
-  },
-  {
-   "id": "hb:WS83989",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS83989",
-   "name": "鳳鳴大厦，林森北路",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "大樓",
-   "layout": "2房2廳2衛",
-   "rooms": 2,
-   "main": 15.86,
-   "aux": 4.95,
-   "common": null,
-   "registered": 20.82,
-   "price": 1620,
-   "listed_price": 1688,
-   "floor": 10,
-   "floors": 11,
-   "age": 52.1,
-   "elevator": null,
-   "use": "住家用",
-   "station": "雙連",
-   "meters": 526,
-   "walk_min": 7,
-   "fee": 2428,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS84529",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS84529",
-     "price": 1620
-    },
-    {
-     "id": "hb:WS84090",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS84090",
-     "price": 1688
-    }
    ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     1620
-    ]
-   ]
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
+   }
   },
   {
    "id": "hb:WS84472",
@@ -2812,7 +1742,11 @@
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 45 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS85957",
@@ -2878,47 +1812,11 @@
      "2026-12-28",
      2880
     ]
-   ]
-  },
-  {
-   "id": "hb:WS86002",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS86002",
-   "name": "國賓金大樓，民生東路一段",
-   "district": "中山區",
-   "road": "民生東路一段",
-   "type": "大樓",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 26.83,
-   "aux": 2.55,
-   "common": 10.44,
-   "registered": 39.83,
-   "price": 2788,
-   "listed_price": null,
-   "floor": 5,
-   "floors": 12,
-   "age": 45.7,
-   "elevator": null,
-   "use": "商業用",
-   "station": "中山國小",
-   "meters": 526,
-   "walk_min": 7,
-   "fee": 2660,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2788
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 8 層樓的門牌 5 個，20% 在住宅區"
+   }
   },
   {
    "id": "hb:WS86182",
@@ -2958,7 +1856,11 @@
      "2026-12-28",
      1980
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 285 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS86763",
@@ -2998,7 +1900,11 @@
      "2026-12-28",
      2180
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+   }
   },
   {
    "id": "hb:WS86962",
@@ -3038,7 +1944,11 @@
      "2026-12-28",
      2400
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 32 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS87160",
@@ -3078,7 +1988,11 @@
      "2026-12-28",
      2880
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
+   }
   },
   {
    "id": "hb:WS87556",
@@ -3118,7 +2032,11 @@
      "2026-12-28",
      2050
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
+   }
   },
   {
    "id": "hb:WS88142",
@@ -3158,7 +2076,11 @@
      "2026-12-28",
      2100
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 208 個，34% 在住宅區"
+   }
   },
   {
    "id": "hb:WS88942",
@@ -3198,7 +2120,11 @@
      "2026-12-28",
      2088
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS89157",
@@ -3238,47 +2164,11 @@
      "2026-12-28",
      2880
     ]
-   ]
-  },
-  {
-   "id": "hb:WS89651",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS89651",
-   "name": "雙城雅筑，雙城街",
-   "district": "中山區",
-   "road": "雙城街",
-   "type": "華廈",
-   "layout": "2房2廳1衛",
-   "rooms": 2,
-   "main": 21.92,
-   "aux": 3.14,
-   "common": 3.15,
-   "registered": 28.22,
-   "price": 2520,
-   "listed_price": null,
-   "floor": 6,
-   "floors": 8,
-   "age": 30.5,
-   "elevator": true,
-   "use": "住家用",
-   "station": "圓山",
-   "meters": 566,
-   "walk_min": 8,
-   "fee": 1000,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2520
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 54 個，77% 在住宅區"
+   }
   },
   {
    "id": "hb:WS89703",
@@ -3318,58 +2208,11 @@
      "2026-12-28",
      2880
     ]
-   ]
-  },
-  {
-   "id": "hb:WS89813",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS89813",
-   "name": "雙城街公寓",
-   "district": "中山區",
-   "road": "雙城街",
-   "type": "公寓",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 23.92,
-   "aux": null,
-   "common": null,
-   "registered": 23.92,
-   "price": 2980,
-   "listed_price": null,
-   "floor": 1,
-   "floors": 4,
-   "age": 57.2,
-   "elevator": null,
-   "use": "住家用",
-   "station": "中山國小",
-   "meters": 493,
-   "walk_min": 7,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS90532",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS90532",
-     "price": 2980
-    },
-    {
-     "id": "hb:YS206907",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=YS206907",
-     "price": 2980
-    }
    ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2980
-    ]
-   ]
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 105 個，71% 在住宅區"
+   }
   },
   {
    "id": "hb:WS89899",
@@ -3409,7 +2252,11 @@
      "2026-12-28",
      2980
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS90250",
@@ -3449,7 +2296,11 @@
      "2026-12-28",
      2600
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "依門牌查"
+   }
   },
   {
    "id": "hb:WS90283",
@@ -3495,7 +2346,11 @@
      "2026-12-28",
      2360
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 285 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS90306",
@@ -3535,7 +2390,11 @@
      "2026-12-28",
      2288
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 84 個，73% 在住宅區"
+   }
   },
   {
    "id": "hb:WS90812",
@@ -3575,47 +2434,11 @@
      "2026-12-28",
      2168
     ]
-   ]
-  },
-  {
-   "id": "hb:WS90896",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS90896",
-   "name": "美源貿易大樓，中山北路三段",
-   "district": "中山區",
-   "road": "中山北路三段",
-   "type": "大樓",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 29.22,
-   "aux": null,
-   "common": 8.2,
-   "registered": 37.43,
-   "price": 2780,
-   "listed_price": 2860,
-   "floor": 2,
-   "floors": 12,
-   "age": 44.5,
-   "elevator": true,
-   "use": "商業用",
-   "station": "中山國小",
-   "meters": 548,
-   "walk_min": 7,
-   "fee": 4400,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2780
-    ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+   }
   },
   {
    "id": "hb:WS90948",
@@ -3655,7 +2478,11 @@
      "2026-12-28",
      2100
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 359 個，87% 在住宅區"
+   }
   },
   {
    "id": "hb:WS91096",
@@ -3701,99 +2528,11 @@
      "2026-12-28",
      1388
     ]
-   ]
-  },
-  {
-   "id": "hb:WS91261",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS91261",
-   "name": "中山北路一段公寓",
-   "district": "中山區",
-   "road": "中山北路一段",
-   "type": "公寓",
-   "layout": "2房2廳1衛",
-   "rooms": 2,
-   "main": 24.9,
-   "aux": null,
-   "common": null,
-   "registered": 24.9,
-   "price": 2380,
-   "listed_price": null,
-   "floor": 2,
-   "floors": 3,
-   "age": 33.8,
-   "elevator": null,
-   "use": "住家用",
-   "station": "中山",
-   "meters": 494,
-   "walk_min": 7,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS92033",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS92033",
-     "price": 2380
-    }
    ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2380
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS91362",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS91362",
-   "name": "京站花園廣場，市民大道一段",
-   "district": "大同區",
-   "road": "市民大道一段",
-   "type": "大樓",
-   "layout": "2房2廳2衛",
-   "rooms": 2,
-   "main": 25.25,
-   "aux": 3.2,
-   "common": 13.01,
-   "registered": 45.53,
-   "price": 2260,
-   "listed_price": null,
-   "floor": 7,
-   "floors": 18,
-   "age": 17.4,
-   "elevator": null,
-   "use": null,
-   "station": "台北車站",
-   "meters": 175,
-   "walk_min": 3,
-   "fee": 4500,
-   "leasehold": true,
-   "note": "車位：私有, 坡平，問清楚是否含在總價",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:YS207947",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=YS207947",
-     "price": 2260
-    }
-   ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2260
-    ]
-   ]
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 94 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS91373",
@@ -3833,7 +2572,11 @@
      "2026-12-28",
      2625
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 10 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS91909",
@@ -3894,7 +2637,11 @@
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS91915",
@@ -3934,7 +2681,11 @@
      "2026-12-28",
      2200
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+   }
   },
   {
    "id": "hb:WS91999",
@@ -3980,53 +2731,11 @@
      "2026-12-28",
      1670
     ]
-   ]
-  },
-  {
-   "id": "hb:WS92146",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS92146",
-   "name": "承德路一段公寓",
-   "district": "大同區",
-   "road": "承德路一段",
-   "type": "公寓",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 23.86,
-   "aux": 3.7,
-   "common": 3.23,
-   "registered": 30.79,
-   "price": 2680,
-   "listed_price": null,
-   "floor": 3,
-   "floors": 5,
-   "age": 43.7,
-   "elevator": null,
-   "use": "商業用",
-   "station": "中山",
-   "meters": 229,
-   "walk_min": 3,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS92373",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS92373",
-     "price": 2680
-    }
    ],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2680
-    ]
-   ]
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 79 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS92427",
@@ -4066,7 +2775,11 @@
      "2026-12-28",
      1888
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
+   }
   },
   {
    "id": "hb:WS92506",
@@ -4106,7 +2819,11 @@
      "2026-12-28",
      2580
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
+   }
   },
   {
    "id": "hb:WS92678",
@@ -4152,7 +2869,11 @@
      "2026-12-28",
      2880
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 40 個都在住宅區"
+   }
   },
   {
    "id": "hb:WS92831",
@@ -4192,87 +2913,11 @@
      "2026-12-28",
      2980
     ]
-   ]
-  },
-  {
-   "id": "hb:WS93744",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS93744",
-   "name": "京華大廈(民權東路)，民權東路二段",
-   "district": "中山區",
-   "road": "民權東路二段",
-   "type": "大樓",
-   "layout": "3房3衛",
-   "rooms": 3,
-   "main": 20.28,
-   "aux": null,
-   "common": 5.36,
-   "registered": 25.64,
-   "price": 2688,
-   "listed_price": null,
-   "floor": 2,
-   "floors": 12,
-   "age": 47.2,
-   "elevator": null,
-   "use": "集合住宅",
-   "station": "中山國小",
-   "meters": 200,
-   "walk_min": 3,
-   "fee": 1666,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2688
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS93758",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS93758",
-   "name": "京華大廈(民權東路)，民權東路二段",
-   "district": "中山區",
-   "road": "民權東路二段",
-   "type": "大樓",
-   "layout": "3房3衛",
-   "rooms": 3,
-   "main": 21.44,
-   "aux": 2.68,
-   "common": 5.6,
-   "registered": 29.72,
-   "price": 2980,
-   "listed_price": null,
-   "floor": 2,
-   "floors": 12,
-   "age": 47.2,
-   "elevator": null,
-   "use": "集合住宅",
-   "station": "中山國小",
-   "meters": 200,
-   "walk_min": 3,
-   "fee": 1932,
-   "leasehold": null,
-   "note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2980
-    ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 66 個都在住宅區"
+   }
   },
   {
    "id": "hb:YS183493",
@@ -4312,7 +2957,11 @@
      "2026-12-28",
      2338
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 47 個，68% 在住宅區"
+   }
   },
   {
    "id": "hb:YS188169",
@@ -4352,7 +3001,11 @@
      "2026-12-28",
      2750
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 32 個，6% 在住宅區"
+   }
   },
   {
    "id": "hb:YS193474",
@@ -4392,7 +3045,11 @@
      "2026-12-28",
      1880
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 87 個，13% 在住宅區"
+   }
   },
   {
    "id": "hb:YS203415",
@@ -4432,7 +3089,11 @@
      "2026-12-28",
      2888
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 29 個，0% 在住宅區"
+   }
   },
   {
    "id": "hb:YS204087",
@@ -4472,7 +3133,11 @@
      "2026-12-28",
      1988
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 10 層樓的門牌 12 個，8% 在住宅區"
+   }
   },
   {
    "id": "hb:YS204766",
@@ -4512,7 +3177,11 @@
      "2026-12-28",
      1988
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 78 個，82% 在住宅區"
+   }
   },
   {
    "id": "hb:YS205396",
@@ -4552,7 +3221,11 @@
      "2026-12-28",
      2980
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 99 個都在住宅區"
+   }
   },
   {
    "id": "hb:YS206057",
@@ -4592,7 +3265,11 @@
      "2026-12-28",
      2750
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 28 個，67% 在住宅區"
+   }
   },
   {
    "id": "hb:YS207469",
@@ -4632,7 +3309,11 @@
      "2026-12-28",
      2650
     ]
-   ]
+   ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
+   }
   },
   {
    "id": "hb:ZS177094",
@@ -4672,47 +3353,11 @@
      "2026-12-28",
      2168
     ]
-   ]
-  },
-  {
-   "id": "hb:ZS184083",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=ZS184083",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "road": "林森北路",
-   "type": "公寓",
-   "layout": "3房2廳1衛",
-   "rooms": 3,
-   "main": 32.58,
-   "aux": null,
-   "common": null,
-   "registered": 32.58,
-   "price": 2288,
-   "listed_price": 2488,
-   "floor": 2,
-   "floors": 4,
-   "age": 62.5,
-   "elevator": null,
-   "use": null,
-   "station": "中山",
-   "meters": 718,
-   "walk_min": 9,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2288
-    ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "依門牌查"
+   }
   },
   {
    "id": "hb:ZS194954",
@@ -4752,47 +3397,11 @@
      "2026-12-28",
      2560
     ]
-   ]
-  },
-  {
-   "id": "hb:ZS203598",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=ZS203598",
-   "name": "翠堤大廈，民生東路一段",
-   "district": "中山區",
-   "road": "民生東路一段",
-   "type": "大樓",
-   "layout": "5房2廳1衛",
-   "rooms": 5,
-   "main": 29.74,
-   "aux": 3.03,
-   "common": 6.92,
-   "registered": 39.7,
-   "price": 2780,
-   "listed_price": 2980,
-   "floor": 9,
-   "floors": 12,
-   "age": 42.5,
-   "elevator": null,
-   "use": "住家用",
-   "station": "雙連",
-   "meters": 602,
-   "walk_min": 8,
-   "fee": 2410,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "status": "active",
-   "last_seen": "2026-12-29",
-   "prices": [
-    [
-     "2026-12-28",
-     2780
-    ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 41 個都在住宅區"
+   }
   },
   {
    "id": "hb:ZS205013",
@@ -4832,7 +3441,11 @@
      "2026-12-28",
      2088
     ]
-   ]
+   ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   }
   }
  ],
  "rules": {
@@ -4849,7 +3462,306 @@
   "meters_per_min": 80,
   "new_days": 3,
   "keep_delisted_days": 30,
-  "details_per_day": 60
+  "details_per_day": 60,
+  "area": {
+   "roads": [
+    "林森北路",
+    "錦州街"
+   ],
+   "block": "中山北路一段、新生北路一段、市民大道、南京東路一段圍成的街廓",
+   "updated": "2026-12-30"
+  }
  },
- "updated": "2026-12-29T12:38+08:00"
+ "updated": "2026-12-29T12:38+08:00",
+ "excluded": [
+  {
+   "id": "hb:OS226032",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=OS226032",
+   "name": "春暉新世界，林森北路",
+   "district": "中山區",
+   "price": 1638,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:OS226117",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=OS226117",
+   "name": "春暉新世界，林森北路",
+   "district": "中山區",
+   "price": 1988,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:OS228211",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=OS228211",
+   "name": "康寧華廈，林森北路",
+   "district": "中山區",
+   "price": 1880,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:OS231451",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=OS231451",
+   "name": "春暉新世界，路段沒寫",
+   "district": "中山區",
+   "price": 1638,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:OS231453",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=OS231453",
+   "name": "春暉新世界，路段沒寫",
+   "district": "中山區",
+   "price": 1988,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:OS239493",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=OS239493",
+   "name": "統一大廈(林森北路622號)",
+   "district": "中山區",
+   "price": 2040,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS33760",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS33760",
+   "name": "林森北路公寓",
+   "district": "中山區",
+   "price": 1968,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS43264",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS43264",
+   "name": "春暉新世界，林森北路",
+   "district": "中山區",
+   "price": 1680,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS49959",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS49959",
+   "name": "林森北路公寓",
+   "district": "中山區",
+   "price": 1980,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS54202",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS54202",
+   "name": "林森北路公寓",
+   "district": "中山區",
+   "price": 1750,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS69938",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS69938",
+   "name": "林森北路公寓",
+   "district": "中山區",
+   "price": 1688,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS70797",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS70797",
+   "name": "錦州街透天",
+   "district": "中山區",
+   "price": 2980,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS72917",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS72917",
+   "name": "康寧華廈，林森北路",
+   "district": "中山區",
+   "price": 2500,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS78746",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS78746",
+   "name": "林森北路公寓",
+   "district": "中山區",
+   "price": 1850,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS82276",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS82276",
+   "name": "金六條，林森北路",
+   "district": "中山區",
+   "price": 2288,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS83989",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS83989",
+   "name": "鳳鳴大厦，林森北路",
+   "district": "中山區",
+   "price": 1620,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:ZS184083",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=ZS184083",
+   "name": "林森北路公寓",
+   "district": "中山區",
+   "price": 2288,
+   "why": "排除路段"
+  },
+  {
+   "id": "hb:WS52383",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS52383",
+   "name": "金統一大樓，德惠街",
+   "district": "中山區",
+   "price": 2180,
+   "why": "非住宅區（同路段 11 層樓的門牌 2 個都不是）"
+  },
+  {
+   "id": "hb:WS62617",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS62617",
+   "name": "景隆大樓，民生西路",
+   "district": "大同區",
+   "price": 2380,
+   "why": "非住宅區（同路段 11 層樓的門牌 2 個都不是）"
+  },
+  {
+   "id": "hb:WS86002",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS86002",
+   "name": "國賓金大樓，民生東路一段",
+   "district": "中山區",
+   "price": 2788,
+   "why": "非住宅區（同路段 12 層樓的門牌 15 個都不是）"
+  },
+  {
+   "id": "hb:ZS203598",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=ZS203598",
+   "name": "翠堤大廈，民生東路一段",
+   "district": "中山區",
+   "price": 2780,
+   "why": "非住宅區（同路段 12 層樓的門牌 15 個都不是）"
+  },
+  {
+   "id": "hb:WS82223",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS82223",
+   "name": "金銀南京大樓，基隆路一段",
+   "district": "松山區",
+   "price": 2866,
+   "why": "非住宅區（同路段 12 層樓的門牌 2 個都不是）"
+  },
+  {
+   "id": "hb:WS42074",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS42074",
+   "name": "大華金華大廈，南京東路五段",
+   "district": "松山區",
+   "price": 2980,
+   "why": "非住宅區（同路段 12 層樓的門牌 28 個都不是）"
+  },
+  {
+   "id": "hb:WS93744",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS93744",
+   "name": "京華大廈(民權東路)，民權東路二段",
+   "district": "中山區",
+   "price": 2688,
+   "why": "非住宅區（同路段 12 層樓的門牌 7 個都不是）"
+  },
+  {
+   "id": "hb:WS93758",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS93758",
+   "name": "京華大廈(民權東路)，民權東路二段",
+   "district": "中山區",
+   "price": 2980,
+   "why": "非住宅區（同路段 12 層樓的門牌 7 個都不是）"
+  },
+  {
+   "id": "hb:WS90896",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS90896",
+   "name": "美源貿易大樓，中山北路三段",
+   "district": "中山區",
+   "price": 2780,
+   "why": "非住宅區（同路段 12 層樓的門牌 9 個都不是）"
+  },
+  {
+   "id": "hb:WS80202",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS80202",
+   "name": "芝麻大廈，長安東路二段",
+   "district": "松山區",
+   "price": 2680,
+   "why": "非住宅區（同路段 15 層樓的門牌 1 個都不是）"
+  },
+  {
+   "id": "hb:WS73963",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS73963",
+   "name": "芝麻大廈，復興北路",
+   "district": "松山區",
+   "price": 2988,
+   "why": "非住宅區（同路段 15 層樓的門牌 5 個都不是）"
+  },
+  {
+   "id": "hb:WS79379",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS79379",
+   "name": "國賓藝術，中山北路二段",
+   "district": "中山區",
+   "price": 2968,
+   "why": "非住宅區（同路段 16 層樓的門牌 4 個都不是）"
+  },
+  {
+   "id": "hb:WS91362",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS91362",
+   "name": "京站花園廣場，市民大道一段",
+   "district": "大同區",
+   "price": 2260,
+   "why": "非住宅區（同路段 18 層樓的門牌 4 個都不是）"
+  },
+  {
+   "id": "hb:WS91261",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS91261",
+   "name": "中山北路一段公寓",
+   "district": "中山區",
+   "price": 2380,
+   "why": "非住宅區（同路段 3 層樓的門牌 28 個都不是）"
+  },
+  {
+   "id": "hb:WS15379",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS15379",
+   "name": "甘州街公寓",
+   "district": "大同區",
+   "price": 2388,
+   "why": "非住宅區（同路段 4 層樓的門牌 13 個都不是）"
+  },
+  {
+   "id": "hb:WS89813",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS89813",
+   "name": "雙城街公寓",
+   "district": "中山區",
+   "price": 2980,
+   "why": "非住宅區（同路段 4 層樓的門牌 98 個都不是）"
+  },
+  {
+   "id": "hb:WS92146",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS92146",
+   "name": "承德路一段公寓",
+   "district": "大同區",
+   "price": 2680,
+   "why": "非住宅區（同路段 5 層樓的門牌 12 個都不是）"
+  },
+  {
+   "id": "hb:WS82784",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS82784",
+   "name": "安西街華廈",
+   "district": "大同區",
+   "price": 2525,
+   "why": "非住宅區（同路段 5 層樓的門牌 20 個都不是）"
+  },
+  {
+   "id": "hb:WS89651",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS89651",
+   "name": "雙城雅筑，雙城街",
+   "district": "中山區",
+   "price": 2520,
+   "why": "非住宅區（同路段 8 層樓的門牌 7 個都不是）"
+  }
+ ],
+ "area_error": null
 }

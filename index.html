@@ -47,7 +47,8 @@ details ul{margin:0;padding-left:1.2em}
 .tag.new{background:var(--acc-bg);border-color:transparent;color:var(--acc);font-weight:600}
 .tag.cut{background:var(--cut-bg);border-color:transparent;color:var(--cut);font-weight:600}
 .tag.warn{background:var(--bad-bg);border-color:transparent;color:var(--bad)}
-.note a{color:var(--acc)}
+.note a,#out-list a{color:var(--acc)}
+.head{font-weight:600;margin:10px 0 0}
 .note{margin:8px 0 0;font-size:14px;color:var(--sub)}
 #more,.reset{font:inherit;font-size:15px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
 #more{width:100%;margin-top:12px}
@@ -67,6 +68,7 @@ details ul{margin:0;padding-left:1.2em}
     <label class="opt"><input type="radio" name="sort" value="price"><span>價格低到高</span></label>
   </div></fieldset>
   <fieldset><legend>區域</legend><div class="row" id="districts"></div></fieldset>
+  <input type="hidden" name="v" value="2">
   <details><summary>價格、坪數、屋齡和其他條件<span id="active"></span></summary><div>
     <div class="range"><span>總價（萬）</span><input name="p0" type="number" inputmode="numeric" placeholder="不限" aria-label="總價下限"><span>到</span><input name="p1" type="number" inputmode="numeric" placeholder="不限" aria-label="總價上限"></div>
     <div class="range"><span>室內坪數</span><input name="a0" type="number" inputmode="decimal" placeholder="不限" aria-label="坪數下限"><span>到</span><input name="a1" type="number" inputmode="decimal" placeholder="不限" aria-label="坪數上限"></div>
@@ -75,9 +77,16 @@ details ul{margin:0;padding-left:1.2em}
       <label class="opt"><input type="checkbox" name="lift"><span>有電梯，或華廈、大樓</span></label>
       <label class="opt"><input type="checkbox" name="home"><span>排除登記非住宅</span></label>
       <label class="opt"><input type="checkbox" name="far" checked><span>包含捷運距離未知</span></label>
+      <label class="opt"><input type="checkbox" name="unsure" checked><span>包含分區待確認</span></label>
       <label class="opt"><input type="checkbox" name="gone"><span>包含已下架</span></label>
       <button type="button" class="reset" id="clear">清除條件</button>
     </div>
+  </div></details>
+  <details><summary>限住宅區，已排除 <span id="out-n"></span> 間</summary><div>
+    <p id="out-rule"></p>
+    <p>仲介頁面通常只寫路名，所以用同一條路、同樓高的門牌去比對市府的使用分區。全部在住宅區才算通過，全部不是就排除，兩種都有就標「分區待確認」，排在清單後面。</p>
+    <p>這是推估，不是查證。分區圖是 2026 年 4 月版，正式要以分區證明為準。</p>
+    <ul id="out-list"></ul>
   </div></details>
   <details><summary>「最符合」怎麼算</summary><div>
     <p>滿分 100，只看捷運距離、坪數和總價，資料未知就給 0 分。</p>
@@ -109,6 +118,7 @@ function score(x) {
 const nonHome = u => u != null && !/住宅|住家/.test(u) && /商|辦公|事務|工業|店|零售|廠|其他/.test(u);
 const days = d => Math.floor((Date.now() - new Date(d + "T00:00:00+08:00")) / 864e5);
 const isNew = x => !x.baseline && x.status === "active" && days(x.first_seen) < D.rules.new_days;
+const unsure = x => x.area.status !== "ok";
 const cut = x => { const p = x.prices || []; return p.length > 1 && p.at(-1)[1] < p.at(-2)[1] ? p : null; };
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -126,6 +136,7 @@ function card(x) {
     el("p", "facts meta", mrt));
   const t = el("div", "tags"), tag = (c, s) => t.append(el("span", "tag " + c, s));
   if (x.status === "gone") tag("warn", `${x.gone_on.slice(5).replace("-", "/")} 起${x.gone_why}`);
+  if (unsure(x)) tag("cut", "分區待確認"); else tag("", x.area.why === "依門牌查" ? "住宅區，依門牌查" : "住宅區，推估");
   if (isNew(x)) tag("new", `${x.first_seen.slice(5).replace("-", "/")} 新上架`);
   const c = cut(x); if (c) tag("cut", `${c.at(-1)[0].slice(5).replace("-", "/")} 降 ${fmt(c.at(-2)[1] - c.at(-1)[1])} 萬`);
   if (x.listed_price > x.price) tag("cut", `網站標示原價 ${fmt(x.listed_price)} 萬`);
@@ -137,7 +148,7 @@ function card(x) {
   if (x.registered && x.floors >= 6 && area(x) >= x.registered - 0.05) tag("", "權狀沒列公設，坪數要再確認");
   tag("", `符合度 ${score(x)}`);
   li.append(t);
-  const src = D.sources[x.source], notes = [x.note, x.fee ? `管理費約 ${fmt(x.fee)} 元` : null].filter(Boolean).join("；");
+  const src = D.sources[x.source], notes = [unsure(x) ? `分區：${x.area.why}` : null, x.note, x.fee ? `管理費約 ${fmt(x.fee)} 元` : null].filter(Boolean).join("；");
   const n = el("p", "note", (notes ? notes + "。" : "") + src.name + (src.ok === false ? "，舊資料" : ""));
   for (const a of x.also || []) n.append(a === x.also[0] ? "。疑似同屋的其他刊登：" : "、", link(a.url, `${fmt(a.price)} 萬`));
   li.append(n);
@@ -149,20 +160,22 @@ function apply() {
   const within = (val, lo, hi) => (lo == null && hi == null) || (val != null && (lo == null || val >= lo) && (hi == null || val <= hi));
   const out = D.listings.filter(x => ds.includes(x.district) && within(x.price, n("p0"), n("p1")) && within(area(x), n("a0"), n("a1"))
     && within(x.age, n("y0"), n("y1")) && (!v.get("lift") || x.elevator || /華廈|大樓/.test(x.type)) && (!v.get("home") || !nonHome(x.use))
-    && (v.get("far") || x.walk_min != null) && (v.get("gone") || x.status === "active"));
+    && (v.get("far") || x.walk_min != null) && (v.get("unsure") || !unsure(x)) && (v.get("gone") || x.status === "active"));
   // 條件會記在這台裝置上；收合時也要看得出有在篩
-  const on = ["p0", "p1", "a0", "a1", "y0", "y1"].filter(k => n(k) != null).length + ["lift", "home", "gone"].filter(k => v.get(k)).length + (v.get("far") ? 0 : 1);
+  const on = ["p0", "p1", "a0", "a1", "y0", "y1"].filter(k => n(k) != null).length + ["lift", "home", "gone"].filter(k => v.get(k)).length + (v.get("far") ? 0 : 1) + (v.get("unsure") ? 0 : 1);
   $("#active").textContent = on ? `（已設 ${on} 項）` : "";
   const s = v.get("sort"), by = {
     fit: (a, b) => score(b) - score(a) || a.price - b.price,
     price: (a, b) => a.price - b.price,
     new: (a, b) => (a.baseline ? 1 : 0) - (b.baseline ? 1 : 0) || b.first_seen.localeCompare(a.first_seen) || score(b) - score(a)
   }[s];
-  out.sort((a, b) => (a.status === "gone") - (b.status === "gone") || by(a, b));
-  const unknown = out.filter(x => x.walk_min == null).length;
-  $("#count").textContent = out.length ? `${out.length} 間${unknown ? `，其中 ${unknown} 間捷運距離未知` : ""}` : "沒有符合的物件，放寬條件試試。";
+  out.sort((a, b) => (a.status === "gone") - (b.status === "gone") || unsure(a) - unsure(b) || by(a, b));
+  const unknown = out.filter(x => x.walk_min == null).length, open = out.filter(unsure).length, sure = out.length - open;
+  $("#count").textContent = out.length ? `${out.length} 間：${sure} 間推估在住宅區${open ? `，${open} 間分區待確認排在後面` : ""}${unknown ? `。其中 ${unknown} 間捷運距離未知` : ""}` : "沒有符合的物件，放寬條件試試。";
   if (s === "new" && !out.some(x => !x.baseline) && out.length) $("#count").textContent += "。都是開始追蹤那天就在架上，還分不出新舊";
-  $("#list").replaceChildren(...out.slice(0, shown).map(card));
+  const page = out.slice(0, shown), first = page.findIndex(x => unsure(x) && x.status === "active"), rows = page.map(card);
+  if (first >= 0) rows.splice(first, 0, el("li", "head", `分區待確認 ${out.filter(x => unsure(x) && x.status === "active").length} 間`));
+  $("#list").replaceChildren(...rows);
   $("#more").hidden = out.length <= shown;
   try { localStorage.setItem(KEY, JSON.stringify([...v.entries()])); } catch {}
 }
@@ -182,6 +195,7 @@ function sources() {
 function restore() {
   let saved; try { saved = JSON.parse(localStorage.getItem(KEY)); } catch {}
   if (!Array.isArray(saved)) return;
+  if (!saved.some(([k]) => k === "v")) saved.push(["unsure", "on"]);      // 舊版存的條件沒有這一項，照預設打開
   for (const e of f.elements) if (e.type === "checkbox") e.checked = false;
   for (const [k, val] of saved) for (const e of f.querySelectorAll(`[name="${CSS.escape(k)}"]`)) {
     if (e.type === "checkbox" || e.type === "radio") { if (e.value === val) e.checked = true; } else e.value = val;
@@ -194,7 +208,12 @@ function restore() {
     if (inline) D = JSON.parse(inline.textContent);
     else { const r = await fetch("data/listings.json", {cache: "no-store"}); if (!r.ok) throw new Error("HTTP " + r.status); D = await r.json(); }
     const r = D.rules;
-    $("#rules-line").textContent = `出售，${fmt(r.max_price)} 萬內，${r.min_rooms} 房以上，室內 ${r.min_main_aux} 坪以上，不含頂樓，捷運步行 ${r.max_walk_min} 分鐘內`;
+    if (D.area_error) throw new Error(`區域規則讀不到，先不顯示清單：${D.area_error}`);
+    if (!r.area || !Array.isArray(D.excluded) || D.listings.some(x => !x.area)) throw new Error("資料還沒套用區域規則，先不顯示清單");
+    $("#out-n").textContent = D.excluded.length;
+    $("#out-rule").textContent = `不收${r.area.roads.join("、")}全線，以及${r.area.block}；其他地方只收都市計畫的住宅區。`;
+    $("#out-list").replaceChildren(...D.excluded.map(x => { const li = el("li"); li.append(link(x.url, x.name), `，${fmt(x.price)} 萬，${x.why}`); return li; }));
+    $("#rules-line").textContent = `出售，${fmt(r.max_price)} 萬內，${r.min_rooms} 房以上，室內 ${r.min_main_aux} 坪以上，不含頂樓，捷運步行 ${r.max_walk_min} 分鐘內，限住宅區`;
     for (const d of Object.values(r.districts)) {
       const l = el("label", "opt"), i = el("input"); i.type = "checkbox"; i.name = "d"; i.value = d; i.defaultChecked = true;
       l.append(i, el("span", "", d)); $("#districts").append(l);
@@ -204,7 +223,7 @@ function restore() {
     $("#more").onclick = () => { shown += 40; apply(); };
     $("#clear").onclick = () => { f.reset(); shown = 40; apply(); };
   } catch (e) {
-    $("#fatal").hidden = false; $("#fatal").textContent = `資料讀不到，這頁現在不能用（${e.message}）。`;
+    $("#fatal").hidden = false; $("#fatal").textContent = `這頁現在不能用：${e.message}。`;
   }
 })();
 </script>

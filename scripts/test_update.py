@@ -1,5 +1,5 @@
-import copy, datetime as dt, json, pathlib, unittest
-import update as u
+import copy, datetime as dt, gzip, json, pathlib, shutil, tempfile, unittest
+import area, update as u
 
 CARD = """<h2 class="x"><a href="/detail?sn={sn}" target="_blank">{title}</a></h2><p>物件編號 {sn}</p>
 <p><span>台北市大同區測試路一段\u200b</span><a href="/detail?sn={sn}#life"> 看地圖 </a></p>
@@ -125,6 +125,68 @@ class Paging(unittest.TestCase):
         with self.assertRaises(u.SourceError): self.read(10, 5000)        # 篩選失效
 
 
+def home(name="測試公寓", road="龍江路", district="中山區", floors=4, i="hb:A"):
+    return {"id": i, "url": "https://x", "name": name, "road": road, "district": district, "floors": floors, "price": 2000}
+
+
+class AreaRules(unittest.TestCase):
+    R = area.load(u.ROOT)
+    def judge(self, *xs):
+        keep, out = self.R.judge(list(xs))
+        return {**{x["id"]: x["area"]["status"] for x in keep}, **{x["id"]: x["why"] for x in out}}
+    def one(self, **k): return self.judge(home(**k))["hb:A"]
+    def test_named_roads_and_block(self):
+        for r in ("林森北路", "錦州街"): self.assertEqual(self.one(road=r, name=r + "公寓"), "排除路段")
+        for r in ("長安東路一段", "天津街"): self.assertEqual(self.one(road=r, name=r + "公寓"), "排除街廓")
+        self.assertNotIn("排除街廓", self.one(road="長安東路二段", name="長安東路二段公寓"))
+    def test_edge_of_block_needs_the_number(self):
+        e = lambda n: self.one(road="新生北路一段", name=f"新生北路一段{n}公寓", floors=5)
+        self.assertEqual((e("36號"), e("")), ("排除街廓", area.UNSURE))      # 雙號在西側，屬於街廓內
+        self.assertNotEqual(e("45號"), "排除街廓")
+    def test_road_missing_but_same_community_named_elsewhere(self):
+        got = self.judge(home("測試社區，林森北路", "林森北路", i="hb:A"), home("測試社區，路段沒寫", None, i="hb:B"), home("別的社區，路段沒寫", None, i="hb:C"))
+        self.assertEqual(got, {"hb:A": "排除路段", "hb:B": "排除路段", "hb:C": area.UNSURE})
+    def test_zoning_all_none_mixed(self):
+        self.assertEqual(self.one(road="敦煌路", district="大同區", floors=5), area.OK)
+        self.assertTrue(self.one(road="雙城街").startswith("非住宅區"))
+        self.assertEqual(self.one(), area.UNSURE)                            # 龍江路有住有商
+        self.assertEqual(self.one(floors=77), area.UNSURE)                   # 沒有這種樓高
+        self.assertEqual(self.one(name="迪化街二段226號華廈", road="迪化街二段", district="大同區", floors=7), area.OK)
+    def test_zone_names(self):
+        for z, k in {"第三種住宅區": "住", "第三之一種住宅區(特)": "住", "住宅用地": "住", "住商混合區": "非", "第三種商業區(特)": "非",
+                     "商業用地": "非", "第參種工業區": "非", "特定專用區(三)(供住宅使用)": "?", "國小用地": "公", "沒看過的分區": "非"}.items():
+            self.assertEqual(self.R.kind(z), k, z)
+    def test_registered_use_does_not_count_as_zoning(self):
+        self.assertTrue(self.judge({**home(road="雙城街"), "use": "住家用"})["hb:A"].startswith("非住宅區"))
+    def test_unreadable_rules_stop_everything(self):
+        cache = {}
+        s, _, _ = go(EMPTY, cache, [card("WS1")])
+        def broken(change):
+            with tempfile.TemporaryDirectory() as t:
+                t = pathlib.Path(t); (t / "zoning").mkdir()
+                for f in ("area_rules.json", "zoning/points.json.gz"): shutil.copy(u.ROOT / f, t / f)
+                change(t)
+                new, failed = u.run(FakeHttp({"103": [card("WS2")]}, {"WS2": DETAIL}), copy.deepcopy(s), copy.deepcopy(cache), DAY, root=t)
+                self.assertEqual(len(failed), 1); self.assertTrue(new["area_error"]); self.assertEqual(new["listings"], s["listings"])
+        rules = json.loads((u.ROOT / "area_rules.json").read_text("utf-8"))
+        broken(lambda t: (t / "area_rules.json").unlink())
+        broken(lambda t: (t / "area_rules.json").write_text("{壞掉"))
+        broken(lambda t: (t / "area_rules.json").write_text(json.dumps({**rules, "exclude_roads": []})))
+        broken(lambda t: (t / "area_rules.json").write_text(json.dumps({**rules, "exclude_roads": "林森北路"})))
+        broken(lambda t: (t / "zoning/points.json.gz").unlink())
+        broken(lambda t: (t / "zoning/points.json.gz").write_bytes((u.ROOT / "zoning/points.json.gz").read_bytes()[:9000]))
+        broken(lambda t: (t / "zoning/points.json.gz").write_bytes(gzip.compress(b'{"zones":[],"roads":{}}')))
+    def test_daily_run_drops_excluded_without_calling_them_delisted(self):
+        cache, a = {}, card("WS1")
+        s, _, _ = go(EMPTY, cache, [a, card("WS2", floor=4)])
+        self.assertTrue(all(x["area"]["status"] == area.UNSURE for x in s["listings"]))
+        moved = [a.replace("大同區測試路一段", "中山區林森北路"), card("WS2", floor=4)]
+        cache["details"].clear()
+        s, failed, _ = go(s, cache, moved, day=1)
+        self.assertEqual((failed, [x["id"] for x in s["listings"]], [x["id"] for x in s["excluded"]]), ([], ["hb:WS2"], ["hb:WS1"]))
+        self.assertIsNone(s["area_error"])
+
+
 class CommittedData(unittest.TestCase):
     def test_listings_obey_rules_and_hold_no_contacts(self):
         if not u.DATA.exists(): self.skipTest("還沒有資料")
@@ -132,6 +194,8 @@ class CommittedData(unittest.TestCase):
         self.assertNotRegex(raw, r"09\d{2}-?\d{3}-?\d{3}|@")
         for x in d["listings"]:
             self.assertTrue(u.verdict(x)[0], x["id"])
+            self.assertIn(x["area"]["status"], (area.OK, area.UNSURE), x["id"])
+            for r in d["rules"]["area"]["roads"]: self.assertNotIn(r, f"{x['road']} {x['name']}")
             self.assertTrue(x["url"].startswith(u.HB + "/detail/?sn="))
 
 
