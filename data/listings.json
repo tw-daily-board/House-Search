@@ -2,14 +2,14 @@
  "sources": {
   "hb": {
    "name": "住商不動產",
-   "last_try": "2026-12-30T09:06+08:00",
+   "last_try": "2026-12-30T11:31+08:00",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T09:06+08:00",
+   "last_ok": "2026-12-30T11:31+08:00",
    "stats": {
-    "site_total": 382,
-    "listed": 379,
-    "opened": 1,
+    "site_total": 399,
+    "listed": 378,
+    "opened": 0,
     "pending": 0,
     "rejected": {
      "頂樓": 61,
@@ -1723,14 +1723,16 @@
     "status": "ok",
     "why": "同路段 4 層樓的門牌 285 個都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1980
     ]
-   ]
+   ],
+   "gone_on": "2026-12-30",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS86763",
@@ -2742,8 +2744,8 @@
    "aux": 4.08,
    "common": null,
    "registered": 30.18,
-   "price": 2980,
-   "listed_price": null,
+   "price": 2890,
+   "listed_price": 2980,
    "floor": 4,
    "floors": 5,
    "age": 48.6,
@@ -2770,6 +2772,10 @@
     [
      "2026-12-28",
      2980
+    ],
+    [
+     "2026-12-30",
+     2890
     ]
    ]
   },
@@ -3245,9 +3251,9 @@
    "age": 50.7,
    "elevator": null,
    "use": null,
-   "station": null,
-   "meters": null,
-   "walk_min": null,
+   "station": "松山",
+   "meters": 480,
+   "walk_min": 6,
    "fee": null,
    "leasehold": null,
    "note": null,
@@ -3294,7 +3300,7 @@
    "updated": "2026-12-30"
   }
  },
- "updated": "2026-12-30T09:06+08:00",
+ "updated": "2026-12-30T11:31+08:00",
  "excluded": [
   {
    "id": "hb:OS226032",
