@@ -56,7 +56,7 @@
    "also": [],
    "area": {
     "status": "ok",
-    "why": "同路段 5 層樓的門牌 10 個都在住宅區"
+    "why": "同路段 5 層樓的門牌 14 個都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -115,8 +115,8 @@
     }
    ],
    "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -125,7 +125,8 @@
      "2026-12-28",
      2580
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:QS54540",
@@ -248,7 +249,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -257,7 +258,8 @@
      "2026-12-28",
      2688
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS45031",
@@ -303,7 +305,7 @@
    ],
    "area": {
     "status": "unsure",
-    "why": "同路段 5 層樓的門牌 6 個，66% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -312,7 +314,8 @@
      "2026-12-28",
      2750
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS47237",
@@ -346,8 +349,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -356,7 +359,8 @@
      "2026-12-28",
      2880
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS47873",
@@ -390,8 +394,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 115 個，73% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -400,7 +404,8 @@
      "2026-12-28",
      2580
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS54174",
@@ -434,8 +439,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -444,7 +449,8 @@
      "2026-12-28",
      2335
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS54178",
@@ -478,8 +484,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -488,7 +494,8 @@
      "2026-12-28",
      2255
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS58798",
@@ -538,8 +545,8 @@
     }
    ],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -548,7 +555,8 @@
      "2026-12-28",
      2658
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS60117",
@@ -582,8 +590,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -592,7 +600,8 @@
      "2026-12-28",
      2800
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS63406",
@@ -626,8 +635,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 63 個，88% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -636,7 +645,8 @@
      "2026-12-28",
      2860
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS65765",
@@ -714,8 +724,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -724,7 +734,8 @@
      "2026-12-28",
      2600
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS66595",
@@ -758,8 +769,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -768,7 +779,8 @@
      "2026-12-28",
      2600
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS68465",
@@ -813,8 +825,8 @@
     }
    ],
    "area": {
-    "status": "unsure",
-    "why": "同路段 13 層樓的門牌 4 個，50% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -823,7 +835,8 @@
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS68613",
@@ -863,8 +876,8 @@
     }
    ],
    "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 8 個，75% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -873,7 +886,8 @@
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS68740",
@@ -969,7 +983,7 @@
    ],
    "area": {
     "status": "ok",
-    "why": "同路段 5 層樓的門牌 43 個都在住宅區"
+    "why": "同路段 5 層樓的門牌 48 個都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1024,7 +1038,7 @@
    ],
    "area": {
     "status": "unsure",
-    "why": "同路段 8 層樓的門牌 10 個，80% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1033,7 +1047,8 @@
      "2026-12-28",
      3000
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS69316",
@@ -1098,8 +1113,8 @@
     }
    ],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1108,7 +1123,8 @@
      "2026-12-28",
      1438
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS69576",
@@ -1143,7 +1159,7 @@
    "also": [],
    "area": {
     "status": "ok",
-    "why": "同路段 7 層樓的門牌 4 個都在住宅區"
+    "why": "同路段 7 層樓的門牌 18 個都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1151,100 +1167,6 @@
     [
      "2026-12-28",
      2480
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS71397",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS71397",
-   "name": "東昇大廈，中山北路二段",
-   "district": "中山區",
-   "road": "中山北路二段",
-   "type": "華廈",
-   "layout": "3房2廳1衛",
-   "rooms": 3,
-   "main": 28.19,
-   "aux": 2.59,
-   "common": null,
-   "registered": 30.78,
-   "price": 2688,
-   "listed_price": null,
-   "floor": 3,
-   "floors": 6,
-   "age": 49.1,
-   "elevator": true,
-   "use": "辦公室",
-   "station": "雙連",
-   "meters": 354,
-   "walk_min": 5,
-   "fee": 1630,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:ZS176874",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS176874",
-     "price": 2688
-    }
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
-   },
-   "status": "active",
-   "last_seen": "2026-12-30",
-   "prices": [
-    [
-     "2026-12-28",
-     2688
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS73206",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS73206",
-   "name": "民族東路公寓",
-   "district": "中山區",
-   "road": "民族東路",
-   "type": "公寓",
-   "layout": "3房2廳1衛",
-   "rooms": 3,
-   "main": 26.26,
-   "aux": 3.89,
-   "common": null,
-   "registered": 30.14,
-   "price": 1768,
-   "listed_price": 1800,
-   "floor": 4,
-   "floors": 5,
-   "age": 48.3,
-   "elevator": null,
-   "use": "住家用",
-   "station": null,
-   "meters": null,
-   "walk_min": null,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
-   },
-   "status": "active",
-   "last_seen": "2026-12-30",
-   "prices": [
-    [
-     "2026-12-28",
-     1768
     ]
    ]
   },
@@ -1281,7 +1203,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 4 層樓的門牌 157 個，74% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1290,7 +1212,8 @@
      "2026-12-28",
      2888
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS74029",
@@ -1324,8 +1247,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 47 個，97% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1334,7 +1257,8 @@
      "2026-12-28",
      2588
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS77368",
@@ -1369,7 +1293,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 5 層樓的門牌 14 個，64% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1378,7 +1302,8 @@
      "2026-12-28",
      2488
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS77714",
@@ -1413,7 +1338,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1422,7 +1347,8 @@
      "2026-12-28",
      2280
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS77729",
@@ -1501,7 +1427,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 4 層樓的門牌 104 個，0% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1510,7 +1436,8 @@
      "2026-12-28",
      558
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS80207",
@@ -1545,7 +1472,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
+    "why": "同路段 4 層樓的門牌 80 個，51% 在住宅區；地圖位置離路段太遠，沒採用"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1554,7 +1481,8 @@
      "2026-12-28",
      2180
     ]
-   ]
+   ],
+   "spot": "偏"
   },
   {
    "id": "hb:WS80654",
@@ -1589,7 +1517,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 12 層樓的門牌 16 個，12% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1598,7 +1526,8 @@
      "2026-12-28",
      2998
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS82450",
@@ -1632,8 +1561,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1642,7 +1571,8 @@
      "2026-12-28",
      2999
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS83263",
@@ -1692,8 +1622,8 @@
     }
    ],
    "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1702,7 +1632,8 @@
      "2026-12-28",
      2980
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS84472",
@@ -1737,7 +1668,7 @@
    "also": [],
    "area": {
     "status": "ok",
-    "why": "同路段 5 層樓的門牌 45 個都在住宅區"
+    "why": "同路段 5 層樓的門牌 127 個都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1745,76 +1676,6 @@
     [
      "2026-12-28",
      2988
-    ]
-   ]
-  },
-  {
-   "id": "hb:WS85957",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS85957",
-   "name": "華國大樓，農安街",
-   "district": "中山區",
-   "road": "農安街",
-   "type": "華廈",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 28.57,
-   "aux": 3.99,
-   "common": 2.08,
-   "registered": 34.65,
-   "price": 2880,
-   "listed_price": null,
-   "floor": 4,
-   "floors": 8,
-   "age": 52.0,
-   "elevator": true,
-   "use": "集合住宅",
-   "station": "中山國小",
-   "meters": 264,
-   "walk_min": 4,
-   "fee": 2020,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [
-    {
-     "id": "hb:WS89722",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS89722",
-     "price": 2880
-    },
-    {
-     "id": "hb:WS89847",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS89847",
-     "price": 2880
-    },
-    {
-     "id": "hb:WS90085",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS90085",
-     "price": 2880
-    },
-    {
-     "id": "hb:WS90689",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS90689",
-     "price": 2880
-    },
-    {
-     "id": "hb:YS205257",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=YS205257",
-     "price": 2880
-    }
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 8 層樓的門牌 5 個，20% 在住宅區"
-   },
-   "status": "active",
-   "last_seen": "2026-12-30",
-   "prices": [
-    [
-     "2026-12-28",
-     2880
     ]
    ]
   },
@@ -1894,8 +1755,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1904,7 +1765,8 @@
      "2026-12-28",
      2180
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS86962",
@@ -1983,7 +1845,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -1992,7 +1854,8 @@
      "2026-12-28",
      2880
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS87556",
@@ -2026,8 +1889,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2036,7 +1899,8 @@
      "2026-12-28",
      2050
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS88142",
@@ -2071,7 +1935,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 4 層樓的門牌 208 個，34% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2080,7 +1944,8 @@
      "2026-12-28",
      2100
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS88942",
@@ -2204,8 +2069,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 105 個，71% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2214,7 +2079,8 @@
      "2026-12-28",
      2880
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS89899",
@@ -2387,7 +2253,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 5 層樓的門牌 84 個，73% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2396,7 +2262,8 @@
      "2026-12-28",
      2288
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:WS90812",
@@ -2430,8 +2297,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2440,7 +2307,8 @@
      "2026-12-28",
      2168
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS90948",
@@ -2474,8 +2342,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 359 個，87% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2484,7 +2352,8 @@
      "2026-12-28",
      2100
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS91096",
@@ -2682,8 +2551,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2692,7 +2561,8 @@
      "2026-12-28",
      2200
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS91999",
@@ -2745,50 +2615,6 @@
    ]
   },
   {
-   "id": "hb:WS92427",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS92427",
-   "name": "香檳觀光華廈B，中山北路二段",
-   "district": "中山區",
-   "road": "中山北路二段",
-   "type": "公寓",
-   "layout": "2房2廳1衛",
-   "rooms": 2,
-   "main": 18.58,
-   "aux": 2.52,
-   "common": 2.55,
-   "registered": 23.65,
-   "price": 1888,
-   "listed_price": null,
-   "floor": 2,
-   "floors": 6,
-   "age": 47.3,
-   "elevator": null,
-   "use": "辦公室",
-   "station": "中山國小",
-   "meters": 344,
-   "walk_min": 5,
-   "fee": 700,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
-   },
-   "status": "active",
-   "last_seen": "2026-12-30",
-   "prices": [
-    [
-     "2026-12-28",
-     1888
-    ]
-   ]
-  },
-  {
    "id": "hb:WS92506",
    "source": "hb",
    "url": "https://www.hbhousing.com.tw/detail/?sn=WS92506",
@@ -2820,8 +2646,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2830,7 +2656,8 @@
      "2026-12-28",
      2580
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:WS92678",
@@ -2915,7 +2742,7 @@
    "also": [],
    "area": {
     "status": "ok",
-    "why": "同路段 5 層樓的門牌 66 個都在住宅區"
+    "why": "同路段 5 層樓的門牌 104 個都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2958,8 +2785,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 47 個，68% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -2968,7 +2795,8 @@
      "2026-12-28",
      2338
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:YS188169",
@@ -3003,7 +2831,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 5 層樓的門牌 32 個，6% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -3012,51 +2840,8 @@
      "2026-12-28",
      2750
     ]
-   ]
-  },
-  {
-   "id": "hb:YS193474",
-   "source": "hb",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=YS193474",
-   "name": "新生北路三段公寓",
-   "district": "中山區",
-   "road": "新生北路三段",
-   "type": "公寓",
-   "layout": "3房2廳2衛",
-   "rooms": 3,
-   "main": 23.76,
-   "aux": 2.92,
-   "common": null,
-   "registered": 26.68,
-   "price": 1880,
-   "listed_price": 1980,
-   "floor": 2,
-   "floors": 5,
-   "age": 49.3,
-   "elevator": null,
-   "use": "商業用",
-   "station": "圓山",
-   "meters": 729,
-   "walk_min": 10,
-   "fee": null,
-   "leasehold": null,
-   "note": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-12-28",
-   "baseline": true,
-   "also": [],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 87 個，13% 在住宅區"
-   },
-   "status": "active",
-   "last_seen": "2026-12-30",
-   "prices": [
-    [
-     "2026-12-28",
-     1880
-    ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:YS203415",
@@ -3091,7 +2876,7 @@
    "also": [],
    "area": {
     "status": "unsure",
-    "why": "同路段 4 層樓的門牌 29 個，0% 在住宅區"
+    "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -3100,7 +2885,8 @@
      "2026-12-28",
      2888
     ]
-   ]
+   ],
+   "spot": "混"
   },
   {
    "id": "hb:YS204087",
@@ -3180,8 +2966,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 78 個，82% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -3190,7 +2976,8 @@
      "2026-12-28",
      1988
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:YS205396",
@@ -3268,8 +3055,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 28 個，67% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -3278,7 +3065,8 @@
      "2026-12-28",
      2750
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:YS207469",
@@ -3312,8 +3100,8 @@
    "baseline": true,
    "also": [],
    "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -3322,7 +3110,8 @@
      "2026-12-28",
      2650
     ]
-   ]
+   ],
+   "spot": "住"
   },
   {
    "id": "hb:ZS177094",
@@ -3401,7 +3190,7 @@
    "also": [],
    "area": {
     "status": "ok",
-    "why": "同路段 5 層樓的門牌 41 個都在住宅區"
+    "why": "同路段 5 層樓的門牌 46 個都在住宅區"
    },
    "status": "active",
    "last_seen": "2026-12-30",
@@ -3618,6 +3407,46 @@
    "district": "中山區",
    "price": 2288,
    "why": "排除路段"
+  },
+  {
+   "id": "hb:WS71397",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS71397",
+   "name": "東昇大廈，中山北路二段",
+   "district": "中山區",
+   "price": 2688,
+   "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
+  },
+  {
+   "id": "hb:WS73206",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS73206",
+   "name": "民族東路公寓",
+   "district": "中山區",
+   "price": 1768,
+   "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
+  },
+  {
+   "id": "hb:WS85957",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS85957",
+   "name": "華國大樓，農安街",
+   "district": "中山區",
+   "price": 2880,
+   "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
+  },
+  {
+   "id": "hb:WS92427",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS92427",
+   "name": "香檳觀光華廈B，中山北路二段",
+   "district": "中山區",
+   "price": 1888,
+   "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
+  },
+  {
+   "id": "hb:YS193474",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=YS193474",
+   "name": "新生北路三段公寓",
+   "district": "中山區",
+   "price": 1880,
+   "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
   },
   {
    "id": "hb:WS52383",

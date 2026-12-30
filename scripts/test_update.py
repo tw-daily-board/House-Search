@@ -152,6 +152,30 @@ class AreaRules(unittest.TestCase):
         self.assertEqual(self.one(), area.UNSURE)                            # 龍江路有住有商
         self.assertEqual(self.one(floors=77), area.UNSURE)                   # 沒有這種樓高
         self.assertEqual(self.one(name="迪化街二段226號華廈", road="迪化街二段", district="大同區", floors=7), area.OK)
+    def test_map_position_only_breaks_ties_and_needs_one_kind_around(self):
+        R, home_ = self.R, home()
+        rows = R.roads["中山區|龍江路"]
+        def around(r): return {R.kind(R.zones[q[4]]) for v in R.roads.values() for q in v if (q[5] - r[5]) ** 2 + (q[6] - r[6]) ** 2 <= 49 ** 2} - {"公"}
+        real, area.tm2 = area.tm2, lambda lat, lon: (lat, lon)               # 直接給公尺座標，換算另外測
+        try:
+            for kinds, want, status in (({"住"}, "住", area.OK), ({"住", "非"}, "混", area.UNSURE), ({"非"}, "非", "非住宅區")):
+                r = next(r for r in rows if around(r) == kinds and (kinds != {"住"} and kinds != {"非"} or R.spot(home_, r[5:7]) == want))
+                self.assertEqual(R.spot(home_, r[5:7]), want)
+                self.assertIn(status, self.judge({**home_, "spot": want})["hb:A"])
+            self.assertEqual(R.spot(home_, (300000, 2700000)), "偏")
+        finally: area.tm2 = real
+        self.assertEqual(R.spot(home_, None), None)
+        self.assertEqual(self.judge({**home_, "spot": "偏"})["hb:A"], area.UNSURE)
+        self.assertEqual(self.judge({**home(road="敦煌路", district="大同區", floors=5), "spot": "非"})["hb:A"], area.OK)      # 路名就能定的不看位置
+        self.assertEqual(self.judge({**home(road="新生北路一段", name="新生北路一段公寓", floors=5), "spot": "住"})["hb:A"], area.UNSURE)
+    def test_tm2(self):
+        x, y = area.tm2(25.0478, 121.5170)                                   # 台北車站附近，和完整公式差不到 0.01 公尺
+        self.assertAlmostEqual(x, 302166.23, 1); self.assertAlmostEqual(y, 2771171.64, 1)
+    def test_position_is_never_saved(self):
+        cache, page = {}, DETAIL + '<script>{"latitude":25.06512345,"longitude":121.53812345}</script>'
+        s, failed, _ = go(EMPTY, cache, {"104": [card("WS1").replace("大同區測試路一段", "中山區龍江路").replace("7樓", "5樓")]}, {"WS1": page})
+        self.assertEqual(failed, []); self.assertIn(cache["details"]["hb:WS1"]["spot"], ("住", "非", "混", "偏"))
+        self.assertNotRegex(json.dumps([s, cache], ensure_ascii=False), r"25\.065|121\.53|_pos|latitude")
     def test_zone_names(self):
         for z, k in {"第三種住宅區": "住", "第三之一種住宅區(特)": "住", "住宅用地": "住", "住商混合區": "非", "第三種商業區(特)": "非",
                      "商業用地": "非", "第參種工業區": "非", "特定專用區(三)(供住宅使用)": "?", "國小用地": "公", "沒看過的分區": "非"}.items():
@@ -191,7 +215,7 @@ class CommittedData(unittest.TestCase):
     def test_listings_obey_rules_and_hold_no_contacts(self):
         if not u.DATA.exists(): self.skipTest("還沒有資料")
         raw = u.DATA.read_text("utf-8"); d = json.loads(raw)
-        self.assertNotRegex(raw, r"09\d{2}-?\d{3}-?\d{3}|@")
+        self.assertNotRegex(raw + u.CACHE.read_text("utf-8"), r"09\d{2}-?\d{3}-?\d{3}|@|latitude|_pos|\b25\.0\d{4,}|\b121\.5\d{3,}")
         for x in d["listings"]:
             self.assertTrue(u.verdict(x)[0], x["id"])
             self.assertIn(x["area"]["status"], (area.OK, area.UNSURE), x["id"])

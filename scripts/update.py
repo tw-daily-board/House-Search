@@ -207,6 +207,8 @@ def hb_detail(http, sn):
         return None
     f = parse_detail(page)
     a, b = page.find('id="feature"'), page.find('id="life"')
+    m = re.search(r'"latitude":([\d.]+),"longitude":([\d.]+)', page)
+    f["_pos"] = (float(m[1]), float(m[2])) if m else None      # 只拿來查分區，不存檔也不印出來
     f["_feature"] = text(page[a:b if b > a else a + 20000]) if a >= 0 else ""
     return f if "主建物" in f else None
 
@@ -246,7 +248,7 @@ def hb_record(card, f):
     }
 
 
-DETAIL_KEYS = ("name", "main", "aux", "common", "elevator", "use", "fee", "leasehold", "note", "detail_at")
+DETAIL_KEYS = ("name", "main", "aux", "common", "elevator", "use", "fee", "leasehold", "note", "spot", "detail_at")
 
 
 def same_home(c):
@@ -265,7 +267,7 @@ def precheck(c):
     if (walk_minutes(c["station"], c["meters"]) or 0) > CFG["max_walk_min"]: return "捷運太遠"
 
 
-def read_hb(http, cache, today):
+def read_hb(http, cache, today, rules):
     """回傳 (今天在架且符合條件的物件, 統計)。區域規則在 run() 才套用。
 
     價格和樓層來自列表，每天都讀；內頁 14 天內開過就用 cache，同一間房的另一家刊登直接沿用內頁資料。
@@ -301,7 +303,7 @@ def read_hb(http, cache, today):
         if prev and prev["detail_at"] < fresh_after: prev = None
         twin = by_home.get(same_home(c))
         if prev or twin:
-            rec = {**hb_record(c, {}), **{k: (prev or twin)[k] for k in DETAIL_KEYS}}
+            rec = {**hb_record(c, {}), **{k: (prev or twin).get(k) for k in DETAIL_KEYS}}
         elif stats["opened"] >= CFG["details_per_day"]:
             stats["pending"] += 1
             continue
@@ -311,6 +313,8 @@ def read_hb(http, cache, today):
             if f is None:
                 unreadable += 1; reject("內頁讀不到"); continue
             rec = {**hb_record(c, f), "detail_at": str(today)}
+            # 路名就分得出來的不用看位置
+            rec["spot"] = rules.spot(rec, f["_pos"]) if rules.by_road(rec)[0] == area.UNSURE else None
             by_home[same_home(c)] = rec
         details[i] = dict(rec)
         rec["first_seen"], rec["baseline"] = seen[i]
@@ -368,7 +372,7 @@ def run(http, state, cache, now, readers=READERS, root=ROOT):
         old_out = [x for x in state.get("excluded", []) if x["id"].startswith(key + ":")]
         s.update(name=sc["name"], last_try=now.isoformat(timespec="minutes"))
         try:
-            fresh, stats = readers[key](http, cache, today)
+            fresh, stats = readers[key](http, cache, today, rules_area)
             active = sum(x["status"] == "active" for x in old) + len(old_out)      # 區域規則之前的筆數互相比
             if active >= 10 and len(fresh) < active * 0.5:
                 raise SourceError(f"符合的物件從 {active} 筆掉到 {len(fresh)} 筆，不合理，先不採用")

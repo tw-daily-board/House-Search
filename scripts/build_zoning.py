@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把市府開放資料整理成 zoning/points.json.gz：三區每個門牌的都市計畫使用分區和樓層數。
+"""把市府開放資料整理成 zoning/points.json.gz：三區每個門牌的都市計畫使用分區、樓層數和位置。
 
 不是每天跑。市府更新圖資時，自己下載三個檔案再跑一次（不需要套件）：
 
@@ -75,13 +75,13 @@ def build(detail, main_plan, rows, files):
         if not d or not r["橫座標"] or not r["街路段"]: continue
         no, up = re.match(r"([^號]*)號?(?:([一二三四五六七八九十]+)樓)?", half(r["號"])).groups()
         p = float(r["橫座標"]), float(r["縱座標"])
-        doors.setdefault((d, r["街路段"], half(r["巷"]).removesuffix("巷"), no), p)
+        doors.setdefault((d, r["街路段"], half(r["巷"]).removesuffix("巷"), half(r["弄"]).removesuffix("弄"), no), p)
         top_at[p] = max(top_at[p], chinese(up) if up else 1)      # 門牌有「七樓」就知道這棟至少七層
     zones, roads, missing = {}, collections.defaultdict(list), 0
-    for (d, road, lane, no), p in sorted(doors.items()):
+    for (d, road, lane, alley, no), p in sorted(doors.items()):
         z = detail(*p) or main_plan(*p)                           # 細部計畫優先，沒有才看主要計畫
         if z is None: missing += 1; continue
-        roads[f"{d}|{road}"].append([lane, no, top_at[p], zones.setdefault(z, len(zones))])
+        roads[f"{d}|{road}"].append([lane, alley, no, top_at[p], zones.setdefault(z, len(zones)), round(p[0]), round(p[1])])
     total = sum(map(len, roads.values()))
     if total < 30000 or missing > total * 0.02: raise SystemExit(f"門牌 {total} 個、對不到分區 {missing} 個，資料不對勁，不寫檔")
     OUT.parent.mkdir(exist_ok=True)

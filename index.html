@@ -84,8 +84,8 @@ details ul{margin:0;padding-left:1.2em}
   </div></details>
   <details><summary>限住宅區，已排除 <span id="out-n"></span> 間</summary><div>
     <p id="out-rule"></p>
-    <p>仲介頁面通常只寫路名，所以用同一條路、同樓高的門牌去比對市府的使用分區。全部在住宅區才算通過，全部不是就排除，兩種都有就標「分區待確認」，排在清單後面。</p>
-    <p>這是推估，不是查證。分區圖是 2026 年 4 月版，正式要以分區證明為準。</p>
+    <p>仲介頁面通常只寫路名，所以用同一條路、同樓高的門牌去比對市府的使用分區。全部在住宅區才算通過，全部不是就排除。兩種都有時，再看仲介頁面的地圖位置，周圍 50 公尺都是同一種分區才算數，靠近分區交界的標「分區待確認」，排在清單後面。</p>
+    <p>這是推估，不是查證。地圖位置只用 6 間已知門牌的物件對過，誤差最大 14 公尺。分區圖是 2026 年 4 月版，正式要以分區證明為準。</p>
     <ul id="out-list"></ul>
   </div></details>
   <details><summary>「最符合」怎麼算</summary><div>
@@ -136,7 +136,7 @@ function card(x) {
     el("p", "facts meta", mrt));
   const t = el("div", "tags"), tag = (c, s) => t.append(el("span", "tag " + c, s));
   if (x.status === "gone") tag("warn", `${x.gone_on.slice(5).replace("-", "/")} 起${x.gone_why}`);
-  if (unsure(x)) tag("cut", "分區待確認"); else tag("", x.area.why === "依門牌查" ? "住宅區，依門牌查" : "住宅區，推估");
+  if (unsure(x)) tag("cut", "分區待確認"); else tag("", x.area.why === "依門牌查" ? "住宅區，依門牌查" : x.area.why.startsWith("依地圖") ? "住宅區，依地圖位置" : "住宅區，推估");
   if (isNew(x)) tag("new", `${x.first_seen.slice(5).replace("-", "/")} 新上架`);
   const c = cut(x); if (c) tag("cut", `${c.at(-1)[0].slice(5).replace("-", "/")} 降 ${fmt(c.at(-2)[1] - c.at(-1)[1])} 萬`);
   if (x.listed_price > x.price) tag("cut", `網站標示原價 ${fmt(x.listed_price)} 萬`);
