@@ -5800,35 +5800,6 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:WS89157": {
-"age": 46.0,
-"aux": 4.14,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "松山區",
-"elevator": null,
-"fee": null,
-"floor": 3,
-"floors": 5,
-"id": "hb:WS89157",
-"layout": "4房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 26.35,
-"meters": 561,
-"name": "八德路三段公寓",
-"note": null,
-"price": 2880,
-"registered": 30.49,
-"road": "八德路三段",
-"rooms": 4,
-"source": "hb",
-"station": "忠孝敦化",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS89157",
-"use": "集合住宅",
-"walk_min": 8
-},
 "hb:WS89651": {
 "age": 30.5,
 "aux": 3.14,
@@ -6016,7 +5987,7 @@
 "id": "hb:WS89918",
 "layout": "2房2廳1衛",
 "leasehold": null,
-"listed_price": 2358,
+"listed_price": null,
 "main": 15.0,
 "meters": 660,
 "name": "當代1號院，重慶北路三段",
@@ -7714,35 +7685,6 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:YS204087": {
-"age": 38.7,
-"aux": 5.13,
-"common": 4.26,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": true,
-"fee": 1540,
-"floor": 2,
-"floors": 10,
-"id": "hb:YS204087",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 17.39,
-"meters": 536,
-"name": "富貴大樓(歸綏街)",
-"note": "含加蓋 1房(室)",
-"price": 1988,
-"registered": 26.77,
-"road": "歸綏街",
-"rooms": 3,
-"source": "hb",
-"station": "大橋頭",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=YS204087",
-"use": "商業用",
-"walk_min": 7
-},
 "hb:YS204197": {
 "age": 36.8,
 "aux": 0.39,
@@ -8075,7 +8017,7 @@
 "id": "hb:YS208186",
 "layout": "2房1廳1衛",
 "leasehold": null,
-"listed_price": 1980,
+"listed_price": null,
 "main": 14.53,
 "meters": 746,
 "name": "林森北路公寓",
@@ -8802,7 +8744,7 @@
 "leasehold": null,
 "listed_price": null,
 "main": 24.52,
-"meters": 480,
+"meters": null,
 "name": "撫遠街公寓",
 "note": null,
 "price": 2088,
@@ -8810,11 +8752,11 @@
 "road": "撫遠街",
 "rooms": 3,
 "source": "hb",
-"station": "松山",
+"station": null,
 "type": "公寓",
 "url": "https://www.hbhousing.com.tw/detail/?sn=ZS205013",
 "use": null,
-"walk_min": 6
+"walk_min": null
 },
 "hb:ZS205037": {
 "age": 43.3,
@@ -8960,6 +8902,35 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=ZS206283",
 "use": "集合住宅",
 "walk_min": null
+},
+"hb:ZS206550": {
+"age": 53.1,
+"aux": null,
+"common": null,
+"detail_at": "2026-12-28",
+"district": "松山區",
+"elevator": null,
+"fee": null,
+"floor": 3,
+"floors": 4,
+"id": "hb:ZS206550",
+"layout": "4房2廳2衛",
+"leasehold": null,
+"listed_price": null,
+"main": 32.72,
+"meters": 1150,
+"name": "撫遠街公寓",
+"note": null,
+"price": 2988,
+"registered": 32.72,
+"road": "撫遠街",
+"rooms": 4,
+"source": "hb",
+"station": "南京三民",
+"type": "公寓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=ZS206550",
+"use": "集合住宅",
+"walk_min": 15
 }
 },
 "seen": {
@@ -9951,19 +9922,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS88301": [
-"2026-12-28",
-true
-],
 "hb:WS88942": [
 "2026-12-28",
 true
 ],
 "hb:WS89041": [
-"2026-12-28",
-true
-],
-"hb:WS89157": [
 "2026-12-28",
 true
 ],
@@ -10199,6 +10162,10 @@ true
 "2026-12-29",
 false
 ],
+"hb:WS94086": [
+"2026-12-30",
+false
+],
 "hb:YS183493": [
 "2026-12-28",
 true
@@ -10256,10 +10223,6 @@ true
 true
 ],
 "hb:YS203415": [
-"2026-12-28",
-true
-],
-"hb:YS204087": [
 "2026-12-28",
 true
 ],
@@ -10478,6 +10441,10 @@ true
 "hb:ZS206283": [
 "2026-12-28",
 true
+],
+"hb:ZS206550": [
+"2026-12-30",
+false
 ]
 }
 }

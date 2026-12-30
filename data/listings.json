@@ -2,20 +2,20 @@
  "sources": {
   "hb": {
    "name": "住商不動產",
-   "last_try": "2026-12-29T12:38+08:00",
+   "last_try": "2026-12-30T08:43+08:00",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-29T12:38+08:00",
+   "last_ok": "2026-12-30T08:43+08:00",
    "stats": {
-    "site_total": 400,
-    "listed": 379,
+    "site_total": 381,
+    "listed": 378,
     "opened": 0,
     "pending": 0,
     "rejected": {
-     "頂樓": 62,
+     "頂樓": 61,
+     "捷運太遠": 3,
      "房數": 4,
      "樓層不明": 2,
-     "捷運太遠": 2,
      "坪數": 106,
      "地下室": 2
     }
@@ -54,18 +54,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 10 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2990
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 5 層樓的門牌 10 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:QS50959",
@@ -114,18 +114,18 @@
      "price": 2580
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2580
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:QS54540",
@@ -158,18 +158,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 8 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1888
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 7 層樓的門牌 8 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:QS54863",
@@ -202,18 +202,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1880
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:TS141098",
@@ -246,18 +246,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2688
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS45031",
@@ -301,18 +301,18 @@
      "price": 2750
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 6 個，66% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2750
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 6 個，66% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS47237",
@@ -345,18 +345,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2880
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS47873",
@@ -389,18 +389,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 115 個，73% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2580
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 115 個，73% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS54174",
@@ -433,18 +433,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2335
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS54178",
@@ -477,18 +477,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2255
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS58798",
@@ -537,18 +537,18 @@
      "price": 2658
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2658
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 432 個，84% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS60117",
@@ -581,18 +581,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2800
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS63406",
@@ -625,18 +625,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 63 個，88% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2860
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 63 個，88% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS65765",
@@ -669,18 +669,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 56 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2650
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 7 層樓的門牌 56 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS66566",
@@ -713,18 +713,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2600
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS66595",
@@ -757,18 +757,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2600
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 3 層樓的門牌 29 個，96% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS68465",
@@ -812,18 +812,18 @@
      "price": 2988
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 13 層樓的門牌 4 個，50% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2988
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 13 層樓的門牌 4 個，50% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS68613",
@@ -862,18 +862,18 @@
      "price": 2988
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 8 個，75% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2988
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 8 個，75% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS68740",
@@ -967,18 +967,18 @@
      "price": 1690
     }
    ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 43 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1600
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 5 層樓的門牌 43 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS68779",
@@ -1022,18 +1022,18 @@
      "price": 3000
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 8 層樓的門牌 10 個，80% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      3000
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 8 層樓的門牌 10 個，80% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS69316",
@@ -1097,18 +1097,18 @@
      "price": 1498
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1438
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS69576",
@@ -1141,18 +1141,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 4 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2480
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 7 層樓的門牌 4 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS71397",
@@ -1191,18 +1191,18 @@
      "price": 2688
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2688
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS73206",
@@ -1235,18 +1235,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1768
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS73329",
@@ -1279,18 +1279,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 157 個，74% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2888
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 157 個，74% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS74029",
@@ -1323,18 +1323,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 47 個，97% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2588
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 47 個，97% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS77368",
@@ -1367,18 +1367,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 14 個，64% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2488
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 14 個，64% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS77714",
@@ -1411,18 +1411,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2280
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 252 個，96% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS77729",
@@ -1455,18 +1455,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 8 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2835
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 5 層樓的門牌 8 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS78205",
@@ -1499,18 +1499,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 104 個，0% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      558
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 104 個，0% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS80207",
@@ -1543,18 +1543,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2180
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 58 個，50% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS80654",
@@ -1587,18 +1587,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 12 層樓的門牌 16 個，12% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2998
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 12 層樓的門牌 16 個，12% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS82450",
@@ -1631,18 +1631,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2999
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS83263",
@@ -1691,18 +1691,18 @@
      "price": 2980
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2980
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 19 個，78% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS84472",
@@ -1735,18 +1735,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 45 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2988
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 5 層樓的門牌 45 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS85957",
@@ -1805,18 +1805,18 @@
      "price": 2880
     }
    ],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 8 層樓的門牌 5 個，20% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2880
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 8 層樓的門牌 5 個，20% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS86182",
@@ -1849,18 +1849,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 285 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1980
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 285 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS86763",
@@ -1893,18 +1893,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2180
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS86962",
@@ -1937,18 +1937,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 32 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2400
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 7 層樓的門牌 32 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS87160",
@@ -1981,18 +1981,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2880
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 131 個，81% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS87556",
@@ -2025,18 +2025,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2050
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 55 個，94% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS88142",
@@ -2069,18 +2069,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 208 個，34% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2100
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 208 個，34% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS88942",
@@ -2113,18 +2113,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2088
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS89157",
@@ -2157,7 +2157,7 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-29",
    "prices": [
     [
@@ -2168,7 +2168,9 @@
    "area": {
     "status": "unsure",
     "why": "同路段 5 層樓的門牌 54 個，77% 在住宅區"
-   }
+   },
+   "gone_on": "2026-12-30",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS89703",
@@ -2201,18 +2203,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 105 個，71% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2880
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 105 個，71% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS89899",
@@ -2245,18 +2247,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2980
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS90250",
@@ -2289,18 +2291,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "依門牌查"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2600
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "依門牌查"
-   }
+   ]
   },
   {
    "id": "hb:WS90283",
@@ -2339,18 +2341,18 @@
      "price": 2360
     }
    ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 285 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2360
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 285 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS90306",
@@ -2383,18 +2385,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 84 個，73% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2288
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 84 個，73% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS90812",
@@ -2427,18 +2429,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2168
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS90948",
@@ -2471,18 +2473,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 359 個，87% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2100
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 359 個，87% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS91096",
@@ -2521,18 +2523,18 @@
      "price": 1388
     }
    ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 94 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1388
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 5 層樓的門牌 94 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS91373",
@@ -2565,18 +2567,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 7 層樓的門牌 10 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2625
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 7 層樓的門牌 10 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS91909",
@@ -2628,20 +2630,25 @@
      "id": "hb:ZS206283",
      "url": "https://www.hbhousing.com.tw/detail/?sn=ZS206283",
      "price": 2988
+    },
+    {
+     "id": "hb:ZS206550",
+     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS206550",
+     "price": 2988
     }
    ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2988
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS91915",
@@ -2674,18 +2681,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2200
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 567 個，78% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS91999",
@@ -2724,18 +2731,18 @@
      "price": 1670
     }
    ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 79 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1670
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 79 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS92427",
@@ -2768,18 +2775,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1888
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 6 層樓的門牌 41 個，41% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS92506",
@@ -2812,18 +2819,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2580
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 371 個，95% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS92678",
@@ -2862,18 +2869,18 @@
      "price": 2880
     }
    ],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 40 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2880
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 40 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:WS92831",
@@ -2906,18 +2913,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 66 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2980
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 5 層樓的門牌 66 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS183493",
@@ -2950,18 +2957,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 47 個，68% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2338
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 47 個，68% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS188169",
@@ -2994,18 +3001,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 32 個，6% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2750
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 32 個，6% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS193474",
@@ -3038,18 +3045,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 87 個，13% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1880
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 87 個，13% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS203415",
@@ -3082,18 +3089,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 29 個，0% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2888
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 29 個，0% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS204087",
@@ -3126,7 +3133,7 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-29",
    "prices": [
     [
@@ -3137,7 +3144,9 @@
    "area": {
     "status": "unsure",
     "why": "同路段 10 層樓的門牌 12 個，8% 在住宅區"
-   }
+   },
+   "gone_on": "2026-12-30",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:YS204766",
@@ -3170,18 +3179,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 4 層樓的門牌 78 個，82% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      1988
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 4 層樓的門牌 78 個，82% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS205396",
@@ -3214,18 +3223,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 99 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2980
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 99 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS206057",
@@ -3258,18 +3267,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 7 層樓的門牌 28 個，67% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2750
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 7 層樓的門牌 28 個，67% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:YS207469",
@@ -3302,18 +3311,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "unsure",
+    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2650
     ]
-   ],
-   "area": {
-    "status": "unsure",
-    "why": "同路段 5 層樓的門牌 132 個，43% 在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:ZS177094",
@@ -3346,18 +3355,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "依門牌查"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2168
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "依門牌查"
-   }
+   ]
   },
   {
    "id": "hb:ZS194954",
@@ -3390,18 +3399,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 5 層樓的門牌 41 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2560
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 5 層樓的門牌 41 個都在住宅區"
-   }
+   ]
   },
   {
    "id": "hb:ZS205013",
@@ -3424,9 +3433,9 @@
    "age": 50.7,
    "elevator": null,
    "use": null,
-   "station": "松山",
-   "meters": 480,
-   "walk_min": 6,
+   "station": null,
+   "meters": null,
+   "walk_min": null,
    "fee": null,
    "leasehold": null,
    "note": null,
@@ -3434,18 +3443,18 @@
    "first_seen": "2026-12-28",
    "baseline": true,
    "also": [],
+   "area": {
+    "status": "ok",
+    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
+   },
    "status": "active",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2088
     ]
-   ],
-   "area": {
-    "status": "ok",
-    "why": "同路段 4 層樓的門牌 478 個都在住宅區"
-   }
+   ]
   }
  ],
  "rules": {
@@ -3472,7 +3481,7 @@
    "updated": "2026-12-30"
   }
  },
- "updated": "2026-12-29T12:38+08:00",
+ "updated": "2026-12-30T08:43+08:00",
  "excluded": [
   {
    "id": "hb:OS226032",
