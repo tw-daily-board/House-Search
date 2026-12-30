@@ -7,6 +7,8 @@
 import argparse, datetime as dt, html, json, math, pathlib, re, sys, time
 import urllib.error, urllib.parse, urllib.request, urllib.robotparser
 
+import area
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text("utf-8"))
 DATA = ROOT / "data" / "listings.json"
@@ -264,7 +266,7 @@ def precheck(c):
 
 
 def read_hb(http, cache, today):
-    """回傳 (今天在架且符合的物件, 統計)。
+    """回傳 (今天在架且符合條件的物件, 統計)。區域規則在 run() 才套用。
 
     價格和樓層來自列表，每天都讀；內頁 14 天內開過就用 cache，同一間房的另一家刊登直接沿用內頁資料。
     每天最多開 details_per_day 個內頁，沒輪到的記在 pending，網頁會寫出來。
@@ -325,8 +327,8 @@ READERS = {"hb": read_hb}
 
 
 # ---------- 合併每日結果 ----------
-def reconcile(old_items, fresh, seen, today):
-    """比對昨天和今天：標出新上架、變價、下架。"""
+def reconcile(old_items, fresh, seen, today, excluded=()):
+    """比對昨天和今天：標出新上架、變價、下架。被區域規則排除的直接拿掉，不算下架。"""
     day, old, out = str(today), {x["id"]: x for x in old_items}, []
     for x in fresh:
         # 同一間房換成另一家刊登最便宜時，沿用原本的紀錄，不算新上架
@@ -343,7 +345,7 @@ def reconcile(old_items, fresh, seen, today):
         out.append(x)
     merged = {a["id"] for x in fresh for a in x.get("also", [])}
     for i, p in old.items():
-        if i in merged: continue                      # 併到同一間的另一筆了
+        if i in merged or i in excluded: continue     # 併到同一間的另一筆了，或被區域規則排除
         if p["status"] != "gone":
             # 還在網站上但不再符合條件，和真的從網站消失，要分開講
             p = {**p, "status": "gone", "gone_on": day, "gone_why": "不再符合條件" if i in seen else "網站上找不到"}
@@ -351,27 +353,39 @@ def reconcile(old_items, fresh, seen, today):
     return out
 
 
-def run(http, state, cache, now, readers=READERS):
-    today, items, failed = now.date(), [], []
+def run(http, state, cache, now, readers=READERS, root=ROOT):
+    today, items, failed, out = now.date(), [], [], []
+    try:
+        rules_area, state["area_error"] = area.load(root), None
+    except area.RuleError as e:
+        # 沒有規則就不能更新清單；網頁看到 area_error 會整頁停用，不會照舊顯示
+        state["area_error"] = str(e)
+        return state, [f"區域規則讀不到，今天沒有更新：{e}"]
     for key, sc in CFG["sources"].items():
         if not sc["enabled"]: continue
         s = state["sources"].get(key, {})
         old = [x for x in state["listings"] if x["source"] == key]
+        old_out = [x for x in state.get("excluded", []) if x["id"].startswith(key + ":")]
         s.update(name=sc["name"], last_try=now.isoformat(timespec="minutes"))
         try:
             fresh, stats = readers[key](http, cache, today)
-            active = sum(x["status"] == "active" for x in old)
+            active = sum(x["status"] == "active" for x in old) + len(old_out)      # 區域規則之前的筆數互相比
             if active >= 10 and len(fresh) < active * 0.5:
                 raise SourceError(f"符合的物件從 {active} 筆掉到 {len(fresh)} 筆，不合理，先不採用")
-            items += reconcile(old, fresh, stats.pop("seen"), today)
+            keep, now_out = rules_area.judge(fresh)
+            gone = {i for x in fresh for i in [x["id"]] + [a["id"] for a in x.get("also", [])]} - {i for x in keep for i in [x["id"]] + [a["id"] for a in x.get("also", [])]}
+            items += reconcile(old, keep, stats.pop("seen"), today, gone)
+            out += now_out
             s.update(ok=True, error=None, last_ok=s["last_try"], stats=stats)
         except Exception as e:                        # 任何錯都不能默默蓋掉舊資料
             s.update(ok=False, error=str(e) if isinstance(e, SourceError) else f"程式錯誤 {type(e).__name__}: {e}")
             items += old
+            out += old_out
             failed.append(f"{sc['name']}：{s['error']}")
         state["sources"][key] = s
     rules = {k: v for k, v in CFG.items() if k not in ("sources", "open_stations")}
-    state.update(listings=sorted(items, key=lambda x: x["id"]), rules=rules, updated=now.isoformat(timespec="minutes"))
+    rules["area"] = {"roads": rules_area.rules["exclude_roads"], "block": rules_area.rules["exclude_block"]["label"], "updated": rules_area.rules["updated"]}
+    state.update(listings=sorted(items, key=lambda x: x["id"]), excluded=sorted(out, key=lambda x: (x["why"], x["id"])), rules=rules, updated=now.isoformat(timespec="minutes"))
     return state, failed
 
 
@@ -385,7 +399,8 @@ def main():
     state, failed = run(http, state, cache, dt.datetime.now(TPE))
     for s in state["sources"].values():
         print(s["name"], "成功" if s["ok"] else "失敗：" + s["error"], json.dumps(s.get("stats"), ensure_ascii=False))
-    print("請求數", http.count, "｜在架", sum(x["status"] == "active" for x in state["listings"]))
+    print("請求數", http.count, "｜在架", sum(x["status"] == "active" for x in state["listings"]),
+          "｜分區待確認", sum(x["status"] == "active" and x["area"]["status"] == area.UNSURE for x in state["listings"] if "area" in x), "｜區域排除", len(state.get("excluded", [])))
     if not a.check:
         DATA.parent.mkdir(exist_ok=True)
         DATA.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", "utf-8")

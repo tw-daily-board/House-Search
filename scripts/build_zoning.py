@@ -1,31 +1,24 @@
 #!/usr/bin/env python3
-"""把市府開放資料整理成 zoning/points.json.gz：三區每個門牌位置的都市計畫使用分區。
+"""把市府開放資料整理成 zoning/points.json.gz：三區每個門牌的都市計畫使用分區、樓層數和位置。
 
-不是每天跑。市府更新圖資時手動跑一次即可（約下載 130 MB，不需要套件）。
+不是每天跑。市府更新圖資時，自己下載三個檔案再跑一次（不需要套件）：
+
+    python3 scripts/build_zoning.py 細部計畫圖.zip 主要計畫圖.zip 門牌.csv
+
 來源都是政府資料開放授權條款第 1 版：
 - 臺北市都市計畫使用分區圖（都市發展局）https://data.gov.tw/dataset/156197
 - 臺北市門牌位置數值資料（民政局）https://data.gov.tw/dataset/155472
 """
-import collections, csv, gzip, io, json, pathlib, re, struct, urllib.request, zipfile
+import collections, csv, gzip, json, pathlib, re, struct, sys, unicodedata, zipfile
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "zoning" / "points.json.gz"
-BASE = "https://data.taipei/api/dataset/"
-PLAN = BASE + "3bab0a01-7936-4218-8cb5-f74dfcb43dda/resource/{}/download"
-LAYERS = {"detail": PLAN.format("0cb6e68a-87c1-4846-b766-bcde3ebe179c"), "main": PLAN.format("10196e7d-2460-4b8a-b1d2-84001d09d7a4")}
-ADDR = BASE + "b7c8e724-1e98-45ee-a0bd-f3840623ed97/resource/ce76ca0c-7f94-4935-ab47-1d2a41ca2abb/download"
 DISTRICTS = {"63000010": "松山區", "63000040": "中山區", "63000060": "大同區"}
 CELL = 100
 
 
-def fetch(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "house-search/1.0"}), timeout=300) as r:
-        name = urllib.request.unquote(re.search(r"filename\*?=\"?([^\";]+)", r.headers.get("content-disposition", 'filename="?"'))[1])
-        return r.read(), name
-
-
-def polygons(blob):
+def polygons(path):
     """讀 zip 裡最大的 shapefile，回傳 (分區名稱, 外框, 環)。"""
-    z = zipfile.ZipFile(io.BytesIO(blob))
+    z = zipfile.ZipFile(path)
     names = z.namelist()
     shp = max((n for n in names if n.lower().endswith(".shp")), key=lambda n: z.getinfo(n).file_size)
     d, s = z.read(shp[:-3] + "dbf"), z.read(shp)
@@ -66,25 +59,37 @@ def lookup(polys):
     return lambda x, y: next((n for n, _, r in grid.get((int(x // CELL), int(y // CELL)), []) if inside(x, y, r)), None)
 
 
-def main():
-    got = {k: fetch(u) for k, u in LAYERS.items()}
-    find = {k: lookup(polygons(b)) for k, (b, _) in got.items()}
-    blob, addr_name = fetch(ADDR)
-    seen = {}
-    for r in csv.DictReader(io.TextIOWrapper(io.BytesIO(blob), "utf-8-sig")):
+DIGIT = {c: i for i, c in enumerate("零一二三四五六七八九")}
+def chinese(s):
+    if "十" not in s: return DIGIT.get(s, 0)
+    a, b = s.split("十", 1)
+    return DIGIT.get(a, 1) * 10 + DIGIT.get(b, 0)
+
+
+def build(detail, main_plan, rows, files):
+    """detail、main_plan 是 (x, y) → 分區名稱；rows 是門牌 csv 的每一列。"""
+    half = lambda s: unicodedata.normalize("NFKC", s)
+    doors, top_at = {}, collections.defaultdict(int)
+    for r in rows:
         d = DISTRICTS.get(r["鄉鎮市區代碼"])
-        if d and r["橫座標"] and r["街路段"]: seen.setdefault((d, r["街路段"], round(float(r["橫座標"])), round(float(r["縱座標"]))), None)
+        if not d or not r["橫座標"] or not r["街路段"]: continue
+        no, up = re.match(r"([^號]*)號?(?:([一二三四五六七八九十]+)樓)?", half(r["號"])).groups()
+        p = float(r["橫座標"]), float(r["縱座標"])
+        doors.setdefault((d, r["街路段"], half(r["巷"]).removesuffix("巷"), half(r["弄"]).removesuffix("弄"), no), p)
+        top_at[p] = max(top_at[p], chinese(up) if up else 1)      # 門牌有「七樓」就知道這棟至少七層
     zones, roads, missing = {}, collections.defaultdict(list), 0
-    for d, road, x, y in sorted(seen):
-        z = find["detail"](x, y) or find["main"](x, y)      # 細部計畫優先，沒有才看主要計畫
+    for (d, road, lane, alley, no), p in sorted(doors.items()):
+        z = detail(*p) or main_plan(*p)                           # 細部計畫優先，沒有才看主要計畫
         if z is None: missing += 1; continue
-        roads[f"{d}|{road}"].append([x, y, zones.setdefault(z, len(zones))])
+        roads[f"{d}|{road}"].append([lane, alley, no, top_at[p], zones.setdefault(z, len(zones)), round(p[0]), round(p[1])])
     total = sum(map(len, roads.values()))
     if total < 30000 or missing > total * 0.02: raise SystemExit(f"門牌 {total} 個、對不到分區 {missing} 個，資料不對勁，不寫檔")
-    data = {"files": {**{k: n for k, (_, n) in got.items()}, "addr": addr_name}, "zones": list(zones), "roads": roads}
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_bytes(gzip.compress(json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0))
-    print(f"{total} 個門牌位置，{len(roads)} 條路，{missing} 個對不到分區，{OUT.stat().st_size / 1024:.0f} KB", data["files"])
+    OUT.write_bytes(gzip.compress(json.dumps({"files": files, "zones": list(zones), "roads": roads}, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0))
+    print(f"{total} 個門牌，{len(roads)} 條路，{missing} 個對不到分區，{OUT.stat().st_size / 1024:.0f} KB")
 
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    d, m, a = sys.argv[1:]
+    with open(a, encoding="utf-8-sig", newline="") as f:
+        build(lookup(polygons(d)), lookup(polygons(m)), csv.DictReader(f), [pathlib.Path(x).name for x in (d, m, a)])

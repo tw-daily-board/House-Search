@@ -2,13 +2,12 @@ name: probe-daily-source
 on:
   push:
     branches: [claude/probe-daily-source]
-    paths-ignore: ["data/**"]
 permissions:
-  contents: write
+  contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -u scripts/probe.py && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add data zoning && git commit -m "Probe output" && git push || true
+      - run: python3 -u scripts/probe.py
