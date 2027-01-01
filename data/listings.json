@@ -2,21 +2,21 @@
  "sources": {
   "hb": {
    "name": "住商不動產",
-   "last_try": "2026-12-31T11:41+08:00",
-   "ok": false,
-   "error": "104 第 26/27 頁是空的，列表不完整",
-   "last_ok": "2026-12-30T11:31+08:00",
+   "last_try": "2027-01-01T11:48+08:00",
+   "ok": true,
+   "error": null,
+   "last_ok": "2027-01-01T11:48+08:00",
    "stats": {
-    "site_total": 399,
-    "listed": 378,
-    "opened": 0,
+    "site_total": 299,
+    "listed": 283,
+    "opened": 1,
     "pending": 0,
     "rejected": {
-     "頂樓": 61,
+     "頂樓": 41,
      "捷運太遠": 3,
      "房數": 4,
-     "樓層不明": 2,
-     "坪數": 106,
+     "樓層不明": 1,
+     "坪數": 82,
      "地下室": 2
     }
    }
@@ -41,7 +41,7 @@
    "listed_price": null,
    "floor": 4,
    "floors": 5,
-   "age": 48.3,
+   "age": 48.4,
    "elevator": null,
    "use": "住家用",
    "station": null,
@@ -60,7 +60,7 @@
     "why": "同路段 5 層樓的門牌 14 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -120,14 +120,16 @@
     "status": "ok",
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2580
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:QS54540",
@@ -147,7 +149,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 7,
-   "age": 45.9,
+   "age": 46.0,
    "elevator": null,
    "use": "商業用",
    "station": "大橋頭",
@@ -166,7 +168,7 @@
     "why": "同路段 7 層樓的門牌 8 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -192,7 +194,7 @@
    "listed_price": 1900,
    "floor": 2,
    "floors": 4,
-   "age": 52.6,
+   "age": 52.7,
    "elevator": null,
    "use": "住家用",
    "station": null,
@@ -211,7 +213,7 @@
     "why": "同路段 4 層樓的門牌 478 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -237,7 +239,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 5,
-   "age": 47.7,
+   "age": 47.8,
    "elevator": null,
    "use": null,
    "station": "松江南京",
@@ -256,7 +258,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -282,7 +284,7 @@
    "listed_price": 2800,
    "floor": 4,
    "floors": 5,
-   "age": 44.5,
+   "age": 44.6,
    "elevator": null,
    "use": "集合住宅",
    "station": "南京復興",
@@ -300,11 +302,6 @@
      "id": "hb:WS81840",
      "url": "https://www.hbhousing.com.tw/detail/?sn=WS81840",
      "price": 2750
-    },
-    {
-     "id": "hb:ZS179123",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS179123",
-     "price": 2750
     }
    ],
    "area": {
@@ -312,7 +309,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -356,14 +353,16 @@
     "status": "ok",
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2880
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS47873",
@@ -383,7 +382,7 @@
    "listed_price": null,
    "floor": 1,
    "floors": 4,
-   "age": 46.1,
+   "age": 46.2,
    "elevator": null,
    "use": "住家用",
    "station": "南京三民",
@@ -402,7 +401,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -446,14 +445,16 @@
     "status": "ok",
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2335
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS54178",
@@ -491,14 +492,16 @@
     "status": "ok",
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2255
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS58798",
@@ -518,7 +521,7 @@
    "listed_price": 2880,
    "floor": 1,
    "floors": 4,
-   "age": 57.3,
+   "age": 57.4,
    "elevator": null,
    "use": "住家用",
    "station": "行天宮",
@@ -538,11 +541,6 @@
      "price": 2658
     },
     {
-     "id": "hb:WS72986",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS72986",
-     "price": 2658
-    },
-    {
      "id": "hb:WS83793",
      "url": "https://www.hbhousing.com.tw/detail/?sn=WS83793",
      "price": 2658
@@ -553,7 +551,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -579,7 +577,7 @@
    "listed_price": 3188,
    "floor": 2,
    "floors": 4,
-   "age": 51.5,
+   "age": 51.6,
    "elevator": null,
    "use": "集合住宅",
    "station": null,
@@ -598,7 +596,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -624,7 +622,7 @@
    "listed_price": 2998,
    "floor": 1,
    "floors": 4,
-   "age": 57.7,
+   "age": 57.8,
    "elevator": null,
    "use": "集合住宅",
    "station": "松江南京",
@@ -643,7 +641,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -687,14 +685,16 @@
     "status": "ok",
     "why": "同路段 7 層樓的門牌 56 個都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2650
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS66566",
@@ -714,7 +714,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 3,
-   "age": 67.5,
+   "age": 67.6,
    "elevator": null,
    "use": null,
    "station": "松江南京",
@@ -733,7 +733,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -759,7 +759,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 3,
-   "age": 67.5,
+   "age": 67.6,
    "elevator": null,
    "use": null,
    "station": "松江南京",
@@ -778,7 +778,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -833,14 +833,16 @@
     "status": "ok",
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS68613",
@@ -856,11 +858,11 @@
    "aux": 2.6,
    "common": 3.95,
    "registered": 34.89,
-   "price": 2988,
-   "listed_price": null,
+   "price": 2888,
+   "listed_price": 2988,
    "floor": 2,
    "floors": 7,
-   "age": 40.5,
+   "age": 40.6,
    "elevator": null,
    "use": "集合住宅",
    "station": "忠孝新生",
@@ -885,11 +887,15 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
      2988
+    ],
+    [
+     "2027-01-01",
+     2888
     ]
    ]
   },
@@ -911,7 +917,7 @@
    "listed_price": 1790,
    "floor": 2,
    "floors": 5,
-   "age": 44.2,
+   "age": 44.3,
    "elevator": null,
    "use": "住家用",
    "station": null,
@@ -951,39 +957,14 @@
      "price": 1600
     },
     {
-     "id": "hb:WS69541",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS69541",
-     "price": 1610
-    },
-    {
      "id": "hb:YS196034",
      "url": "https://www.hbhousing.com.tw/detail/?sn=YS196034",
      "price": 1610
     },
     {
-     "id": "hb:ZS200017",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS200017",
-     "price": 1610
-    },
-    {
-     "id": "hb:WS69054",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS69054",
-     "price": 1635
-    },
-    {
-     "id": "hb:WS69238",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS69238",
-     "price": 1635
-    },
-    {
      "id": "hb:WS68722",
      "url": "https://www.hbhousing.com.tw/detail/?sn=WS68722",
      "price": 1650
-    },
-    {
-     "id": "hb:WS68782",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS68782",
-     "price": 1690
     }
    ],
    "area": {
@@ -991,7 +972,7 @@
     "why": "同路段 5 層樓的門牌 48 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1017,7 +998,7 @@
    "listed_price": 3280,
    "floor": 4,
    "floors": 8,
-   "age": 41.4,
+   "age": 41.5,
    "elevator": true,
    "use": "集合住宅",
    "station": null,
@@ -1035,11 +1016,6 @@
      "id": "hb:WS71350",
      "url": "https://www.hbhousing.com.tw/detail/?sn=WS71350",
      "price": 3000
-    },
-    {
-     "id": "hb:WS86392",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS86392",
-     "price": 3000
     }
    ],
    "area": {
@@ -1047,7 +1023,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1073,7 +1049,7 @@
    "listed_price": 1498,
    "floor": 2,
    "floors": 4,
-   "age": 50.1,
+   "age": 50.2,
    "elevator": null,
    "use": "集合住宅",
    "station": "中山國中",
@@ -1093,16 +1069,6 @@
      "price": 1498
     },
     {
-     "id": "hb:TS149219",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=TS149219",
-     "price": 1498
-    },
-    {
-     "id": "hb:WS69610",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=WS69610",
-     "price": 1498
-    },
-    {
      "id": "hb:WS87908",
      "url": "https://www.hbhousing.com.tw/detail/?sn=WS87908",
      "price": 1498
@@ -1111,11 +1077,6 @@
      "id": "hb:YS205094",
      "url": "https://www.hbhousing.com.tw/detail/?sn=YS205094",
      "price": 1498
-    },
-    {
-     "id": "hb:ZS200732",
-     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS200732",
-     "price": 1498
     }
    ],
    "area": {
@@ -1123,7 +1084,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1149,7 +1110,7 @@
    "listed_price": 3688,
    "floor": 3,
    "floors": 7,
-   "age": 41.1,
+   "age": 41.2,
    "elevator": null,
    "use": "住家用",
    "station": "大橋頭",
@@ -1168,7 +1129,7 @@
     "why": "同路段 7 層樓的門牌 18 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1212,12 +1173,59 @@
     "status": "unsure",
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2888
+    ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
+  },
+  {
+   "id": "hb:WS73610",
+   "source": "hb",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS73610",
+   "name": "興安華城北區/興安國宅北區，民生東路三段",
+   "district": "中山區",
+   "road": "民生東路三段",
+   "type": "大樓",
+   "layout": "2房2廳1衛",
+   "rooms": 2,
+   "main": 21.79,
+   "aux": 2.0,
+   "common": 7.42,
+   "registered": 31.21,
+   "price": 2988,
+   "listed_price": null,
+   "floor": 2,
+   "floors": 13,
+   "age": 40.8,
+   "elevator": null,
+   "use": "住宅",
+   "station": "南京復興",
+   "meters": 464,
+   "walk_min": 6,
+   "fee": 500,
+   "leasehold": null,
+   "note": "車位：其他, 坡道平面，問清楚是否含在總價",
+   "spot": "住",
+   "detail_at": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "baseline": true,
+   "also": [],
+   "area": {
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
+   },
+   "status": "active",
+   "last_seen": "2027-01-01",
+   "prices": [
+    [
+     "2027-01-01",
+     2988
     ]
    ]
   },
@@ -1258,7 +1266,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1284,7 +1292,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 5,
-   "age": 36.8,
+   "age": 36.9,
    "elevator": null,
    "use": "集合住宅",
    "station": "雙連",
@@ -1303,7 +1311,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1329,7 +1337,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 4,
-   "age": 54.5,
+   "age": 54.6,
    "elevator": null,
    "use": "集合住宅",
    "station": null,
@@ -1348,7 +1356,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1374,7 +1382,7 @@
    "listed_price": 2980,
    "floor": 2,
    "floors": 5,
-   "age": 45.2,
+   "age": 45.3,
    "elevator": null,
    "use": "集合住宅",
    "station": "忠孝新生",
@@ -1393,7 +1401,7 @@
     "why": "同路段 5 層樓的門牌 8 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1419,7 +1427,7 @@
    "listed_price": 788,
    "floor": 3,
    "floors": 4,
-   "age": 58.2,
+   "age": 58.3,
    "elevator": null,
    "use": "住家用",
    "station": "雙連",
@@ -1438,7 +1446,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1483,7 +1491,7 @@
     "why": "同路段 4 層樓的門牌 80 個，51% 在住宅區；地圖位置離路段太遠，沒採用"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1509,7 +1517,7 @@
    "listed_price": 3288,
    "floor": 10,
    "floors": 12,
-   "age": 43.6,
+   "age": 43.7,
    "elevator": true,
    "use": "集合住宅",
    "station": "中山國中",
@@ -1528,7 +1536,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1554,7 +1562,7 @@
    "listed_price": 3060,
    "floor": 2,
    "floors": 5,
-   "age": 43.2,
+   "age": 43.3,
    "elevator": null,
    "use": "集合住宅",
    "station": "中山國中",
@@ -1573,7 +1581,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1633,11 +1641,64 @@
     "status": "ok",
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
+     2980
+    ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
+  },
+  {
+   "id": "hb:WS83691",
+   "source": "hb",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS83691",
+   "name": "松江福邸，民權東路二段",
+   "district": "中山區",
+   "road": "民權東路二段",
+   "type": "華廈",
+   "layout": "3房2廳2衛",
+   "rooms": 3,
+   "main": 27.36,
+   "aux": 4.45,
+   "common": 1.65,
+   "registered": 33.46,
+   "price": 2980,
+   "listed_price": null,
+   "floor": 5,
+   "floors": 7,
+   "age": 42.8,
+   "elevator": true,
+   "use": "住家用",
+   "station": "行天宮",
+   "meters": 556,
+   "walk_min": 7,
+   "fee": 600,
+   "leasehold": null,
+   "note": null,
+   "spot": "住",
+   "detail_at": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "baseline": true,
+   "also": [
+    {
+     "id": "hb:WS88212",
+     "url": "https://www.hbhousing.com.tw/detail/?sn=WS88212",
+     "price": 2980
+    }
+   ],
+   "area": {
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
+   },
+   "status": "active",
+   "last_seen": "2027-01-01",
+   "prices": [
+    [
+     "2027-01-01",
      2980
     ]
    ]
@@ -1678,14 +1739,16 @@
     "status": "ok",
     "why": "同路段 5 層樓的門牌 127 個都在住宅區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2988
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS86182",
@@ -1752,7 +1815,7 @@
    "listed_price": null,
    "floor": 4,
    "floors": 5,
-   "age": 49.1,
+   "age": 49.2,
    "elevator": null,
    "use": "集合住宅",
    "station": "中山國中",
@@ -1771,7 +1834,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1797,7 +1860,7 @@
    "listed_price": 2600,
    "floor": 2,
    "floors": 7,
-   "age": 43.5,
+   "age": 43.6,
    "elevator": null,
    "use": "住家用",
    "station": "大橋頭",
@@ -1816,7 +1879,7 @@
     "why": "同路段 7 層樓的門牌 32 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1842,7 +1905,7 @@
    "listed_price": null,
    "floor": 4,
    "floors": 5,
-   "age": 47.7,
+   "age": 47.8,
    "elevator": null,
    "use": "集合住宅",
    "station": "行天宮",
@@ -1861,7 +1924,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1887,7 +1950,7 @@
    "listed_price": null,
    "floor": 4,
    "floors": 5,
-   "age": 43.4,
+   "age": 43.5,
    "elevator": null,
    "use": "集合住宅",
    "station": "中山國中",
@@ -1906,7 +1969,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -1950,14 +2013,16 @@
     "status": "unsure",
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
-   "status": "active",
+   "status": "gone",
    "last_seen": "2026-12-30",
    "prices": [
     [
      "2026-12-28",
      2100
     ]
-   ]
+   ],
+   "gone_on": "2027-01-01",
+   "gone_why": "網站上找不到"
   },
   {
    "id": "hb:WS88942",
@@ -1977,7 +2042,7 @@
    "listed_price": null,
    "floor": 1,
    "floors": 4,
-   "age": 52.6,
+   "age": 52.7,
    "elevator": null,
    "use": "集合住宅",
    "station": null,
@@ -1996,7 +2061,7 @@
     "why": "同路段 4 層樓的門牌 478 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2068,7 +2133,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 7,
-   "age": 44.0,
+   "age": 44.1,
    "elevator": null,
    "use": "集合住宅",
    "station": "中山國小",
@@ -2087,7 +2152,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2113,7 +2178,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 4,
-   "age": 44.3,
+   "age": 44.4,
    "elevator": null,
    "use": "集合住宅",
    "station": null,
@@ -2132,7 +2197,7 @@
     "why": "同路段 4 層樓的門牌 478 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2158,7 +2223,7 @@
    "listed_price": null,
    "floor": 6,
    "floors": 7,
-   "age": 45.9,
+   "age": 46.0,
    "elevator": null,
    "use": "集合住宅",
    "station": "大橋頭",
@@ -2177,7 +2242,7 @@
     "why": "依門牌查"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2203,7 +2268,7 @@
    "listed_price": 2488,
    "floor": 2,
    "floors": 4,
-   "age": 52.3,
+   "age": 52.4,
    "elevator": null,
    "use": "集合住宅",
    "station": "南京三民",
@@ -2228,7 +2293,7 @@
     "why": "同路段 4 層樓的門牌 285 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2254,7 +2319,7 @@
    "listed_price": null,
    "floor": 4,
    "floors": 5,
-   "age": 49.0,
+   "age": 49.1,
    "elevator": null,
    "use": "集合住宅",
    "station": "南京三民",
@@ -2273,7 +2338,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2318,7 +2383,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2344,7 +2409,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 4,
-   "age": 52.6,
+   "age": 52.7,
    "elevator": null,
    "use": "集合住宅",
    "station": "中山國中",
@@ -2363,7 +2428,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2389,7 +2454,7 @@
    "listed_price": null,
    "floor": 4,
    "floors": 5,
-   "age": 47.6,
+   "age": 47.7,
    "elevator": null,
    "use": "集合住宅",
    "station": null,
@@ -2414,7 +2479,7 @@
     "why": "同路段 5 層樓的門牌 94 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2440,7 +2505,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 7,
-   "age": 44.7,
+   "age": 44.8,
    "elevator": true,
    "use": "商業用",
    "station": "中山國小",
@@ -2459,7 +2524,7 @@
     "why": "同路段 7 層樓的門牌 10 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2485,7 +2550,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 4,
-   "age": 53.1,
+   "age": 53.2,
    "elevator": null,
    "use": "集合住宅",
    "station": null,
@@ -2505,8 +2570,18 @@
      "price": 2988
     },
     {
+     "id": "hb:WS94171",
+     "url": "https://www.hbhousing.com.tw/detail/?sn=WS94171",
+     "price": 2988
+    },
+    {
      "id": "hb:YS208248",
      "url": "https://www.hbhousing.com.tw/detail/?sn=YS208248",
+     "price": 2988
+    },
+    {
+     "id": "hb:YS209160",
+     "url": "https://www.hbhousing.com.tw/detail/?sn=YS209160",
      "price": 2988
     },
     {
@@ -2530,7 +2605,7 @@
     "why": "同路段 4 層樓的門牌 478 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2556,7 +2631,7 @@
    "listed_price": null,
    "floor": 4,
    "floors": 5,
-   "age": 43.8,
+   "age": 43.9,
    "elevator": null,
    "use": "集合住宅",
    "station": "中山國中",
@@ -2575,7 +2650,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2601,7 +2676,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 4,
-   "age": 57.3,
+   "age": 57.4,
    "elevator": null,
    "use": "住家用",
    "station": "大橋頭",
@@ -2626,7 +2701,7 @@
     "why": "同路段 4 層樓的門牌 79 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2652,7 +2727,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 4,
-   "age": 54.5,
+   "age": 54.6,
    "elevator": null,
    "use": null,
    "station": "南京三民",
@@ -2671,7 +2746,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2697,7 +2772,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 4,
-   "age": 52.4,
+   "age": 52.5,
    "elevator": null,
    "use": "集合住宅",
    "station": null,
@@ -2722,7 +2797,7 @@
     "why": "同路段 4 層樓的門牌 40 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2748,7 +2823,7 @@
    "listed_price": 2980,
    "floor": 4,
    "floors": 5,
-   "age": 48.6,
+   "age": 48.7,
    "elevator": null,
    "use": "集合住宅",
    "station": "台北小巨蛋",
@@ -2767,7 +2842,7 @@
     "why": "同路段 5 層樓的門牌 104 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2776,6 +2851,57 @@
     [
      "2026-12-30",
      2890
+    ]
+   ]
+  },
+  {
+   "id": "hb:WS93357",
+   "source": "hb",
+   "url": "https://www.hbhousing.com.tw/detail/?sn=WS93357",
+   "name": "輝記華廈，民權東路二段",
+   "district": "中山區",
+   "road": "民權東路二段",
+   "type": "華廈",
+   "layout": "3房2廳2衛",
+   "rooms": 3,
+   "main": 24.28,
+   "aux": 4.75,
+   "common": 5.46,
+   "registered": 34.49,
+   "price": 2580,
+   "listed_price": null,
+   "floor": 2,
+   "floors": 7,
+   "age": 44.9,
+   "elevator": true,
+   "use": "住家用",
+   "station": "行天宮",
+   "meters": 585,
+   "walk_min": 8,
+   "fee": 1000,
+   "leasehold": null,
+   "note": null,
+   "spot": "住",
+   "detail_at": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "baseline": true,
+   "also": [
+    {
+     "id": "hb:ZS185135",
+     "url": "https://www.hbhousing.com.tw/detail/?sn=ZS185135",
+     "price": 2580
+    }
+   ],
+   "area": {
+    "status": "ok",
+    "why": "依地圖位置，周圍 50 公尺都在住宅區"
+   },
+   "status": "active",
+   "last_seen": "2027-01-01",
+   "prices": [
+    [
+     "2027-01-01",
+     2580
     ]
    ]
   },
@@ -2797,7 +2923,7 @@
    "listed_price": 2388,
    "floor": 3,
    "floors": 4,
-   "age": 56.9,
+   "age": 57.0,
    "elevator": null,
    "use": "住家用",
    "station": "行天宮",
@@ -2816,7 +2942,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2842,7 +2968,7 @@
    "listed_price": 3000,
    "floor": 2,
    "floors": 5,
-   "age": 35.6,
+   "age": 35.7,
    "elevator": true,
    "use": "集合住宅",
    "station": "雙連",
@@ -2861,7 +2987,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2887,7 +3013,7 @@
    "listed_price": null,
    "floor": 2,
    "floors": 4,
-   "age": 50.7,
+   "age": 50.8,
    "elevator": null,
    "use": "住家用",
    "station": "大橋頭",
@@ -2906,7 +3032,7 @@
     "why": "依地圖位置，周圍 50 公尺有住宅區也有其他分區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -2997,7 +3123,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -3023,7 +3149,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 4,
-   "age": 53.6,
+   "age": 53.7,
    "elevator": null,
    "use": "住家用",
    "station": "台北小巨蛋",
@@ -3042,7 +3168,7 @@
     "why": "同路段 4 層樓的門牌 99 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -3068,7 +3194,7 @@
    "listed_price": 2820,
    "floor": 3,
    "floors": 7,
-   "age": 43.8,
+   "age": 43.9,
    "elevator": true,
    "use": "住家用",
    "station": null,
@@ -3087,7 +3213,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -3113,7 +3239,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 5,
-   "age": 45.2,
+   "age": 45.3,
    "elevator": null,
    "use": "住家用",
    "station": "中山國中",
@@ -3132,7 +3258,7 @@
     "why": "依地圖位置，周圍 50 公尺都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -3158,7 +3284,7 @@
    "listed_price": null,
    "floor": 3,
    "floors": 5,
-   "age": 46.0,
+   "age": 46.1,
    "elevator": null,
    "use": "集合住宅",
    "station": "圓山",
@@ -3177,7 +3303,7 @@
     "why": "依門牌查"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -3203,7 +3329,7 @@
    "listed_price": 2728,
    "floor": 2,
    "floors": 5,
-   "age": 48.8,
+   "age": 48.9,
    "elevator": null,
    "use": "集合式住宅",
    "station": "松山機場",
@@ -3222,7 +3348,7 @@
     "why": "同路段 5 層樓的門牌 46 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -3248,12 +3374,12 @@
    "listed_price": null,
    "floor": 1,
    "floors": 4,
-   "age": 50.7,
+   "age": 50.8,
    "elevator": null,
    "use": null,
-   "station": "松山",
-   "meters": 480,
-   "walk_min": 6,
+   "station": null,
+   "meters": null,
+   "walk_min": null,
    "fee": null,
    "leasehold": null,
    "note": null,
@@ -3267,7 +3393,7 @@
     "why": "同路段 4 層樓的門牌 478 個都在住宅區"
    },
    "status": "active",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "prices": [
     [
      "2026-12-28",
@@ -3300,46 +3426,14 @@
    "updated": "2026-12-30"
   }
  },
- "updated": "2026-12-31T11:41+08:00",
+ "updated": "2027-01-01T11:48+08:00",
  "excluded": [
-  {
-   "id": "hb:OS226032",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS226032",
-   "name": "春暉新世界，林森北路",
-   "district": "中山區",
-   "price": 1638,
-   "why": "排除路段"
-  },
-  {
-   "id": "hb:OS226117",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS226117",
-   "name": "春暉新世界，林森北路",
-   "district": "中山區",
-   "price": 1988,
-   "why": "排除路段"
-  },
   {
    "id": "hb:OS228211",
    "url": "https://www.hbhousing.com.tw/detail/?sn=OS228211",
    "name": "康寧華廈，林森北路",
    "district": "中山區",
    "price": 1880,
-   "why": "排除路段"
-  },
-  {
-   "id": "hb:OS231451",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS231451",
-   "name": "春暉新世界，路段沒寫",
-   "district": "中山區",
-   "price": 1638,
-   "why": "排除路段"
-  },
-  {
-   "id": "hb:OS231453",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=OS231453",
-   "name": "春暉新世界，路段沒寫",
-   "district": "中山區",
-   "price": 1988,
    "why": "排除路段"
   },
   {
@@ -3375,14 +3469,6 @@
    "why": "排除路段"
   },
   {
-   "id": "hb:WS54202",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS54202",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "price": 1750,
-   "why": "排除路段"
-  },
-  {
    "id": "hb:WS69938",
    "url": "https://www.hbhousing.com.tw/detail/?sn=WS69938",
    "name": "林森北路公寓",
@@ -3404,30 +3490,6 @@
    "name": "錦州街透天",
    "district": "中山區",
    "price": 2980,
-   "why": "排除路段"
-  },
-  {
-   "id": "hb:WS72917",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS72917",
-   "name": "康寧華廈，林森北路",
-   "district": "中山區",
-   "price": 2500,
-   "why": "排除路段"
-  },
-  {
-   "id": "hb:WS78746",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS78746",
-   "name": "林森北路公寓",
-   "district": "中山區",
-   "price": 1850,
-   "why": "排除路段"
-  },
-  {
-   "id": "hb:WS82276",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS82276",
-   "name": "金六條，林森北路",
-   "district": "中山區",
-   "price": 2288,
    "why": "排除路段"
   },
   {
@@ -3455,14 +3517,6 @@
    "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
   },
   {
-   "id": "hb:WS73206",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS73206",
-   "name": "民族東路公寓",
-   "district": "中山區",
-   "price": 1768,
-   "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
-  },
-  {
    "id": "hb:WS85957",
    "url": "https://www.hbhousing.com.tw/detail/?sn=WS85957",
    "name": "華國大樓，農安街",
@@ -3487,35 +3541,11 @@
    "why": "非住宅區（依地圖位置，周圍 50 公尺都不是）"
   },
   {
-   "id": "hb:WS52383",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS52383",
-   "name": "金統一大樓，德惠街",
-   "district": "中山區",
-   "price": 2180,
-   "why": "非住宅區（同路段 11 層樓的門牌 2 個都不是）"
-  },
-  {
-   "id": "hb:WS62617",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS62617",
-   "name": "景隆大樓，民生西路",
-   "district": "大同區",
-   "price": 2380,
-   "why": "非住宅區（同路段 11 層樓的門牌 2 個都不是）"
-  },
-  {
    "id": "hb:WS86002",
    "url": "https://www.hbhousing.com.tw/detail/?sn=WS86002",
    "name": "國賓金大樓，民生東路一段",
    "district": "中山區",
    "price": 2788,
-   "why": "非住宅區（同路段 12 層樓的門牌 15 個都不是）"
-  },
-  {
-   "id": "hb:ZS203598",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=ZS203598",
-   "name": "翠堤大廈，民生東路一段",
-   "district": "中山區",
-   "price": 2780,
    "why": "非住宅區（同路段 12 層樓的門牌 15 個都不是）"
   },
   {
@@ -3525,14 +3555,6 @@
    "district": "松山區",
    "price": 2866,
    "why": "非住宅區（同路段 12 層樓的門牌 2 個都不是）"
-  },
-  {
-   "id": "hb:WS42074",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS42074",
-   "name": "大華金華大廈，南京東路五段",
-   "district": "松山區",
-   "price": 2980,
-   "why": "非住宅區（同路段 12 層樓的門牌 28 個都不是）"
   },
   {
    "id": "hb:WS93744",
@@ -3573,14 +3595,6 @@
    "district": "松山區",
    "price": 2988,
    "why": "非住宅區（同路段 15 層樓的門牌 5 個都不是）"
-  },
-  {
-   "id": "hb:WS79379",
-   "url": "https://www.hbhousing.com.tw/detail/?sn=WS79379",
-   "name": "國賓藝術，中山北路二段",
-   "district": "中山區",
-   "price": 2968,
-   "why": "非住宅區（同路段 16 層樓的門牌 4 個都不是）"
   },
   {
    "id": "hb:WS91362",

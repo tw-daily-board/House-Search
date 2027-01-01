@@ -1,7 +1,7 @@
 {
 "details": {
 "hb:CS187115": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -31,7 +31,7 @@
 "walk_min": null
 },
 "hb:CS187693": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -60,38 +60,8 @@
 "use": "住家用",
 "walk_min": null
 },
-"hb:CS187825": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 5,
-"floors": 12,
-"id": "hb:CS187825",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 20.58,
-"meters": null,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1980,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=CS187825",
-"use": "住家用",
-"walk_min": null
-},
 "hb:OS225375": {
-"age": 50.1,
+"age": 50.2,
 "aux": 2.61,
 "common": null,
 "detail_at": "2026-12-28",
@@ -120,68 +90,8 @@
 "use": "集合住宅",
 "walk_min": null
 },
-"hb:OS226032": {
-"age": 42.3,
-"aux": null,
-"common": 7.07,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2186,
-"floor": 5,
-"floors": 13,
-"id": "hb:OS226032",
-"layout": "3房1廳1衛",
-"leasehold": null,
-"listed_price": 1776,
-"main": 20.26,
-"meters": 331,
-"name": "春暉新世界，林森北路",
-"note": null,
-"price": 1638,
-"registered": 27.33,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=OS226032",
-"use": "商業用",
-"walk_min": 5
-},
-"hb:OS226117": {
-"age": 42.3,
-"aux": null,
-"common": 8.85,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2742,
-"floor": 5,
-"floors": 13,
-"id": "hb:OS226117",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 2228,
-"main": 25.43,
-"meters": 331,
-"name": "春暉新世界，林森北路",
-"note": null,
-"price": 1988,
-"registered": 34.27,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=OS226117",
-"use": "商業用",
-"walk_min": 5
-},
 "hb:OS228211": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -211,7 +121,7 @@
 "walk_min": 7
 },
 "hb:OS228227": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -240,68 +150,8 @@
 "use": "住家用",
 "walk_min": 3
 },
-"hb:OS231451": {
-"age": 42.3,
-"aux": 7.07,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 5,
-"floors": 13,
-"id": "hb:OS231451",
-"layout": "3房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 20.26,
-"meters": 731,
-"name": "春暉新世界，路段沒寫",
-"note": null,
-"price": 1638,
-"registered": 27.33,
-"road": null,
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=OS231451",
-"use": "商業用",
-"walk_min": 10
-},
-"hb:OS231453": {
-"age": 42.3,
-"aux": null,
-"common": 8.85,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 5,
-"floors": 13,
-"id": "hb:OS231453",
-"layout": "3房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 25.43,
-"meters": 731,
-"name": "春暉新世界，路段沒寫",
-"note": null,
-"price": 1988,
-"registered": 34.28,
-"road": null,
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=OS231453",
-"use": "商業用",
-"walk_min": 10
-},
 "hb:OS232171": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -331,7 +181,7 @@
 "walk_min": 8
 },
 "hb:OS233310": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -361,7 +211,7 @@
 "walk_min": 3
 },
 "hb:OS239493": {
-"age": 52.3,
+"age": 52.4,
 "aux": 0.86,
 "common": null,
 "detail_at": "2026-12-28",
@@ -391,7 +241,7 @@
 "walk_min": 7
 },
 "hb:QS25400": {
-"age": 47.0,
+"age": 47.1,
 "aux": 2.78,
 "common": null,
 "detail_at": "2026-12-28",
@@ -421,7 +271,7 @@
 "walk_min": 9
 },
 "hb:QS44309": {
-"age": 48.3,
+"age": 48.4,
 "aux": 3.92,
 "common": null,
 "detail_at": "2026-12-28",
@@ -450,38 +300,8 @@
 "use": "住家用",
 "walk_min": null
 },
-"hb:QS48091": {
-"age": null,
-"aux": 1.23,
-"common": 8.54,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": 2972,
-"floor": 4,
-"floors": 16,
-"id": "hb:QS48091",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 15.0,
-"meters": 696,
-"name": "當代1號院，重慶北路三段",
-"note": null,
-"price": 2758,
-"registered": 24.77,
-"road": "重慶北路三段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "圓山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=QS48091",
-"use": null,
-"walk_min": 9
-},
 "hb:QS49404": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -511,7 +331,7 @@
 "walk_min": null
 },
 "hb:QS49814": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -541,7 +361,7 @@
 "walk_min": 3
 },
 "hb:QS49885": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -570,38 +390,8 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:QS50959": {
-"age": 44.8,
-"aux": 4.75,
-"common": 5.46,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 750,
-"floor": 2,
-"floors": 7,
-"id": "hb:QS50959",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": 2899,
-"main": 24.28,
-"meters": 585,
-"name": "輝記華廈，民權東路二段",
-"note": null,
-"price": 2580,
-"registered": 34.49,
-"road": "民權東路二段",
-"rooms": 3,
-"source": "hb",
-"spot": "住",
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=QS50959",
-"use": "住家用",
-"walk_min": 8
-},
 "hb:QS51407": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -631,7 +421,7 @@
 "walk_min": 7
 },
 "hb:QS52058": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -660,68 +450,8 @@
 "use": "集合住宅",
 "walk_min": null
 },
-"hb:QS52593": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2346,
-"floor": 5,
-"floors": 12,
-"id": "hb:QS52593",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 20.58,
-"meters": null,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=QS52593",
-"use": "集合住宅",
-"walk_min": null
-},
-"hb:QS53420": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2346,
-"floor": 5,
-"floors": 12,
-"id": "hb:QS53420",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 20.58,
-"meters": 626,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=QS53420",
-"use": "集合住宅",
-"walk_min": 8
-},
 "hb:QS54540": {
-"age": 45.9,
+"age": 46.0,
 "aux": 3.18,
 "common": 3.12,
 "detail_at": "2026-12-28",
@@ -751,7 +481,7 @@
 "walk_min": 6
 },
 "hb:QS54863": {
-"age": 52.6,
+"age": 52.7,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -781,7 +511,7 @@
 "walk_min": null
 },
 "hb:TS141098": {
-"age": 47.7,
+"age": 47.8,
 "aux": 3.88,
 "common": 1.24,
 "detail_at": "2026-12-28",
@@ -811,7 +541,7 @@
 "walk_min": 5
 },
 "hb:TS145442": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -841,7 +571,7 @@
 "walk_min": 12
 },
 "hb:TS146604": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -871,7 +601,7 @@
 "walk_min": 3
 },
 "hb:TS147076": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -900,38 +630,8 @@
 "use": "住家用",
 "walk_min": null
 },
-"hb:TS149219": {
-"age": 50.1,
-"aux": 2.61,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 4,
-"id": "hb:TS149219",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 17.82,
-"meters": 778,
-"name": "民族東路公寓",
-"note": null,
-"price": 1498,
-"registered": 20.43,
-"road": "民族東路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國中",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=TS149219",
-"use": "住家用",
-"walk_min": 10
-},
 "hb:WS15379": {
-"age": 53.7,
+"age": 53.8,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -961,7 +661,7 @@
 "walk_min": null
 },
 "hb:WS30568": {
-"age": 41.3,
+"age": 41.4,
 "aux": 2.12,
 "common": 8.34,
 "detail_at": "2026-12-28",
@@ -991,7 +691,7 @@
 "walk_min": 5
 },
 "hb:WS33760": {
-"age": 56.0,
+"age": 56.1,
 "aux": 4.16,
 "common": null,
 "detail_at": "2026-12-28",
@@ -1019,36 +719,6 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS33760",
 "use": "住家用",
 "walk_min": 8
-},
-"hb:WS42074": {
-"age": 44.6,
-"aux": 0.71,
-"common": 7.77,
-"detail_at": "2026-12-28",
-"district": "松山區",
-"elevator": null,
-"fee": 2720,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS42074",
-"layout": "5房5衛",
-"leasehold": null,
-"listed_price": 3280,
-"main": 25.77,
-"meters": 357,
-"name": "大華金華大廈，南京東路五段",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 2980,
-"registered": 34.26,
-"road": "南京東路五段",
-"rooms": 5,
-"source": "hb",
-"spot": null,
-"station": "南京三民",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS42074",
-"use": "商業用",
-"walk_min": 5
 },
 "hb:WS43264": {
 "age": 42.3,
@@ -1080,68 +750,8 @@
 "use": "商場.餐廳.辦公室.遊藝場",
 "walk_min": null
 },
-"hb:WS44146": {
-"age": null,
-"aux": 1.23,
-"common": 8.54,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": 2972,
-"floor": 4,
-"floors": 16,
-"id": "hb:WS44146",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": 2758,
-"main": 15.0,
-"meters": 1083,
-"name": "當代1號院，重慶北路三段",
-"note": null,
-"price": 2598,
-"registered": 24.77,
-"road": "重慶北路三段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "圓山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS44146",
-"use": "住家用",
-"walk_min": 14
-},
-"hb:WS44303": {
-"age": 29.1,
-"aux": 1.81,
-"common": 7.62,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2133,
-"floor": 11,
-"floors": 12,
-"id": "hb:WS44303",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": 2098,
-"main": 11.89,
-"meters": 664,
-"name": "中山吉軒，新生北路二段",
-"note": null,
-"price": 2000,
-"registered": 21.33,
-"road": "新生北路二段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS44303",
-"use": "集合住宅",
-"walk_min": 9
-},
 "hb:WS45031": {
-"age": 44.5,
+"age": 44.6,
 "aux": 3.17,
 "common": null,
 "detail_at": "2026-12-28",
@@ -1170,68 +780,8 @@
 "use": "集合住宅",
 "walk_min": 5
 },
-"hb:WS46662": {
-"age": 29.1,
-"aux": 1.81,
-"common": 7.62,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2133,
-"floor": 11,
-"floors": 12,
-"id": "hb:WS46662",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 2098,
-"main": 11.89,
-"meters": 670,
-"name": "中山吉軒，新生北路二段",
-"note": null,
-"price": 2000,
-"registered": 21.33,
-"road": "新生北路二段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS46662",
-"use": "集合住宅",
-"walk_min": 9
-},
-"hb:WS47237": {
-"age": 52.6,
-"aux": null,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "松山區",
-"elevator": null,
-"fee": null,
-"floor": 1,
-"floors": 4,
-"id": "hb:WS47237",
-"layout": "5房2廳2衛",
-"leasehold": null,
-"listed_price": 3300,
-"main": 29.56,
-"meters": null,
-"name": "新東街公寓",
-"note": null,
-"price": 2880,
-"registered": 29.56,
-"road": "新東街",
-"rooms": 5,
-"source": "hb",
-"spot": "住",
-"station": null,
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS47237",
-"use": "集合住宅",
-"walk_min": null
-},
 "hb:WS47873": {
-"age": 46.1,
+"age": 46.2,
 "aux": 8.6,
 "common": null,
 "detail_at": "2026-12-28",
@@ -1320,188 +870,8 @@
 "use": null,
 "walk_min": 9
 },
-"hb:WS52383": {
-"age": 44.8,
-"aux": 1.63,
-"common": 4.58,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1550,
-"floor": 4,
-"floors": 11,
-"id": "hb:WS52383",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 2480,
-"main": 21.5,
-"meters": 440,
-"name": "金統一大樓，德惠街",
-"note": null,
-"price": 2180,
-"registered": 27.71,
-"road": "德惠街",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS52383",
-"use": "辦公室",
-"walk_min": 6
-},
-"hb:WS54174": {
-"age": 52.3,
-"aux": null,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 4,
-"id": "hb:WS54174",
-"layout": "3房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 26.54,
-"meters": 387,
-"name": "吉林路公寓",
-"note": null,
-"price": 2335,
-"registered": 26.54,
-"road": "吉林路",
-"rooms": 3,
-"source": "hb",
-"spot": "住",
-"station": "中山國小",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS54174",
-"use": null,
-"walk_min": 5
-},
-"hb:WS54178": {
-"age": 52.3,
-"aux": null,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 3,
-"floors": 4,
-"id": "hb:WS54178",
-"layout": "5房1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 26.54,
-"meters": 387,
-"name": "吉林路公寓",
-"note": null,
-"price": 2255,
-"registered": 26.54,
-"road": "吉林路",
-"rooms": 5,
-"source": "hb",
-"spot": "住",
-"station": "中山國小",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS54178",
-"use": null,
-"walk_min": 5
-},
-"hb:WS54202": {
-"age": 61.1,
-"aux": null,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 3,
-"floors": 4,
-"id": "hb:WS54202",
-"layout": "4房4衛",
-"leasehold": null,
-"listed_price": 1950,
-"main": 21.54,
-"meters": null,
-"name": "林森北路公寓",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 1750,
-"registered": 21.54,
-"road": "林森北路",
-"rooms": 4,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS54202",
-"use": null,
-"walk_min": null
-},
-"hb:WS55207": {
-"age": 29.1,
-"aux": 1.81,
-"common": 7.62,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2133,
-"floor": 11,
-"floors": 12,
-"id": "hb:WS55207",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 11.89,
-"meters": 670,
-"name": "中山吉軒，新生北路二段",
-"note": null,
-"price": 2000,
-"registered": 21.33,
-"road": "新生北路二段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS55207",
-"use": "集合住宅",
-"walk_min": 9
-},
-"hb:WS55417": {
-"age": 46.3,
-"aux": 1.1,
-"common": 4.09,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1270,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS55417",
-"layout": "3房3廳3衛",
-"leasehold": null,
-"listed_price": null,
-"main": 16.18,
-"meters": 374,
-"name": "金山惠安大樓，民生東路一段",
-"note": null,
-"price": 1788,
-"registered": 21.37,
-"road": "民生東路一段",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS55417",
-"use": "辦公室",
-"walk_min": 5
-},
 "hb:WS58798": {
-"age": 57.3,
+"age": 57.4,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -1531,7 +901,7 @@
 "walk_min": 3
 },
 "hb:WS59211": {
-"age": 44.0,
+"age": 44.1,
 "aux": null,
 "common": 5.16,
 "detail_at": "2026-12-28",
@@ -1561,7 +931,7 @@
 "walk_min": 6
 },
 "hb:WS60117": {
-"age": 51.5,
+"age": 51.6,
 "aux": 2.32,
 "common": null,
 "detail_at": "2026-12-28",
@@ -1589,96 +959,6 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS60117",
 "use": "集合住宅",
 "walk_min": null
-},
-"hb:WS62617": {
-"age": 49.5,
-"aux": 6.35,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": true,
-"fee": 2660,
-"floor": 4,
-"floors": 11,
-"id": "hb:WS62617",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": 2550,
-"main": 27.2,
-"meters": 866,
-"name": "景隆大樓，民生西路",
-"note": null,
-"price": 2380,
-"registered": 33.55,
-"road": "民生西路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "北門",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS62617",
-"use": "住家用",
-"walk_min": 11
-},
-"hb:WS63076": {
-"age": null,
-"aux": 1.23,
-"common": 8.54,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": 2972,
-"floor": 4,
-"floors": 16,
-"id": "hb:WS63076",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 15.0,
-"meters": 470,
-"name": "當代1號院，文昌段二小段",
-"note": null,
-"price": 2758,
-"registered": 24.77,
-"road": "文昌段二小段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "大橋頭",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS63076",
-"use": "集合住宅",
-"walk_min": 6
-},
-"hb:WS63182": {
-"age": 44.8,
-"aux": 4.75,
-"common": 5.46,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 9000,
-"floor": 2,
-"floors": 7,
-"id": "hb:WS63182",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": 2899,
-"main": 24.28,
-"meters": 585,
-"name": "輝記華廈，民權東路二段",
-"note": null,
-"price": 2580,
-"registered": 34.49,
-"road": "民權東路二段",
-"rooms": 3,
-"source": "hb",
-"spot": "住",
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS63182",
-"use": "住家用",
-"walk_min": 8
 },
 "hb:WS63270": {
 "age": 34.8,
@@ -1711,7 +991,7 @@
 "walk_min": 5
 },
 "hb:WS63406": {
-"age": 57.7,
+"age": 57.8,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -1740,68 +1020,8 @@
 "use": "集合住宅",
 "walk_min": 4
 },
-"hb:WS64216": {
-"age": 44.6,
-"aux": 2.16,
-"common": 8.8,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1800,
-"floor": 8,
-"floors": 12,
-"id": "hb:WS64216",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 14.72,
-"meters": 353,
-"name": "和益金銀大樓，林森北路",
-"note": null,
-"price": 1680,
-"registered": 25.68,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS64216",
-"use": "住家用",
-"walk_min": 5
-},
-"hb:WS64347": {
-"age": 30.4,
-"aux": 0.64,
-"common": 7.38,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1218,
-"floor": 3,
-"floors": 6,
-"id": "hb:WS64347",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 12.26,
-"meters": 987,
-"name": "松江金棧，松江路",
-"note": null,
-"price": 1788,
-"registered": 20.29,
-"road": "松江路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS64347",
-"use": "集合住宅",
-"walk_min": 13
-},
 "hb:WS64829": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -1831,7 +1051,7 @@
 "walk_min": 13
 },
 "hb:WS65099": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -1891,7 +1111,7 @@
 "walk_min": 9
 },
 "hb:WS65758": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -1920,68 +1140,8 @@
 "use": "住家用",
 "walk_min": 13
 },
-"hb:WS65765": {
-"age": 43.3,
-"aux": 4.2,
-"common": 4.51,
-"detail_at": "2026-12-28",
-"district": "松山區",
-"elevator": true,
-"fee": 3071,
-"floor": 4,
-"floors": 7,
-"id": "hb:WS65765",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": 2980,
-"main": 22.33,
-"meters": 494,
-"name": "新力華廈，民族東路",
-"note": null,
-"price": 2650,
-"registered": 31.04,
-"road": "民族東路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國中",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS65765",
-"use": "集合住宅",
-"walk_min": 7
-},
-"hb:WS65769": {
-"age": 44.6,
-"aux": 2.16,
-"common": 8.8,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 1800,
-"floor": 8,
-"floors": 12,
-"id": "hb:WS65769",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 14.72,
-"meters": 353,
-"name": "和益金銀大樓，林森北路",
-"note": null,
-"price": 1588,
-"registered": 25.68,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS65769",
-"use": "集合住宅",
-"walk_min": 5
-},
 "hb:WS65917": {
-"age": 57.3,
+"age": 57.4,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2010,38 +1170,8 @@
 "use": "集合住宅",
 "walk_min": 3
 },
-"hb:WS65945": {
-"age": 44.6,
-"aux": 2.16,
-"common": 8.8,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 1800,
-"floor": 8,
-"floors": 12,
-"id": "hb:WS65945",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 14.72,
-"meters": 353,
-"name": "和益金銀大樓，林森北路",
-"note": null,
-"price": 1588,
-"registered": 25.68,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS65945",
-"use": "集合住宅",
-"walk_min": 5
-},
 "hb:WS65960": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -2070,38 +1200,8 @@
 "use": "集合住宅",
 "walk_min": 13
 },
-"hb:WS66214": {
-"age": 30.4,
-"aux": 0.64,
-"common": 7.38,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1218,
-"floor": 3,
-"floors": 6,
-"id": "hb:WS66214",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 12.26,
-"meters": 987,
-"name": "松江金棧，松江路",
-"note": null,
-"price": 1788,
-"registered": 20.29,
-"road": "松江路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS66214",
-"use": "集合住宅",
-"walk_min": 13
-},
 "hb:WS66566": {
-"age": 67.5,
+"age": 67.6,
 "aux": 1.54,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2131,7 +1231,7 @@
 "walk_min": 4
 },
 "hb:WS66595": {
-"age": 67.5,
+"age": 67.6,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2159,36 +1259,6 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS66595",
 "use": null,
 "walk_min": 3
-},
-"hb:WS68257": {
-"age": 30.4,
-"aux": 0.64,
-"common": 7.38,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1218,
-"floor": 3,
-"floors": 6,
-"id": "hb:WS68257",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 12.26,
-"meters": 987,
-"name": "松江金棧，松江路",
-"note": null,
-"price": 1788,
-"registered": 20.29,
-"road": "松江路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS68257",
-"use": "集合住宅",
-"walk_min": 13
 },
 "hb:WS68451": {
 "age": 36.8,
@@ -2220,38 +1290,8 @@
 "use": "商業用",
 "walk_min": 5
 },
-"hb:WS68465": {
-"age": 40.8,
-"aux": 2.0,
-"common": 7.42,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 500,
-"floor": 2,
-"floors": 13,
-"id": "hb:WS68465",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 21.79,
-"meters": 464,
-"name": "興安華城北區/興安國宅北區，民生東路三段",
-"note": "車位：其他, 坡道平面，問清楚是否含在總價",
-"price": 2988,
-"registered": 31.21,
-"road": "民生東路三段",
-"rooms": 2,
-"source": "hb",
-"spot": "住",
-"station": "南京復興",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS68465",
-"use": "住宅",
-"walk_min": 6
-},
 "hb:WS68613": {
-"age": 40.5,
+"age": 40.6,
 "aux": 2.6,
 "common": 3.95,
 "detail_at": "2026-12-28",
@@ -2263,12 +1303,12 @@
 "id": "hb:WS68613",
 "layout": "6房3衛",
 "leasehold": null,
-"listed_price": null,
+"listed_price": 2988,
 "main": 28.34,
 "meters": 416,
 "name": "四海福邸，八德路二段",
 "note": null,
-"price": 2988,
+"price": 2888,
 "registered": 34.89,
 "road": "八德路二段",
 "rooms": 6,
@@ -2281,7 +1321,7 @@
 "walk_min": 6
 },
 "hb:WS68630": {
-"age": 40.5,
+"age": 40.6,
 "aux": 2.6,
 "common": 3.95,
 "detail_at": "2026-12-28",
@@ -2311,7 +1351,7 @@
 "walk_min": 10
 },
 "hb:WS68722": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2341,7 +1381,7 @@
 "walk_min": null
 },
 "hb:WS68740": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2371,7 +1411,7 @@
 "walk_min": null
 },
 "hb:WS68779": {
-"age": 41.4,
+"age": 41.5,
 "aux": 3.42,
 "common": 1.62,
 "detail_at": "2026-12-28",
@@ -2400,158 +1440,8 @@
 "use": "集合住宅",
 "walk_min": null
 },
-"hb:WS68782": {
-"age": 44.2,
-"aux": 3.84,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 5,
-"id": "hb:WS68782",
-"layout": "4房1廳4衛",
-"leasehold": null,
-"listed_price": 1790,
-"main": 30.63,
-"meters": null,
-"name": "敦煌路公寓",
-"note": null,
-"price": 1690,
-"registered": 34.47,
-"road": "敦煌路",
-"rooms": 4,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS68782",
-"use": null,
-"walk_min": null
-},
-"hb:WS68970": {
-"age": 39.0,
-"aux": 1.5,
-"common": 4.74,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 850,
-"floor": 6,
-"floors": 7,
-"id": "hb:WS68970",
-"layout": "2房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 16.04,
-"meters": 705,
-"name": "梅園，長安東路一段",
-"note": null,
-"price": 2222,
-"registered": 22.27,
-"road": "長安東路一段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS68970",
-"use": "住家用",
-"walk_min": 9
-},
-"hb:WS69054": {
-"age": 44.2,
-"aux": 3.84,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 5,
-"id": "hb:WS69054",
-"layout": "4房4衛",
-"leasehold": null,
-"listed_price": 1790,
-"main": 30.63,
-"meters": 1195,
-"name": "敦煌路公寓",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 1635,
-"registered": 34.47,
-"road": "敦煌路",
-"rooms": 4,
-"source": "hb",
-"spot": null,
-"station": "圓山",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS69054",
-"use": "集合住宅",
-"walk_min": 15
-},
-"hb:WS69115": {
-"age": 46.3,
-"aux": 1.32,
-"common": 4.61,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1253,
-"floor": 8,
-"floors": 12,
-"id": "hb:WS69115",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 1750,
-"main": 14.96,
-"meters": 374,
-"name": "金山惠安大樓，民生東路一段",
-"note": null,
-"price": 1598,
-"registered": 20.89,
-"road": "民生東路一段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS69115",
-"use": "集合住宅",
-"walk_min": 5
-},
-"hb:WS69238": {
-"age": 44.2,
-"aux": 3.84,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 5,
-"id": "hb:WS69238",
-"layout": "4房4衛",
-"leasehold": null,
-"listed_price": 1790,
-"main": 30.63,
-"meters": 1195,
-"name": "敦煌路公寓",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 1635,
-"registered": 34.47,
-"road": "敦煌路",
-"rooms": 4,
-"source": "hb",
-"spot": null,
-"station": "圓山",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS69238",
-"use": "集合住宅",
-"walk_min": 15
-},
 "hb:WS69316": {
-"age": 50.1,
+"age": 50.2,
 "aux": 2.61,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2580,38 +1470,8 @@
 "use": "集合住宅",
 "walk_min": 10
 },
-"hb:WS69541": {
-"age": 44.2,
-"aux": 3.84,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 5,
-"id": "hb:WS69541",
-"layout": "4房4衛",
-"leasehold": null,
-"listed_price": 1790,
-"main": 30.63,
-"meters": 1195,
-"name": "敦煌路公寓",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 1610,
-"registered": 34.47,
-"road": "敦煌路",
-"rooms": 4,
-"source": "hb",
-"spot": null,
-"station": "圓山",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS69541",
-"use": "住家用",
-"walk_min": 15
-},
 "hb:WS69576": {
-"age": 41.1,
+"age": 41.2,
 "aux": 4.88,
 "common": 7.44,
 "detail_at": "2026-12-28",
@@ -2640,38 +1500,8 @@
 "use": "住家用",
 "walk_min": 5
 },
-"hb:WS69610": {
-"age": 50.1,
-"aux": 2.61,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 4,
-"id": "hb:WS69610",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 17.82,
-"meters": 778,
-"name": "民族東路公寓",
-"note": null,
-"price": 1498,
-"registered": 20.44,
-"road": "民族東路",
-"rooms": 2,
-"source": "hb",
-"spot": "住",
-"station": "中山國中",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS69610",
-"use": "住家用",
-"walk_min": 10
-},
 "hb:WS69921": {
-"age": 45.7,
+"age": 45.8,
 "aux": 1.33,
 "common": 3.97,
 "detail_at": "2026-12-28",
@@ -2701,7 +1531,7 @@
 "walk_min": 7
 },
 "hb:WS69938": {
-"age": 62.3,
+"age": 62.4,
 "aux": 1.6,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2761,7 +1591,7 @@
 "walk_min": 5
 },
 "hb:WS70232": {
-"age": 41.6,
+"age": 41.7,
 "aux": null,
 "common": 8.51,
 "detail_at": "2026-12-28",
@@ -2791,7 +1621,7 @@
 "walk_min": 6
 },
 "hb:WS70526": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -2821,7 +1651,7 @@
 "walk_min": 13
 },
 "hb:WS70797": {
-"age": 62.1,
+"age": 62.2,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2881,7 +1711,7 @@
 "walk_min": 9
 },
 "hb:WS71350": {
-"age": 41.4,
+"age": 41.5,
 "aux": 3.42,
 "common": 1.62,
 "detail_at": "2026-12-28",
@@ -2911,7 +1741,7 @@
 "walk_min": 11
 },
 "hb:WS71397": {
-"age": 49.1,
+"age": 49.2,
 "aux": 2.59,
 "common": null,
 "detail_at": "2026-12-28",
@@ -2941,7 +1771,7 @@
 "walk_min": 5
 },
 "hb:WS71763": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -2970,98 +1800,8 @@
 "use": "住家用",
 "walk_min": 3
 },
-"hb:WS72729": {
-"age": 42.3,
-"aux": null,
-"common": 7.07,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2800,
-"floor": 5,
-"floors": 13,
-"id": "hb:WS72729",
-"layout": "3房1廳1衛",
-"leasehold": null,
-"listed_price": 1776,
-"main": 20.26,
-"meters": 331,
-"name": "春暉新世界，林森北路",
-"note": null,
-"price": 1638,
-"registered": 27.33,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS72729",
-"use": null,
-"walk_min": 5
-},
-"hb:WS72733": {
-"age": 42.3,
-"aux": null,
-"common": 8.85,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2800,
-"floor": 5,
-"floors": 13,
-"id": "hb:WS72733",
-"layout": "3房1廳1衛",
-"leasehold": null,
-"listed_price": 2228,
-"main": 25.43,
-"meters": 331,
-"name": "春暉新世界，林森北路",
-"note": null,
-"price": 1988,
-"registered": 34.28,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS72733",
-"use": null,
-"walk_min": 5
-},
-"hb:WS72917": {
-"age": 49.9,
-"aux": 2.61,
-"common": 4.9,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 3582,
-"floor": 4,
-"floors": 12,
-"id": "hb:WS72917",
-"layout": "5房5衛",
-"leasehold": null,
-"listed_price": null,
-"main": 28.3,
-"meters": 545,
-"name": "康寧華廈，林森北路",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 2500,
-"registered": 35.82,
-"road": "林森北路",
-"rooms": 5,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS72917",
-"use": "集合住宅",
-"walk_min": 7
-},
 "hb:WS72925": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -3090,38 +1830,8 @@
 "use": "住家用",
 "walk_min": 3
 },
-"hb:WS72986": {
-"age": 57.3,
-"aux": null,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 1,
-"floors": 4,
-"id": "hb:WS72986",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 24.15,
-"meters": 166,
-"name": "吉林路公寓",
-"note": null,
-"price": 2658,
-"registered": 24.15,
-"road": "吉林路",
-"rooms": 2,
-"source": "hb",
-"spot": "住",
-"station": "行天宮",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS72986",
-"use": "住家用",
-"walk_min": 3
-},
 "hb:WS73045": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -3150,38 +1860,8 @@
 "use": "住家用",
 "walk_min": 15
 },
-"hb:WS73206": {
-"age": 48.3,
-"aux": 3.89,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 4,
-"floors": 5,
-"id": "hb:WS73206",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": 1800,
-"main": 26.26,
-"meters": null,
-"name": "民族東路公寓",
-"note": null,
-"price": 1768,
-"registered": 30.14,
-"road": "民族東路",
-"rooms": 3,
-"source": "hb",
-"spot": "非",
-"station": null,
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS73206",
-"use": "住家用",
-"walk_min": null
-},
 "hb:WS73262": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -3209,36 +1889,6 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS73262",
 "use": "住家用",
 "walk_min": null
-},
-"hb:WS73329": {
-"age": 57.3,
-"aux": null,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 1,
-"floors": 4,
-"id": "hb:WS73329",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 3220,
-"main": 21.46,
-"meters": 475,
-"name": "新生北路二段公寓",
-"note": null,
-"price": 2888,
-"registered": 21.46,
-"road": "新生北路二段",
-"rooms": 2,
-"source": "hb",
-"spot": "混",
-"station": "松江南京",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS73329",
-"use": "集合住宅",
-"walk_min": 6
 },
 "hb:WS73345": {
 "age": null,
@@ -3270,36 +1920,6 @@
 "use": "住家用",
 "walk_min": null
 },
-"hb:WS73511": {
-"age": 40.8,
-"aux": 2.0,
-"common": 7.42,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 500,
-"floor": 2,
-"floors": 13,
-"id": "hb:WS73511",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 21.79,
-"meters": 464,
-"name": "興安華城北區/興安國宅北區，民生東路三段",
-"note": "車位：其他, 坡道平面，問清楚是否含在總價",
-"price": 2988,
-"registered": 31.21,
-"road": "民生東路三段",
-"rooms": 2,
-"source": "hb",
-"spot": "住",
-"station": "南京復興",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS73511",
-"use": "住宅",
-"walk_min": 6
-},
 "hb:WS73610": {
 "age": 40.8,
 "aux": 2.0,
@@ -3330,38 +1950,8 @@
 "use": "住宅",
 "walk_min": 6
 },
-"hb:WS73945": {
-"age": 47.2,
-"aux": 3.34,
-"common": 4.16,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 1650,
-"floor": 2,
-"floors": 12,
-"id": "hb:WS73945",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 15.75,
-"meters": 200,
-"name": "京華大廈(民權東路)，民權東路二段",
-"note": null,
-"price": 2188,
-"registered": 23.25,
-"road": "民權東路二段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS73945",
-"use": "住家用",
-"walk_min": 3
-},
 "hb:WS73963": {
-"age": 48.3,
+"age": 48.4,
 "aux": 3.52,
 "common": 6.08,
 "detail_at": "2026-12-28",
@@ -3421,7 +2011,7 @@
 "walk_min": 7
 },
 "hb:WS74185": {
-"age": 44.6,
+"age": 44.7,
 "aux": 2.16,
 "common": 8.8,
 "detail_at": "2026-12-28",
@@ -3451,7 +2041,7 @@
 "walk_min": 5
 },
 "hb:WS74251": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -3481,7 +2071,7 @@
 "walk_min": 15
 },
 "hb:WS74283": {
-"age": 11.2,
+"age": 11.3,
 "aux": 2.77,
 "common": 10.77,
 "detail_at": "2026-12-28",
@@ -3511,7 +2101,7 @@
 "walk_min": 10
 },
 "hb:WS74831": {
-"age": 23.3,
+"age": 23.4,
 "aux": 1.57,
 "common": 9.97,
 "detail_at": "2026-12-28",
@@ -3541,7 +2131,7 @@
 "walk_min": 10
 },
 "hb:WS75199": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -3570,68 +2160,8 @@
 "use": "集合住宅",
 "walk_min": null
 },
-"hb:WS75217": {
-"age": 41.2,
-"aux": 3.41,
-"common": 4.99,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2500,
-"floor": 2,
-"floors": 7,
-"id": "hb:WS75217",
-"layout": "5房5衛",
-"leasehold": null,
-"listed_price": null,
-"main": 24.09,
-"meters": null,
-"name": "金六條，林森北路",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 2599,
-"registered": 32.48,
-"road": "林森北路",
-"rooms": 5,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS75217",
-"use": "集合住宅",
-"walk_min": null
-},
-"hb:WS76477": {
-"age": 30.2,
-"aux": 5.62,
-"common": 13.58,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": 3235,
-"floor": 3,
-"floors": 14,
-"id": "hb:WS76477",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 12.74,
-"meters": 590,
-"name": "大福將綜合大樓，寧夏路",
-"note": "車位：私有, 坡道平面，問清楚是否含在總價",
-"price": 2780,
-"registered": 46.54,
-"road": "寧夏路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS76477",
-"use": "一般事務所",
-"walk_min": 8
-},
 "hb:WS76613": {
-"age": 19.1,
+"age": 19.2,
 "aux": 1.6,
 "common": 10.7,
 "detail_at": "2026-12-28",
@@ -3661,7 +2191,7 @@
 "walk_min": 7
 },
 "hb:WS77271": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -3691,7 +2221,7 @@
 "walk_min": 3
 },
 "hb:WS77368": {
-"age": 36.8,
+"age": 36.9,
 "aux": 2.31,
 "common": 2.69,
 "detail_at": "2026-12-28",
@@ -3721,7 +2251,7 @@
 "walk_min": 6
 },
 "hb:WS77505": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -3750,38 +2280,8 @@
 "use": "住家用",
 "walk_min": 3
 },
-"hb:WS77658": {
-"age": 30.2,
-"aux": 3.36,
-"common": 13.49,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": 3221,
-"floor": 3,
-"floors": 14,
-"id": "hb:WS77658",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": 2980,
-"main": 14.88,
-"meters": 590,
-"name": "大福將綜合大樓，寧夏路",
-"note": "車位：私有, 坡道平面，問清楚是否含在總價",
-"price": 2498,
-"registered": 39.03,
-"road": "寧夏路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS77658",
-"use": "一般事務所",
-"walk_min": 8
-},
 "hb:WS77714": {
-"age": 54.5,
+"age": 54.6,
 "aux": 1.92,
 "common": null,
 "detail_at": "2026-12-28",
@@ -3811,7 +2311,7 @@
 "walk_min": null
 },
 "hb:WS77729": {
-"age": 45.2,
+"age": 45.3,
 "aux": 3.72,
 "common": null,
 "detail_at": "2026-12-28",
@@ -3841,7 +2341,7 @@
 "walk_min": 6
 },
 "hb:WS77813": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -3871,7 +2371,7 @@
 "walk_min": 3
 },
 "hb:WS78119": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -3901,7 +2401,7 @@
 "walk_min": 3
 },
 "hb:WS78205": {
-"age": 58.2,
+"age": 58.3,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -3931,7 +2431,7 @@
 "walk_min": 2
 },
 "hb:WS78463": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -3961,7 +2461,7 @@
 "walk_min": 10
 },
 "hb:WS78564": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -3991,7 +2491,7 @@
 "walk_min": 10
 },
 "hb:WS78568": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4020,38 +2520,8 @@
 "use": "住家用",
 "walk_min": 8
 },
-"hb:WS78622": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2346,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS78622",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": 1980,
-"main": 20.58,
-"meters": null,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS78622",
-"use": "集合住宅",
-"walk_min": null
-},
 "hb:WS78640": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4080,68 +2550,8 @@
 "use": null,
 "walk_min": 7
 },
-"hb:WS78719": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2346,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS78719",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": 1980,
-"main": 20.58,
-"meters": 626,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS78719",
-"use": "住家用",
-"walk_min": 8
-},
-"hb:WS78746": {
-"age": 50.3,
-"aux": 1.94,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 3,
-"floors": 5,
-"id": "hb:WS78746",
-"layout": "3房2廳1.5衛",
-"leasehold": null,
-"listed_price": 2118,
-"main": 26.3,
-"meters": 452,
-"name": "林森北路公寓",
-"note": null,
-"price": 1850,
-"registered": 28.24,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS78746",
-"use": "住家用",
-"walk_min": 6
-},
 "hb:WS78748": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4171,7 +2581,7 @@
 "walk_min": 8
 },
 "hb:WS78771": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4201,7 +2611,7 @@
 "walk_min": 7
 },
 "hb:WS78780": {
-"age": 26.6,
+"age": 26.7,
 "aux": 0.9,
 "common": 5.79,
 "detail_at": "2026-12-28",
@@ -4231,7 +2641,7 @@
 "walk_min": 6
 },
 "hb:WS78811": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4261,7 +2671,7 @@
 "walk_min": 7
 },
 "hb:WS78823": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4290,38 +2700,8 @@
 "use": "住家用",
 "walk_min": 8
 },
-"hb:WS78830": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2346,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS78830",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": 1980,
-"main": 20.58,
-"meters": 792,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS78830",
-"use": "集合住宅",
-"walk_min": 10
-},
 "hb:WS78848": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4351,7 +2731,7 @@
 "walk_min": null
 },
 "hb:WS78924": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4380,98 +2760,8 @@
 "use": "住家用",
 "walk_min": 8
 },
-"hb:WS79142": {
-"age": 45.7,
-"aux": 1.33,
-"common": 3.97,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 1900,
-"floor": 6,
-"floors": 12,
-"id": "hb:WS79142",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 15.34,
-"meters": 535,
-"name": "凱莎琳大廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 20.64,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS79142",
-"use": "辦公室",
-"walk_min": 7
-},
-"hb:WS79162": {
-"age": 44.6,
-"aux": 2.47,
-"common": 5.62,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1750,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS79162",
-"layout": "2房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 15.51,
-"meters": 353,
-"name": "和益金銀大樓，林森北路",
-"note": null,
-"price": 1680,
-"registered": 23.59,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS79162",
-"use": "辦公室",
-"walk_min": 5
-},
-"hb:WS79379": {
-"age": 27.3,
-"aux": null,
-"common": 14.65,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 16,
-"id": "hb:WS79379",
-"layout": "3房3衛",
-"leasehold": null,
-"listed_price": 3188,
-"main": 22.58,
-"meters": 432,
-"name": "國賓藝術，中山北路二段",
-"note": "車位：私有, 坡機，問清楚是否含在總價；沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 2968,
-"registered": 37.22,
-"road": "中山北路二段",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS79379",
-"use": "住家用",
-"walk_min": 6
-},
 "hb:WS79533": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4500,38 +2790,8 @@
 "use": "住家用",
 "walk_min": 10
 },
-"hb:WS79964": {
-"age": 49.9,
-"aux": null,
-"common": 2.88,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 2346,
-"floor": 5,
-"floors": 12,
-"id": "hb:WS79964",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": 1980,
-"main": 20.58,
-"meters": null,
-"name": "康寧華廈，林森北路",
-"note": null,
-"price": 1880,
-"registered": 23.46,
-"road": "林森北路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS79964",
-"use": "住家用",
-"walk_min": null
-},
 "hb:WS80202": {
-"age": 48.3,
+"age": 48.4,
 "aux": 2.35,
 "common": 5.03,
 "detail_at": "2026-12-28",
@@ -4591,7 +2851,7 @@
 "walk_min": null
 },
 "hb:WS80328": {
-"age": 18.9,
+"age": 19.0,
 "aux": 2.13,
 "common": 9.73,
 "detail_at": "2026-12-28",
@@ -4620,38 +2880,8 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:WS80453": {
-"age": 10.8,
-"aux": 1.45,
-"common": 10.56,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2250,
-"floor": 3,
-"floors": 7,
-"id": "hb:WS80453",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 13.35,
-"meters": 628,
-"name": "莫庭，林森北路",
-"note": "車位：可租，問清楚是否含在總價",
-"price": 2588,
-"registered": 25.36,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS80453",
-"use": "住家用",
-"walk_min": 8
-},
 "hb:WS80654": {
-"age": 43.6,
+"age": 43.7,
 "aux": 5.39,
 "common": 5.52,
 "detail_at": "2026-12-28",
@@ -4681,7 +2911,7 @@
 "walk_min": 4
 },
 "hb:WS80921": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -4711,7 +2941,7 @@
 "walk_min": 3
 },
 "hb:WS81091": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -4741,7 +2971,7 @@
 "walk_min": 13
 },
 "hb:WS81840": {
-"age": 44.5,
+"age": 44.6,
 "aux": 3.17,
 "common": null,
 "detail_at": "2026-12-28",
@@ -4771,7 +3001,7 @@
 "walk_min": 5
 },
 "hb:WS82223": {
-"age": 46.3,
+"age": 46.4,
 "aux": 4.3,
 "common": 3.93,
 "detail_at": "2026-12-28",
@@ -4800,38 +3030,8 @@
 "use": "商業用",
 "walk_min": 8
 },
-"hb:WS82276": {
-"age": 41.2,
-"aux": 3.41,
-"common": 4.99,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2500,
-"floor": 2,
-"floors": 7,
-"id": "hb:WS82276",
-"layout": "4房1廳4衛",
-"leasehold": null,
-"listed_price": 2388,
-"main": 24.09,
-"meters": 678,
-"name": "金六條，林森北路",
-"note": null,
-"price": 2288,
-"registered": 32.48,
-"road": "林森北路",
-"rooms": 4,
-"source": "hb",
-"spot": null,
-"station": "中山",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS82276",
-"use": "集合住宅",
-"walk_min": 9
-},
 "hb:WS82450": {
-"age": 43.2,
+"age": 43.3,
 "aux": 4.73,
 "common": null,
 "detail_at": "2026-12-28",
@@ -4861,7 +3061,7 @@
 "walk_min": 7
 },
 "hb:WS82710": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -4919,36 +3119,6 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=WS82784",
 "use": "一般事務所",
 "walk_min": 4
-},
-"hb:WS83263": {
-"age": 42.8,
-"aux": 4.45,
-"common": 1.65,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 600,
-"floor": 5,
-"floors": 7,
-"id": "hb:WS83263",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 27.36,
-"meters": 556,
-"name": "松江福邸，民權東路二段",
-"note": null,
-"price": 2980,
-"registered": 33.46,
-"road": "民權東路二段",
-"rooms": 3,
-"source": "hb",
-"spot": "住",
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS83263",
-"use": "住家用",
-"walk_min": 7
 },
 "hb:WS83691": {
 "age": 42.8,
@@ -5011,7 +3181,7 @@
 "walk_min": 10
 },
 "hb:WS83793": {
-"age": 57.3,
+"age": 57.4,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -5041,7 +3211,7 @@
 "walk_min": 3
 },
 "hb:WS83847": {
-"age": 17.5,
+"age": 17.6,
 "aux": 1.06,
 "common": 10.33,
 "detail_at": "2026-12-28",
@@ -5071,7 +3241,7 @@
 "walk_min": 6
 },
 "hb:WS83989": {
-"age": 52.1,
+"age": 52.2,
 "aux": 4.95,
 "common": null,
 "detail_at": "2026-12-28",
@@ -5100,38 +3270,8 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:WS84090": {
-"age": 52.1,
-"aux": 4.95,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2428,
-"floor": 10,
-"floors": 11,
-"id": "hb:WS84090",
-"layout": "2房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 15.86,
-"meters": 526,
-"name": "鳳鳴大厦，林森北路",
-"note": null,
-"price": 1688,
-"registered": 20.82,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS84090",
-"use": "集合住宅",
-"walk_min": 7
-},
 "hb:WS84152": {
-"age": 1.8,
+"age": 1.9,
 "aux": 1.77,
 "common": 8.23,
 "detail_at": "2026-12-28",
@@ -5160,38 +3300,8 @@
 "use": "集合住宅",
 "walk_min": 2
 },
-"hb:WS84472": {
-"age": 40.2,
-"aux": 4.55,
-"common": 2.29,
-"detail_at": "2026-12-28",
-"district": "松山區",
-"elevator": null,
-"fee": 400,
-"floor": 4,
-"floors": 5,
-"id": "hb:WS84472",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 28.35,
-"meters": 550,
-"name": "宏泰御林園，健康路",
-"note": null,
-"price": 2988,
-"registered": 35.19,
-"road": "健康路",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "南京三民",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS84472",
-"use": "集合住宅",
-"walk_min": 7
-},
 "hb:WS84529": {
-"age": 52.1,
+"age": 52.2,
 "aux": 4.95,
 "common": null,
 "detail_at": "2026-12-28",
@@ -5221,7 +3331,7 @@
 "walk_min": 7
 },
 "hb:WS85629": {
-"age": 47.3,
+"age": 47.4,
 "aux": null,
 "common": 7.44,
 "detail_at": "2026-12-28",
@@ -5250,38 +3360,8 @@
 "use": "集合住宅.辦公室",
 "walk_min": 6
 },
-"hb:WS85816": {
-"age": 47.3,
-"aux": null,
-"common": 7.44,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1400,
-"floor": 7,
-"floors": 12,
-"id": "hb:WS85816",
-"layout": "3房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 14.27,
-"meters": 412,
-"name": "瑞豐國賓大樓，民生東路一段",
-"note": null,
-"price": 1988,
-"registered": 21.71,
-"road": "民生東路一段",
-"rooms": 3,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS85816",
-"use": "集合住宅.辦公室",
-"walk_min": 6
-},
 "hb:WS85957": {
-"age": 52.0,
+"age": 52.1,
 "aux": 3.99,
 "common": 2.08,
 "detail_at": "2026-12-28",
@@ -5311,7 +3391,7 @@
 "walk_min": 4
 },
 "hb:WS86002": {
-"age": 45.7,
+"age": 45.8,
 "aux": 2.55,
 "common": 10.44,
 "detail_at": "2026-12-28",
@@ -5341,7 +3421,7 @@
 "walk_min": 7
 },
 "hb:WS86067": {
-"age": 47.3,
+"age": 47.4,
 "aux": null,
 "common": 7.44,
 "detail_at": "2026-12-28",
@@ -5370,38 +3450,8 @@
 "use": "集合住宅.辦公室",
 "walk_min": 6
 },
-"hb:WS86392": {
-"age": 41.4,
-"aux": 3.42,
-"common": 1.62,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 1000,
-"floor": 4,
-"floors": 8,
-"id": "hb:WS86392",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": 3280,
-"main": 32.96,
-"meters": 902,
-"name": "國泰如意華廈，建國北路三段",
-"note": null,
-"price": 3000,
-"registered": 38.0,
-"road": "建國北路三段",
-"rooms": 3,
-"source": "hb",
-"spot": "混",
-"station": "中山國中",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS86392",
-"use": "住家用",
-"walk_min": 12
-},
 "hb:WS86524": {
-"age": 17.5,
+"age": 17.6,
 "aux": 1.76,
 "common": 14.16,
 "detail_at": "2026-12-28",
@@ -5431,7 +3481,7 @@
 "walk_min": 6
 },
 "hb:WS86698": {
-"age": 47.3,
+"age": 47.4,
 "aux": null,
 "common": 7.44,
 "detail_at": "2026-12-28",
@@ -5491,7 +3541,7 @@
 "walk_min": 9
 },
 "hb:WS86763": {
-"age": 49.1,
+"age": 49.2,
 "aux": 4.18,
 "common": null,
 "detail_at": "2026-12-28",
@@ -5521,7 +3571,7 @@
 "walk_min": 9
 },
 "hb:WS86962": {
-"age": 43.5,
+"age": 43.6,
 "aux": 2.75,
 "common": 5.35,
 "detail_at": "2026-12-28",
@@ -5551,7 +3601,7 @@
 "walk_min": 7
 },
 "hb:WS87160": {
-"age": 47.7,
+"age": 47.8,
 "aux": 7.64,
 "common": null,
 "detail_at": "2026-12-28",
@@ -5611,7 +3661,7 @@
 "walk_min": 4
 },
 "hb:WS87556": {
-"age": 43.4,
+"age": 43.5,
 "aux": 2.63,
 "common": 4.36,
 "detail_at": "2026-12-28",
@@ -5641,7 +3691,7 @@
 "walk_min": 8
 },
 "hb:WS87616": {
-"age": 18.9,
+"age": 19.0,
 "aux": 2.13,
 "common": 9.73,
 "detail_at": "2026-12-28",
@@ -5670,38 +3720,8 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:WS87702": {
-"age": 42.8,
-"aux": 4.45,
-"common": 1.65,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 600,
-"floor": 5,
-"floors": 7,
-"id": "hb:WS87702",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 27.36,
-"meters": 556,
-"name": "松江福邸，民權東路二段",
-"note": null,
-"price": 2980,
-"registered": 33.46,
-"road": "民權東路二段",
-"rooms": 3,
-"source": "hb",
-"spot": "住",
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS87702",
-"use": "住家用",
-"walk_min": 7
-},
 "hb:WS87791": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -5731,7 +3751,7 @@
 "walk_min": 7
 },
 "hb:WS87903": {
-"age": 11.2,
+"age": 11.3,
 "aux": 1.0,
 "common": 8.34,
 "detail_at": "2026-12-28",
@@ -5761,7 +3781,7 @@
 "walk_min": 10
 },
 "hb:WS87908": {
-"age": 50.1,
+"age": 50.2,
 "aux": 2.61,
 "common": null,
 "detail_at": "2026-12-28",
@@ -5850,38 +3870,8 @@
 "use": "住家用",
 "walk_min": 4
 },
-"hb:WS88142": {
-"age": 57.3,
-"aux": null,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 4,
-"id": "hb:WS88142",
-"layout": "3房3衛",
-"leasehold": null,
-"listed_price": null,
-"main": 23.04,
-"meters": 135,
-"name": "中山北路二段公寓",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 2100,
-"registered": 23.04,
-"road": "中山北路二段",
-"rooms": 3,
-"source": "hb",
-"spot": "混",
-"station": "雙連",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS88142",
-"use": "集合住宅",
-"walk_min": 2
-},
 "hb:WS88173": {
-"age": 17.5,
+"age": 17.6,
 "aux": 1.76,
 "common": 14.16,
 "detail_at": "2026-12-28",
@@ -5941,7 +3931,7 @@
 "walk_min": 7
 },
 "hb:WS88942": {
-"age": 52.6,
+"age": 52.7,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -5971,7 +3961,7 @@
 "walk_min": null
 },
 "hb:WS89041": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -6001,7 +3991,7 @@
 "walk_min": 7
 },
 "hb:WS89651": {
-"age": 30.5,
+"age": 30.6,
 "aux": 3.14,
 "common": 3.15,
 "detail_at": "2026-12-28",
@@ -6031,7 +4021,7 @@
 "walk_min": 8
 },
 "hb:WS89703": {
-"age": 44.0,
+"age": 44.1,
 "aux": 4.27,
 "common": 3.17,
 "detail_at": "2026-12-28",
@@ -6061,7 +4051,7 @@
 "walk_min": 7
 },
 "hb:WS89722": {
-"age": 52.0,
+"age": 52.1,
 "aux": 3.99,
 "common": 2.08,
 "detail_at": "2026-12-28",
@@ -6091,7 +4081,7 @@
 "walk_min": 4
 },
 "hb:WS89813": {
-"age": 57.2,
+"age": 57.3,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6121,7 +4111,7 @@
 "walk_min": 7
 },
 "hb:WS89847": {
-"age": 52.0,
+"age": 52.1,
 "aux": 3.99,
 "common": 2.08,
 "detail_at": "2026-12-28",
@@ -6151,7 +4141,7 @@
 "walk_min": 4
 },
 "hb:WS89899": {
-"age": 44.3,
+"age": 44.4,
 "aux": 6.19,
 "common": 4.41,
 "detail_at": "2026-12-28",
@@ -6193,7 +4183,7 @@
 "id": "hb:WS89918",
 "layout": "2房2廳1衛",
 "leasehold": null,
-"listed_price": 2358,
+"listed_price": null,
 "main": 15.0,
 "meters": 660,
 "name": "當代1號院，重慶北路三段",
@@ -6211,7 +4201,7 @@
 "walk_min": 9
 },
 "hb:WS90061": {
-"age": 41.6,
+"age": 41.7,
 "aux": null,
 "common": 8.51,
 "detail_at": "2026-12-28",
@@ -6241,7 +4231,7 @@
 "walk_min": 6
 },
 "hb:WS90085": {
-"age": 52.0,
+"age": 52.1,
 "aux": 3.99,
 "common": 2.08,
 "detail_at": "2026-12-28",
@@ -6301,7 +4291,7 @@
 "walk_min": 9
 },
 "hb:WS90250": {
-"age": 45.9,
+"age": 46.0,
 "aux": 5.99,
 "common": 7.98,
 "detail_at": "2026-12-28",
@@ -6331,7 +4321,7 @@
 "walk_min": 9
 },
 "hb:WS90283": {
-"age": 52.3,
+"age": 52.4,
 "aux": 3.27,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6361,7 +4351,7 @@
 "walk_min": 10
 },
 "hb:WS90306": {
-"age": 49.0,
+"age": 49.1,
 "aux": 3.31,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6391,7 +4381,7 @@
 "walk_min": 3
 },
 "hb:WS90314": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6451,7 +4441,7 @@
 "walk_min": 4
 },
 "hb:WS90532": {
-"age": 57.2,
+"age": 57.3,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6481,7 +4471,7 @@
 "walk_min": 7
 },
 "hb:WS90689": {
-"age": 52.0,
+"age": 52.1,
 "aux": 3.99,
 "common": 2.08,
 "detail_at": "2026-12-28",
@@ -6511,7 +4501,7 @@
 "walk_min": 4
 },
 "hb:WS90707": {
-"age": 18.3,
+"age": 18.4,
 "aux": 2.53,
 "common": 5.99,
 "detail_at": "2026-12-28",
@@ -6541,7 +4531,7 @@
 "walk_min": 8
 },
 "hb:WS90766": {
-"age": 15.1,
+"age": 15.2,
 "aux": 1.19,
 "common": 6.18,
 "detail_at": "2026-12-28",
@@ -6601,7 +4591,7 @@
 "walk_min": 9
 },
 "hb:WS90896": {
-"age": 44.5,
+"age": 44.6,
 "aux": null,
 "common": 8.2,
 "detail_at": "2026-12-28",
@@ -6631,7 +4621,7 @@
 "walk_min": 7
 },
 "hb:WS90948": {
-"age": 52.6,
+"age": 52.7,
 "aux": 2.6,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6661,7 +4651,7 @@
 "walk_min": 7
 },
 "hb:WS91096": {
-"age": 47.6,
+"age": 47.7,
 "aux": 2.56,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6691,7 +4681,7 @@
 "walk_min": null
 },
 "hb:WS91261": {
-"age": 33.8,
+"age": 33.9,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6721,7 +4711,7 @@
 "walk_min": 7
 },
 "hb:WS91317": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -6751,7 +4741,7 @@
 "walk_min": 8
 },
 "hb:WS91362": {
-"age": 17.4,
+"age": 17.5,
 "aux": 3.2,
 "common": 13.01,
 "detail_at": "2026-12-28",
@@ -6781,7 +4771,7 @@
 "walk_min": 3
 },
 "hb:WS91373": {
-"age": 44.7,
+"age": 44.8,
 "aux": 4.14,
 "common": 1.5,
 "detail_at": "2026-12-28",
@@ -6811,7 +4801,7 @@
 "walk_min": 7
 },
 "hb:WS91593": {
-"age": 21.3,
+"age": 21.4,
 "aux": 1.8,
 "common": 7.74,
 "detail_at": "2026-12-28",
@@ -6841,7 +4831,7 @@
 "walk_min": 5
 },
 "hb:WS91909": {
-"age": 53.1,
+"age": 53.2,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6901,7 +4891,7 @@
 "walk_min": 3
 },
 "hb:WS91915": {
-"age": 43.8,
+"age": 43.9,
 "aux": 4.2,
 "common": 0.8,
 "detail_at": "2026-12-28",
@@ -6931,7 +4921,7 @@
 "walk_min": 9
 },
 "hb:WS91928": {
-"age": 5.6,
+"age": 5.7,
 "aux": 2.46,
 "common": 13.93,
 "detail_at": "2026-12-28",
@@ -6961,7 +4951,7 @@
 "walk_min": 15
 },
 "hb:WS91999": {
-"age": 57.3,
+"age": 57.4,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -6991,7 +4981,7 @@
 "walk_min": 7
 },
 "hb:WS92033": {
-"age": 48.8,
+"age": 48.9,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7021,7 +5011,7 @@
 "walk_min": 7
 },
 "hb:WS92131": {
-"age": 36.8,
+"age": 36.9,
 "aux": 2.25,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -7051,7 +5041,7 @@
 "walk_min": 6
 },
 "hb:WS92146": {
-"age": 43.7,
+"age": 43.8,
 "aux": 3.7,
 "common": 3.23,
 "detail_at": "2026-12-28",
@@ -7081,7 +5071,7 @@
 "walk_min": 3
 },
 "hb:WS92254": {
-"age": 34.7,
+"age": 34.8,
 "aux": 1.27,
 "common": 6.52,
 "detail_at": "2026-12-28",
@@ -7111,7 +5101,7 @@
 "walk_min": 4
 },
 "hb:WS92373": {
-"age": 43.7,
+"age": 43.8,
 "aux": 3.71,
 "common": 3.23,
 "detail_at": "2026-12-28",
@@ -7141,7 +5131,7 @@
 "walk_min": 3
 },
 "hb:WS92427": {
-"age": 47.3,
+"age": 47.4,
 "aux": 2.52,
 "common": 2.55,
 "detail_at": "2026-12-28",
@@ -7171,7 +5161,7 @@
 "walk_min": 5
 },
 "hb:WS92506": {
-"age": 54.5,
+"age": 54.6,
 "aux": 2.83,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7201,7 +5191,7 @@
 "walk_min": 11
 },
 "hb:WS92662": {
-"age": 57.3,
+"age": 57.4,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7231,7 +5221,7 @@
 "walk_min": 4
 },
 "hb:WS92678": {
-"age": 52.4,
+"age": 52.5,
 "aux": 2.47,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7261,7 +5251,7 @@
 "walk_min": null
 },
 "hb:WS92831": {
-"age": 48.6,
+"age": 48.7,
 "aux": 4.08,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7291,7 +5281,7 @@
 "walk_min": 9
 },
 "hb:WS93137": {
-"age": 46.7,
+"age": 46.8,
 "aux": 1.27,
 "common": 5.67,
 "detail_at": "2026-12-28",
@@ -7351,7 +5341,7 @@
 "walk_min": 9
 },
 "hb:WS93320": {
-"age": 48.3,
+"age": 48.4,
 "aux": 2.35,
 "common": 5.03,
 "detail_at": "2026-12-28",
@@ -7381,7 +5371,7 @@
 "walk_min": 6
 },
 "hb:WS93357": {
-"age": 44.8,
+"age": 44.9,
 "aux": 4.75,
 "common": 5.46,
 "detail_at": "2026-12-28",
@@ -7411,7 +5401,7 @@
 "walk_min": 8
 },
 "hb:WS93725": {
-"age": 53.1,
+"age": 53.2,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7441,7 +5431,7 @@
 "walk_min": null
 },
 "hb:WS93744": {
-"age": 47.2,
+"age": 47.3,
 "aux": null,
 "common": 5.36,
 "detail_at": "2026-12-28",
@@ -7471,7 +5461,7 @@
 "walk_min": 3
 },
 "hb:WS93758": {
-"age": 47.2,
+"age": 47.3,
 "aux": 2.68,
 "common": 5.6,
 "detail_at": "2026-12-28",
@@ -7501,7 +5491,7 @@
 "walk_min": 3
 },
 "hb:WS93772": {
-"age": 37.6,
+"age": 37.7,
 "aux": 3.99,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -7531,7 +5521,7 @@
 "walk_min": 5
 },
 "hb:WS93974": {
-"age": 11.2,
+"age": 11.3,
 "aux": 2.77,
 "common": 10.77,
 "detail_at": "2026-12-28",
@@ -7560,8 +5550,98 @@
 "use": "住家用",
 "walk_min": 10
 },
+"hb:WS94159": {
+"age": 10.9,
+"aux": 2.0,
+"common": 11.02,
+"detail_at": "2027-01-01",
+"district": "中山區",
+"elevator": null,
+"fee": 2300,
+"floor": 2,
+"floors": 6,
+"id": "hb:WS94159",
+"layout": "2房1廳1衛",
+"leasehold": null,
+"listed_price": null,
+"main": 10.22,
+"meters": 267,
+"name": "松江188，松江路",
+"note": "車位：私有, 倉儲式，問清楚是否含在總價",
+"price": 2388,
+"registered": 23.24,
+"road": "松江路",
+"rooms": 2,
+"source": "hb",
+"spot": "混",
+"station": "行天宮",
+"type": "華廈",
+"url": "https://www.hbhousing.com.tw/detail/?sn=WS94159",
+"use": "住家用",
+"walk_min": 4
+},
+"hb:WS94171": {
+"age": 53.2,
+"aux": null,
+"common": null,
+"detail_at": "2026-12-28",
+"district": "松山區",
+"elevator": null,
+"fee": null,
+"floor": 3,
+"floors": 4,
+"id": "hb:WS94171",
+"layout": "4房2廳2衛",
+"leasehold": null,
+"listed_price": null,
+"main": 32.72,
+"meters": 1150,
+"name": "撫遠街公寓",
+"note": null,
+"price": 2988,
+"registered": 32.72,
+"road": "撫遠街",
+"rooms": 4,
+"source": "hb",
+"spot": null,
+"station": "南京三民",
+"type": "公寓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=WS94171",
+"use": "集合住宅",
+"walk_min": 15
+},
+"hb:WS94340": {
+"age": 34.8,
+"aux": 1.27,
+"common": 6.52,
+"detail_at": "2026-12-28",
+"district": "中山區",
+"elevator": null,
+"fee": 800,
+"floor": 1,
+"floors": 5,
+"id": "hb:WS94340",
+"layout": "3房2廳2衛",
+"leasehold": null,
+"listed_price": null,
+"main": 17.53,
+"meters": 297,
+"name": "民權東路二段公寓",
+"note": null,
+"price": 2688,
+"registered": 25.32,
+"road": "民權東路二段",
+"rooms": 3,
+"source": "hb",
+"spot": null,
+"station": "行天宮",
+"type": "華廈",
+"url": "https://www.hbhousing.com.tw/detail/?sn=WS94340",
+"use": "住家用",
+"walk_min": 4
+},
 "hb:YS183493": {
-"age": 56.9,
+"age": 57.0,
 "aux": 1.07,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7591,7 +5671,7 @@
 "walk_min": 3
 },
 "hb:YS188169": {
-"age": 35.6,
+"age": 35.7,
 "aux": 3.21,
 "common": 3.44,
 "detail_at": "2026-12-28",
@@ -7621,7 +5701,7 @@
 "walk_min": 5
 },
 "hb:YS193474": {
-"age": 49.3,
+"age": 49.4,
 "aux": 2.92,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7651,7 +5731,7 @@
 "walk_min": 10
 },
 "hb:YS196034": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7681,7 +5761,7 @@
 "walk_min": 15
 },
 "hb:YS196251": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -7711,7 +5791,7 @@
 "walk_min": null
 },
 "hb:YS199193": {
-"age": 37.1,
+"age": 37.2,
 "aux": null,
 "common": 5.15,
 "detail_at": "2026-12-28",
@@ -7740,38 +5820,8 @@
 "use": "住家用",
 "walk_min": 7
 },
-"hb:YS199846": {
-"age": null,
-"aux": 1.23,
-"common": 8.54,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": null,
-"floor": 4,
-"floors": 16,
-"id": "hb:YS199846",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 15.0,
-"meters": 696,
-"name": "當代1號院，重慶北路三段",
-"note": null,
-"price": 2758,
-"registered": 24.77,
-"road": "重慶北路三段",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "圓山",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=YS199846",
-"use": null,
-"walk_min": 9
-},
 "hb:YS200558": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -7800,38 +5850,8 @@
 "use": "住家用",
 "walk_min": null
 },
-"hb:YS202542": {
-"age": 36.8,
-"aux": 0.57,
-"common": 9.17,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": true,
-"fee": 3120,
-"floor": 8,
-"floors": 18,
-"id": "hb:YS202542",
-"layout": "2房2廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 14.74,
-"meters": 346,
-"name": "大同世界/田明大樓，民權西路",
-"note": null,
-"price": 2200,
-"registered": 24.48,
-"road": "民權西路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "民權西路",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=YS202542",
-"use": "商業用",
-"walk_min": 5
-},
 "hb:YS202685": {
-"age": 48.5,
+"age": 48.6,
 "aux": 1.71,
 "common": 2.7,
 "detail_at": "2026-12-28",
@@ -7861,7 +5881,7 @@
 "walk_min": 3
 },
 "hb:YS202721": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -7891,7 +5911,7 @@
 "walk_min": 10
 },
 "hb:YS203300": {
-"age": 30.6,
+"age": 30.7,
 "aux": 1.15,
 "common": 13.29,
 "detail_at": "2026-12-28",
@@ -7921,7 +5941,7 @@
 "walk_min": 7
 },
 "hb:YS203415": {
-"age": 50.7,
+"age": 50.8,
 "aux": 2.51,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8011,7 +6031,7 @@
 "walk_min": 7
 },
 "hb:YS205094": {
-"age": 50.1,
+"age": 50.2,
 "aux": 2.61,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8041,7 +6061,7 @@
 "walk_min": 10
 },
 "hb:YS205257": {
-"age": 52.0,
+"age": 52.1,
 "aux": 3.99,
 "common": 2.08,
 "detail_at": "2026-12-28",
@@ -8071,7 +6091,7 @@
 "walk_min": 4
 },
 "hb:YS205396": {
-"age": 53.6,
+"age": 53.7,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8101,7 +6121,7 @@
 "walk_min": 3
 },
 "hb:YS206057": {
-"age": 43.8,
+"age": 43.9,
 "aux": 3.81,
 "common": 1.5,
 "detail_at": "2026-12-28",
@@ -8161,7 +6181,7 @@
 "walk_min": null
 },
 "hb:YS206907": {
-"age": 57.2,
+"age": 57.3,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8191,7 +6211,7 @@
 "walk_min": 7
 },
 "hb:YS207284": {
-"age": 7.8,
+"age": 7.9,
 "aux": 1.87,
 "common": 13.15,
 "detail_at": "2026-12-28",
@@ -8221,7 +6241,7 @@
 "walk_min": 4
 },
 "hb:YS207469": {
-"age": 45.2,
+"age": 45.3,
 "aux": 8.94,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8251,7 +6271,7 @@
 "walk_min": 9
 },
 "hb:YS207947": {
-"age": 17.4,
+"age": 17.5,
 "aux": 3.2,
 "common": 17.08,
 "detail_at": "2026-12-28",
@@ -8281,7 +6301,7 @@
 "walk_min": 3
 },
 "hb:YS208186": {
-"age": 45.0,
+"age": 45.1,
 "aux": 2.23,
 "common": 4.51,
 "detail_at": "2026-12-28",
@@ -8311,7 +6331,7 @@
 "walk_min": 10
 },
 "hb:YS208248": {
-"age": 53.1,
+"age": 53.2,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8341,7 +6361,7 @@
 "walk_min": 15
 },
 "hb:YS208373": {
-"age": 37.1,
+"age": 37.2,
 "aux": null,
 "common": 5.15,
 "detail_at": "2026-12-28",
@@ -8371,7 +6391,7 @@
 "walk_min": 7
 },
 "hb:YS208869": {
-"age": 47.6,
+"age": 47.7,
 "aux": 2.56,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8400,38 +6420,38 @@
 "use": "住家用",
 "walk_min": 10
 },
-"hb:ZS176372": {
-"age": 18.2,
-"aux": 3.11,
-"common": 9.76,
+"hb:YS209160": {
+"age": 53.2,
+"aux": null,
+"common": null,
 "detail_at": "2026-12-28",
 "district": "松山區",
 "elevator": null,
-"fee": 3990,
-"floor": 7,
-"floors": 11,
-"id": "hb:ZS176372",
-"layout": "2房2廳1衛",
+"fee": null,
+"floor": 3,
+"floors": 4,
+"id": "hb:YS209160",
+"layout": "4房2廳2衛",
 "leasehold": null,
 "listed_price": null,
-"main": 11.69,
-"meters": 353,
-"name": "敦北圓頂，復興北路",
-"note": "車位：私有, 停車塔，問清楚是否含在總價",
-"price": 2480,
-"registered": 28.02,
-"road": "復興北路",
-"rooms": 2,
+"main": 32.72,
+"meters": null,
+"name": "撫遠街公寓",
+"note": null,
+"price": 2988,
+"registered": 32.72,
+"road": "撫遠街",
+"rooms": 4,
 "source": "hb",
 "spot": null,
-"station": "中山國中",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS176372",
+"station": null,
+"type": "公寓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=YS209160",
 "use": "集合住宅",
-"walk_min": 5
+"walk_min": null
 },
 "hb:ZS176874": {
-"age": 49.1,
+"age": 49.2,
 "aux": 2.59,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8461,7 +6481,7 @@
 "walk_min": 7
 },
 "hb:ZS177094": {
-"age": 46.0,
+"age": 46.1,
 "aux": 4.34,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8490,38 +6510,8 @@
 "use": "集合住宅",
 "walk_min": 10
 },
-"hb:ZS179123": {
-"age": 44.5,
-"aux": 3.17,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "松山區",
-"elevator": null,
-"fee": null,
-"floor": 4,
-"floors": 5,
-"id": "hb:ZS179123",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": 2980,
-"main": 26.49,
-"meters": 379,
-"name": "興安街公寓",
-"note": null,
-"price": 2750,
-"registered": 29.66,
-"road": "興安街",
-"rooms": 3,
-"source": "hb",
-"spot": "混",
-"station": "南京復興",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS179123",
-"use": "集合住宅",
-"walk_min": 5
-},
 "hb:ZS184083": {
-"age": 62.5,
+"age": 62.6,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8551,7 +6541,7 @@
 "walk_min": 9
 },
 "hb:ZS185135": {
-"age": 44.8,
+"age": 44.9,
 "aux": 4.75,
 "common": 5.46,
 "detail_at": "2026-12-28",
@@ -8581,7 +6571,7 @@
 "walk_min": 8
 },
 "hb:ZS186898": {
-"age": 39.9,
+"age": 40.0,
 "aux": 2.86,
 "common": 6.28,
 "detail_at": "2026-12-28",
@@ -8610,98 +6600,8 @@
 "use": "一般事務所",
 "walk_min": null
 },
-"hb:ZS187553": {
-"age": 42.3,
-"aux": null,
-"common": 8.85,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2800,
-"floor": 5,
-"floors": 13,
-"id": "hb:ZS187553",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 2380,
-"main": 25.43,
-"meters": 331,
-"name": "春暉新世界，林森北路",
-"note": null,
-"price": 1988,
-"registered": 34.27,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS187553",
-"use": "辦公室.集合住宅",
-"walk_min": 5
-},
-"hb:ZS187554": {
-"age": 42.3,
-"aux": null,
-"common": 7.07,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2500,
-"floor": 5,
-"floors": 13,
-"id": "hb:ZS187554",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 1888,
-"main": 20.26,
-"meters": 331,
-"name": "春暉新世界，林森北路",
-"note": null,
-"price": 1638,
-"registered": 27.33,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS187554",
-"use": "辦公室.集合住宅",
-"walk_min": 5
-},
-"hb:ZS190182": {
-"age": 42.3,
-"aux": null,
-"common": 8.85,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2800,
-"floor": 5,
-"floors": 13,
-"id": "hb:ZS190182",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": 2380,
-"main": 25.43,
-"meters": 331,
-"name": "春暉新世界，林森北路",
-"note": null,
-"price": 1988,
-"registered": 34.27,
-"road": "林森北路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": "中山國小",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS190182",
-"use": "商業用",
-"walk_min": 5
-},
 "hb:ZS190791": {
-"age": 33.4,
+"age": 33.5,
 "aux": 1.38,
 "common": 11.02,
 "detail_at": "2026-12-28",
@@ -8731,7 +6631,7 @@
 "walk_min": 8
 },
 "hb:ZS192589": {
-"age": 11.2,
+"age": 11.3,
 "aux": 2.65,
 "common": 9.81,
 "detail_at": "2026-12-28",
@@ -8761,7 +6661,7 @@
 "walk_min": 10
 },
 "hb:ZS194954": {
-"age": 48.8,
+"age": 48.9,
 "aux": 1.94,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8790,98 +6690,8 @@
 "use": "集合式住宅",
 "walk_min": 8
 },
-"hb:ZS199351": {
-"age": 30.4,
-"aux": 0.64,
-"common": 7.38,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 1218,
-"floor": 3,
-"floors": 6,
-"id": "hb:ZS199351",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 12.26,
-"meters": null,
-"name": "松江金棧，松江路",
-"note": null,
-"price": 1788,
-"registered": 20.29,
-"road": "松江路",
-"rooms": 2,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS199351",
-"use": "集合住宅",
-"walk_min": null
-},
-"hb:ZS200017": {
-"age": 44.2,
-"aux": 3.84,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "大同區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 5,
-"id": "hb:ZS200017",
-"layout": "4房4衛",
-"leasehold": null,
-"listed_price": 1790,
-"main": 30.63,
-"meters": null,
-"name": "敦煌路公寓",
-"note": "沒寫廳數，衛浴和房間一樣多，可能隔成套房",
-"price": 1610,
-"registered": 34.47,
-"road": "敦煌路",
-"rooms": 4,
-"source": "hb",
-"spot": null,
-"station": null,
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS200017",
-"use": "集合住宅",
-"walk_min": null
-},
-"hb:ZS200732": {
-"age": 50.1,
-"aux": 2.61,
-"common": null,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": null,
-"floor": 2,
-"floors": 4,
-"id": "hb:ZS200732",
-"layout": "2房1廳1衛",
-"leasehold": null,
-"listed_price": null,
-"main": 17.82,
-"meters": 778,
-"name": "民族東路公寓",
-"note": null,
-"price": 1498,
-"registered": 20.44,
-"road": "民族東路",
-"rooms": 2,
-"source": "hb",
-"spot": "住",
-"station": "中山國中",
-"type": "公寓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS200732",
-"use": "集合住宅",
-"walk_min": 10
-},
 "hb:ZS201471": {
-"age": 30.4,
+"age": 30.5,
 "aux": 0.64,
 "common": 7.38,
 "detail_at": "2026-12-28",
@@ -8911,7 +6721,7 @@
 "walk_min": null
 },
 "hb:ZS203475": {
-"age": 44.2,
+"age": 44.3,
 "aux": 3.84,
 "common": null,
 "detail_at": "2026-12-28",
@@ -8940,38 +6750,8 @@
 "use": "住家用",
 "walk_min": null
 },
-"hb:ZS203598": {
-"age": 42.5,
-"aux": 3.03,
-"common": 6.92,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": null,
-"fee": 2410,
-"floor": 9,
-"floors": 12,
-"id": "hb:ZS203598",
-"layout": "5房2廳1衛",
-"leasehold": null,
-"listed_price": 2980,
-"main": 29.74,
-"meters": 602,
-"name": "翠堤大廈，民生東路一段",
-"note": null,
-"price": 2780,
-"registered": 39.7,
-"road": "民生東路一段",
-"rooms": 5,
-"source": "hb",
-"spot": null,
-"station": "雙連",
-"type": "大樓",
-"url": "https://www.hbhousing.com.tw/detail/?sn=ZS203598",
-"use": "住家用",
-"walk_min": 8
-},
 "hb:ZS203823": {
-"age": 49.9,
+"age": 50.0,
 "aux": null,
 "common": 2.88,
 "detail_at": "2026-12-28",
@@ -9001,7 +6781,7 @@
 "walk_min": 7
 },
 "hb:ZS204532": {
-"age": 47.2,
+"age": 47.3,
 "aux": 3.34,
 "common": 4.16,
 "detail_at": "2026-12-28",
@@ -9031,7 +6811,7 @@
 "walk_min": 3
 },
 "hb:ZS205013": {
-"age": 50.7,
+"age": 50.8,
 "aux": 0.97,
 "common": null,
 "detail_at": "2026-12-28",
@@ -9045,7 +6825,7 @@
 "leasehold": null,
 "listed_price": null,
 "main": 24.52,
-"meters": 480,
+"meters": null,
 "name": "撫遠街公寓",
 "note": null,
 "price": 2088,
@@ -9054,11 +6834,11 @@
 "rooms": 3,
 "source": "hb",
 "spot": null,
-"station": "松山",
+"station": null,
 "type": "公寓",
 "url": "https://www.hbhousing.com.tw/detail/?sn=ZS205013",
 "use": null,
-"walk_min": 6
+"walk_min": null
 },
 "hb:ZS205037": {
 "age": 43.3,
@@ -9091,7 +6871,7 @@
 "walk_min": 12
 },
 "hb:ZS205052": {
-"age": 52.3,
+"age": 52.4,
 "aux": 3.27,
 "common": null,
 "detail_at": "2026-12-28",
@@ -9121,7 +6901,7 @@
 "walk_min": 10
 },
 "hb:ZS206239": {
-"age": 53.1,
+"age": 53.2,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -9151,7 +6931,7 @@
 "walk_min": null
 },
 "hb:ZS206243": {
-"age": 52.4,
+"age": 52.5,
 "aux": 2.47,
 "common": null,
 "detail_at": "2026-12-28",
@@ -9181,7 +6961,7 @@
 "walk_min": null
 },
 "hb:ZS206283": {
-"age": 53.1,
+"age": 53.2,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -9211,7 +6991,7 @@
 "walk_min": null
 },
 "hb:ZS206550": {
-"age": 53.1,
+"age": 53.2,
 "aux": null,
 "common": null,
 "detail_at": "2026-12-28",
@@ -9250,10 +7030,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:CS187825": [
-"2026-12-28",
-true
-],
 "hb:MS160459": [
 "2026-12-28",
 true
@@ -9266,27 +7042,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:OS226032": [
-"2026-12-28",
-true
-],
-"hb:OS226117": [
-"2026-12-28",
-true
-],
 "hb:OS228211": [
 "2026-12-28",
 true
 ],
 "hb:OS228227": [
-"2026-12-28",
-true
-],
-"hb:OS231451": [
-"2026-12-28",
-true
-],
-"hb:OS231453": [
 "2026-12-28",
 true
 ],
@@ -9310,10 +7070,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:QS48091": [
-"2026-12-28",
-true
-],
 "hb:QS49404": [
 "2026-12-28",
 true
@@ -9326,23 +7082,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:QS50959": [
-"2026-12-28",
-true
-],
 "hb:QS51407": [
 "2026-12-28",
 true
 ],
 "hb:QS52058": [
-"2026-12-28",
-true
-],
-"hb:QS52593": [
-"2026-12-28",
-true
-],
-"hb:QS53420": [
 "2026-12-28",
 true
 ],
@@ -9370,10 +7114,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:TS149219": [
-"2026-12-28",
-true
-],
 "hb:WS15379": [
 "2026-12-28",
 true
@@ -9386,35 +7126,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS42074": [
-"2026-12-28",
-true
-],
 "hb:WS43264": [
 "2026-12-28",
 true
 ],
-"hb:WS43530": [
-"2026-12-28",
-true
-],
-"hb:WS44146": [
-"2026-12-28",
-true
-],
-"hb:WS44303": [
-"2026-12-28",
-true
-],
 "hb:WS45031": [
-"2026-12-28",
-true
-],
-"hb:WS46662": [
-"2026-12-28",
-true
-],
-"hb:WS47237": [
 "2026-12-28",
 true
 ],
@@ -9430,35 +7146,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS52383": [
-"2026-12-28",
-true
-],
 "hb:WS53859": [
-"2026-12-28",
-true
-],
-"hb:WS54174": [
-"2026-12-28",
-true
-],
-"hb:WS54178": [
-"2026-12-28",
-true
-],
-"hb:WS54184": [
-"2026-12-28",
-true
-],
-"hb:WS54202": [
-"2026-12-28",
-true
-],
-"hb:WS55207": [
-"2026-12-28",
-true
-],
-"hb:WS55417": [
 "2026-12-28",
 true
 ],
@@ -9478,19 +7166,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS62617": [
-"2026-12-28",
-true
-],
-"hb:WS63076": [
-"2026-12-28",
-true
-],
 "hb:WS63137": [
-"2026-12-28",
-true
-],
-"hb:WS63182": [
 "2026-12-28",
 true
 ],
@@ -9503,14 +7179,6 @@ true
 true
 ],
 "hb:WS63679": [
-"2026-12-28",
-true
-],
-"hb:WS64216": [
-"2026-12-28",
-true
-],
-"hb:WS64347": [
 "2026-12-28",
 true
 ],
@@ -9530,27 +7198,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS65765": [
-"2026-12-28",
-true
-],
-"hb:WS65769": [
-"2026-12-28",
-true
-],
 "hb:WS65917": [
 "2026-12-28",
 true
 ],
-"hb:WS65945": [
-"2026-12-28",
-true
-],
 "hb:WS65960": [
-"2026-12-28",
-true
-],
-"hb:WS66214": [
 "2026-12-28",
 true
 ],
@@ -9562,19 +7214,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS68139": [
-"2026-12-28",
-true
-],
-"hb:WS68257": [
-"2026-12-28",
-true
-],
 "hb:WS68451": [
-"2026-12-28",
-true
-],
-"hb:WS68465": [
 "2026-12-28",
 true
 ],
@@ -9598,27 +7238,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS68782": [
-"2026-12-28",
-true
-],
 "hb:WS68814": [
-"2026-12-28",
-true
-],
-"hb:WS68970": [
-"2026-12-28",
-true
-],
-"hb:WS69054": [
-"2026-12-28",
-true
-],
-"hb:WS69115": [
-"2026-12-28",
-true
-],
-"hb:WS69238": [
 "2026-12-28",
 true
 ],
@@ -9626,15 +7246,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS69541": [
-"2026-12-28",
-true
-],
 "hb:WS69576": [
-"2026-12-28",
-true
-],
-"hb:WS69610": [
 "2026-12-28",
 true
 ],
@@ -9686,27 +7298,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS71975": [
-"2026-12-28",
-true
-],
 "hb:WS72402": [
-"2026-12-28",
-true
-],
-"hb:WS72729": [
-"2026-12-28",
-true
-],
-"hb:WS72733": [
-"2026-12-28",
-true
-],
-"hb:WS72854": [
-"2026-12-28",
-true
-],
-"hb:WS72917": [
 "2026-12-28",
 true
 ],
@@ -9714,15 +7306,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS72986": [
-"2026-12-28",
-true
-],
 "hb:WS73045": [
-"2026-12-28",
-true
-],
-"hb:WS73206": [
 "2026-12-28",
 true
 ],
@@ -9730,23 +7314,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS73329": [
-"2026-12-28",
-true
-],
 "hb:WS73345": [
 "2026-12-28",
 true
 ],
-"hb:WS73511": [
-"2026-12-28",
-true
-],
 "hb:WS73610": [
-"2026-12-28",
-true
-],
-"hb:WS73945": [
 "2026-12-28",
 true
 ],
@@ -9770,19 +7342,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS74454": [
-"2026-12-28",
-true
-],
 "hb:WS74831": [
 "2026-12-28",
 true
 ],
 "hb:WS75199": [
-"2026-12-28",
-true
-],
-"hb:WS75217": [
 "2026-12-28",
 true
 ],
@@ -9795,10 +7359,6 @@ true
 true
 ],
 "hb:WS75984": [
-"2026-12-28",
-true
-],
-"hb:WS76477": [
 "2026-12-28",
 true
 ],
@@ -9819,10 +7379,6 @@ true
 true
 ],
 "hb:WS77505": [
-"2026-12-28",
-true
-],
-"hb:WS77658": [
 "2026-12-28",
 true
 ],
@@ -9866,19 +7422,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS78622": [
-"2026-12-28",
-true
-],
 "hb:WS78640": [
-"2026-12-28",
-true
-],
-"hb:WS78719": [
-"2026-12-28",
-true
-],
-"hb:WS78746": [
 "2026-12-28",
 true
 ],
@@ -9902,10 +7446,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS78830": [
-"2026-12-28",
-true
-],
 "hb:WS78848": [
 "2026-12-28",
 true
@@ -9914,31 +7454,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS79142": [
-"2026-12-28",
-true
-],
-"hb:WS79162": [
-"2026-12-28",
-true
-],
-"hb:WS79234": [
-"2026-12-28",
-true
-],
-"hb:WS79379": [
-"2026-12-28",
-true
-],
-"hb:WS79413": [
-"2026-12-28",
-true
-],
 "hb:WS79533": [
-"2026-12-28",
-true
-],
-"hb:WS79964": [
 "2026-12-28",
 true
 ],
@@ -9954,15 +7470,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS80453": [
-"2026-12-28",
-true
-],
 "hb:WS80654": [
-"2026-12-28",
-true
-],
-"hb:WS80762": [
 "2026-12-28",
 true
 ],
@@ -9986,10 +7494,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS82276": [
-"2026-12-28",
-true
-],
 "hb:WS82450": [
 "2026-12-28",
 true
@@ -10002,27 +7506,11 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS82681": [
-"2026-12-28",
-true
-],
 "hb:WS82710": [
 "2026-12-28",
 true
 ],
 "hb:WS82784": [
-"2026-12-28",
-true
-],
-"hb:WS82938": [
-"2026-12-28",
-true
-],
-"hb:WS83002": [
-"2026-12-28",
-true
-],
-"hb:WS83263": [
 "2026-12-28",
 true
 ],
@@ -10050,10 +7538,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS84090": [
-"2026-12-28",
-true
-],
 "hb:WS84152": [
 "2026-12-28",
 true
@@ -10062,23 +7546,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS84409": [
-"2026-12-28",
-true
-],
-"hb:WS84472": [
-"2026-12-28",
-true
-],
-"hb:WS84478": [
-"2026-12-28",
-true
-],
 "hb:WS84485": [
-"2026-12-28",
-true
-],
-"hb:WS84499": [
 "2026-12-28",
 true
 ],
@@ -10110,10 +7578,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS85816": [
-"2026-12-28",
-true
-],
 "hb:WS85957": [
 "2026-12-28",
 true
@@ -10126,19 +7590,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS86392": [
-"2026-12-28",
-true
-],
-"hb:WS86504": [
-"2026-12-28",
-true
-],
 "hb:WS86524": [
-"2026-12-28",
-true
-],
-"hb:WS86632": [
 "2026-12-28",
 true
 ],
@@ -10186,10 +7638,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS87702": [
-"2026-12-28",
-true
-],
 "hb:WS87791": [
 "2026-12-28",
 true
@@ -10215,10 +7663,6 @@ true
 true
 ],
 "hb:WS88047": [
-"2026-12-28",
-true
-],
-"hb:WS88142": [
 "2026-12-28",
 true
 ],
@@ -10474,6 +7918,22 @@ false
 "2026-12-30",
 false
 ],
+"hb:WS94150": [
+"2027-01-01",
+false
+],
+"hb:WS94159": [
+"2027-01-01",
+false
+],
+"hb:WS94171": [
+"2027-01-01",
+false
+],
+"hb:WS94340": [
+"2027-01-01",
+false
+],
 "hb:YS183493": [
 "2026-12-28",
 true
@@ -10483,10 +7943,6 @@ true
 true
 ],
 "hb:YS193474": [
-"2026-12-28",
-true
-],
-"hb:YS194097": [
 "2026-12-28",
 true
 ],
@@ -10506,15 +7962,7 @@ true
 "2026-12-28",
 true
 ],
-"hb:YS199846": [
-"2026-12-28",
-true
-],
 "hb:YS200558": [
-"2026-12-28",
-true
-],
-"hb:YS202542": [
 "2026-12-28",
 true
 ],
@@ -10558,10 +8006,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:YS205954": [
-"2026-12-28",
-true
-],
 "hb:YS205996": [
 "2026-12-28",
 true
@@ -10575,10 +8019,6 @@ true
 true
 ],
 "hb:YS206544": [
-"2026-12-28",
-true
-],
-"hb:YS206773": [
 "2026-12-28",
 true
 ],
@@ -10622,19 +8062,15 @@ true
 "2026-12-28",
 true
 ],
-"hb:ZS176372": [
-"2026-12-28",
-true
+"hb:YS209160": [
+"2027-01-01",
+false
 ],
 "hb:ZS176874": [
 "2026-12-28",
 true
 ],
 "hb:ZS177094": [
-"2026-12-28",
-true
-],
-"hb:ZS179123": [
 "2026-12-28",
 true
 ],
@@ -10647,26 +8083,6 @@ true
 true
 ],
 "hb:ZS186898": [
-"2026-12-28",
-true
-],
-"hb:ZS187553": [
-"2026-12-28",
-true
-],
-"hb:ZS187554": [
-"2026-12-28",
-true
-],
-"hb:ZS187782": [
-"2026-12-28",
-true
-],
-"hb:ZS190182": [
-"2026-12-28",
-true
-],
-"hb:ZS190202": [
 "2026-12-28",
 true
 ],
@@ -10686,18 +8102,6 @@ true
 "2026-12-29",
 false
 ],
-"hb:ZS199351": [
-"2026-12-28",
-true
-],
-"hb:ZS200017": [
-"2026-12-28",
-true
-],
-"hb:ZS200732": [
-"2026-12-28",
-true
-],
 "hb:ZS200784": [
 "2026-12-28",
 true
@@ -10711,10 +8115,6 @@ true
 true
 ],
 "hb:ZS203475": [
-"2026-12-28",
-true
-],
-"hb:ZS203598": [
 "2026-12-28",
 true
 ],
