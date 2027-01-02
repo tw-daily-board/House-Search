@@ -3900,36 +3900,6 @@
 "use": "商業用",
 "walk_min": 6
 },
-"hb:WS88212": {
-"age": 42.8,
-"aux": 4.45,
-"common": 1.65,
-"detail_at": "2026-12-28",
-"district": "中山區",
-"elevator": true,
-"fee": 600,
-"floor": 5,
-"floors": 7,
-"id": "hb:WS88212",
-"layout": "3房2廳2衛",
-"leasehold": null,
-"listed_price": null,
-"main": 27.36,
-"meters": 557,
-"name": "松江福邸，民權東路二段",
-"note": null,
-"price": 2980,
-"registered": 33.46,
-"road": "民權東路二段",
-"rooms": 3,
-"source": "hb",
-"spot": "住",
-"station": "行天宮",
-"type": "華廈",
-"url": "https://www.hbhousing.com.tw/detail/?sn=WS88212",
-"use": "住家用",
-"walk_min": 7
-},
 "hb:WS88942": {
 "age": 52.7,
 "aux": null,
@@ -4183,7 +4153,7 @@
 "id": "hb:WS89918",
 "layout": "2房2廳1衛",
 "leasehold": null,
-"listed_price": null,
+"listed_price": 2358,
 "main": 15.0,
 "meters": 660,
 "name": "當代1號院，重慶北路三段",
@@ -5640,6 +5610,36 @@
 "use": "住家用",
 "walk_min": 4
 },
+"hb:WS94357": {
+"age": 47.3,
+"aux": 3.34,
+"common": 4.16,
+"detail_at": "2026-12-28",
+"district": "中山區",
+"elevator": true,
+"fee": 1650,
+"floor": 2,
+"floors": 12,
+"id": "hb:WS94357",
+"layout": "2房2廳1衛",
+"leasehold": null,
+"listed_price": null,
+"main": 15.75,
+"meters": 200,
+"name": "京華大廈(民權東路)，民權東路二段",
+"note": null,
+"price": 2188,
+"registered": 23.25,
+"road": "民權東路二段",
+"rooms": 2,
+"source": "hb",
+"spot": null,
+"station": "中山國小",
+"type": "大樓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=WS94357",
+"use": "住家用",
+"walk_min": 3
+},
 "hb:YS183493": {
 "age": 57.0,
 "aux": 1.07,
@@ -5790,6 +5790,36 @@
 "use": "住家用",
 "walk_min": null
 },
+"hb:YS198472": {
+"age": 36.8,
+"aux": 0.57,
+"common": 9.17,
+"detail_at": "2027-01-02",
+"district": "大同區",
+"elevator": true,
+"fee": 3120,
+"floor": 8,
+"floors": 18,
+"id": "hb:YS198472",
+"layout": "2房2廳1衛",
+"leasehold": null,
+"listed_price": null,
+"main": 14.74,
+"meters": 346,
+"name": "民權西路大樓",
+"note": null,
+"price": 2200,
+"registered": 24.48,
+"road": "民權西路",
+"rooms": 2,
+"source": "hb",
+"spot": "混",
+"station": "民權西路",
+"type": "大樓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=YS198472",
+"use": "商業用",
+"walk_min": 5
+},
 "hb:YS199193": {
 "age": 37.2,
 "aux": null,
@@ -5849,6 +5879,36 @@
 "url": "https://www.hbhousing.com.tw/detail/?sn=YS200558",
 "use": "住家用",
 "walk_min": null
+},
+"hb:YS202542": {
+"age": 36.8,
+"aux": 0.57,
+"common": 9.17,
+"detail_at": "2027-01-02",
+"district": "大同區",
+"elevator": true,
+"fee": 3120,
+"floor": 8,
+"floors": 18,
+"id": "hb:YS202542",
+"layout": "2房2廳1衛",
+"leasehold": null,
+"listed_price": null,
+"main": 14.74,
+"meters": 346,
+"name": "民權西路大樓",
+"note": null,
+"price": 2200,
+"registered": 24.48,
+"road": "民權西路",
+"rooms": 2,
+"source": "hb",
+"spot": "混",
+"station": "民權西路",
+"type": "大樓",
+"url": "https://www.hbhousing.com.tw/detail/?sn=YS202542",
+"use": "商業用",
+"walk_min": 5
 },
 "hb:YS202685": {
 "age": 48.6,
@@ -6690,6 +6750,36 @@
 "use": "集合式住宅",
 "walk_min": 8
 },
+"hb:ZS199351": {
+"age": 30.5,
+"aux": 0.64,
+"common": 7.38,
+"detail_at": "2026-12-28",
+"district": "中山區",
+"elevator": null,
+"fee": 1218,
+"floor": 3,
+"floors": 6,
+"id": "hb:ZS199351",
+"layout": "2房1廳1衛",
+"leasehold": null,
+"listed_price": null,
+"main": 12.26,
+"meters": null,
+"name": "松江金棧，松江路",
+"note": null,
+"price": 1788,
+"registered": 20.29,
+"road": "松江路",
+"rooms": 2,
+"source": "hb",
+"spot": null,
+"station": null,
+"type": "華廈",
+"url": "https://www.hbhousing.com.tw/detail/?sn=ZS199351",
+"use": "集合住宅",
+"walk_min": null
+},
 "hb:ZS201471": {
 "age": 30.5,
 "aux": 0.64,
@@ -7382,10 +7472,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS77696": [
-"2026-12-28",
-true
-],
 "hb:WS77714": [
 "2026-12-28",
 true
@@ -7670,10 +7756,6 @@ true
 "2026-12-28",
 true
 ],
-"hb:WS88212": [
-"2026-12-28",
-true
-],
 "hb:WS88942": [
 "2026-12-28",
 true
@@ -7934,6 +8016,10 @@ false
 "2027-01-01",
 false
 ],
+"hb:WS94357": [
+"2027-01-02",
+false
+],
 "hb:YS183493": [
 "2026-12-28",
 true
@@ -7958,6 +8044,10 @@ true
 "2026-12-28",
 true
 ],
+"hb:YS198472": [
+"2027-01-02",
+false
+],
 "hb:YS199193": [
 "2026-12-28",
 true
@@ -7965,6 +8055,10 @@ true
 "hb:YS200558": [
 "2026-12-28",
 true
+],
+"hb:YS202542": [
+"2027-01-02",
+false
 ],
 "hb:YS202685": [
 "2026-12-28",
@@ -8100,6 +8194,10 @@ true
 ],
 "hb:ZS195033": [
 "2026-12-29",
+false
+],
+"hb:ZS199351": [
+"2027-01-02",
 false
 ],
 "hb:ZS200784": [
